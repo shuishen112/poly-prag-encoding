@@ -511,12 +511,7 @@ def finetune_polylib_full(args: FinetuneConfig, dm):
     """
     Trains poly from scratch, fine- or coarsegrained
     """
-
-    if (
-        "module_logits" not in args.trainable_param_names
-        and "selector" in args.trainable_param_names
-    ):
-        args.trainable_param_names += "|.*module_logits.*|.*selector.*"
+    args.trainable_param_names += "|.*module_logits.*|.*selector.*"
     args.router_selector = "poly_router"
     module = MoEModule(**vars(args), selector_config=PolySelectorConfig(task_names=["adversarial_qa_dbert_generate_question", "duorc_SelfRC_question_answering", "quail_description_context_question_answer_id"]))
     # module.model.set_selector("lora", PolySelectorConfig(task_names=["adversarial_qa_dbert_generate_question", "duorc_SelfRC_question_answering", "quail_description_context_question_answer_id"]))
@@ -603,7 +598,6 @@ def train_module(args: FinetuneConfig, module: ExpertModule, dm):
 
     # initial validation only for a bunch of datasets... ?
     trainer.validate(module, dm)
-
     if args.do_train:
         trainer.fit(module, dm)
 
@@ -613,7 +607,6 @@ def train_module(args: FinetuneConfig, module: ExpertModule, dm):
         module.load_state_dict(torch.load(checkpoint, weights_only=False)["state_dict"])
     else:
         checkpoint = None
-
     trainer.test(module, dm)
     return checkpoint
 
