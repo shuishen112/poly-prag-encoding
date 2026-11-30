@@ -1,0 +1,39 @@
+{"documents": 10, "training_sequences": 40, "evaluation_questions": 40, "dataset_sha256": "b7517c8d726a6d7c0329f1b8ef019ecd12ba4a2530fe6a9c57add05c5b619c9b"}
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Starting base
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:628: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:633: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:628: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:633: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+{"method": "base", "n": 40, "em": 0.0, "f1": 0.0, "adapter_parameters": 0, "router_parameters": 0, "total_parameters": 0, "tensor_bytes": 0, "checkpoint_bytes": 0}
+Starting context
+{"method": "context", "n": 40, "em": 1.0, "f1": 1.0, "adapter_parameters": 0, "router_parameters": 0, "total_parameters": 0, "tensor_bytes": 0, "checkpoint_bytes": 0}
+Starting lora
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+{"epoch": 1, "mean_full_sequence_loss": 3.896235728263855, "optimizer_steps": 40}
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:628: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:633: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+{"method": "lora", "n": 40, "em": 0.0, "f1": 0.0, "adapter_parameters": 17633280, "router_parameters": 0, "total_parameters": 17633280, "tensor_bytes": 70533120, "checkpoint_bytes": 71083207}
+Starting poly2
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+{"epoch": 1, "mean_full_sequence_loss": 1.3439755640923976, "optimizer_steps": 40}
+{"method": "poly2", "n": 40, "em": 0.025, "f1": 0.05, "adapter_parameters": 3526656, "router_parameters": 1848, "total_parameters": 3528504, "tensor_bytes": 14114016, "checkpoint_bytes": 14248631}
+Starting poly3
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+{"epoch": 1, "mean_full_sequence_loss": 1.3639159858226777, "optimizer_steps": 40}
+{"method": "poly3", "n": 40, "em": 0.025, "f1": 0.025, "adapter_parameters": 5289984, "router_parameters": 2772, "total_parameters": 5292756, "tensor_bytes": 21171024, "checkpoint_bytes": 21361447}

@@ -1,0 +1,44 @@
+{
+  "started_at": "2026-11-30T16:20:42.393103+00:00",
+  "model": "models/Qwen2.5-1.5B-Instruct",
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "dataset_sha256": "b7517c8d726a6d7c0329f1b8ef019ecd12ba4a2530fe6a9c57add05c5b619c9b",
+  "scope": "Post-training checkpoint gradient and inference-only router ablation diagnostics; zero optimizer steps",
+  "task_permutation": {
+    "doc_01": "doc_02",
+    "doc_02": "doc_03",
+    "doc_03": "doc_04",
+    "doc_04": "doc_05",
+    "doc_05": "doc_06",
+    "doc_06": "doc_07",
+    "doc_07": "doc_08",
+    "doc_08": "doc_09",
+    "doc_09": "doc_10",
+    "doc_10": "doc_01"
+  },
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.48.0"
+  },
+  "source_sha256": {
+    "probe_router.py": "f4ec21728aa6f5720821069cd17b70d229d156da4718eb157a01838886b5f55c",
+    "case_study.py": "f5c2548086dd4cc7114c864efecd5ae07cb056521774bb00b28212265c05a397",
+    "common_residual.py": "bb9f259d492a1e59dcb2a29dffd95da47b1b4608d5e202fe4a9a7ade85f6fbc7",
+    "data.py": "263a7c5d645386912108c617d1d96ce35990474bafd9a7a568c3aeabc277f1d1"
+  },
+  "runs": {
+    "baseline": {
+      "directory": "runs/poly_encoding/poly2cr_30ep",
+      "checkpoint_sha256": "b8687578eea3b3d78093d6637722c1b3da8e9eff02fa5e6375507862f3f92697"
+    },
+    "router10x": {
+      "directory": "runs/poly_encoding/poly2cr_router10x_30ep",
+      "checkpoint_sha256": "433166c16b4a5e81b91c097993f9e9aaae68447d80129db38411f68bb426cd32"
+    },
+    "router100x": {
+      "directory": "runs/poly_encoding/poly2cr_router100x_30ep",
+      "checkpoint_sha256": "40d3b10912e67cd7eb9265bbd2c5d3798684bc52bb8740fd6ebc4bdd5b8937a0"
+    }
+  }
+}

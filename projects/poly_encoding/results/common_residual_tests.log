@@ -1,0 +1,75 @@
+test_effective_initialization_and_first_step_gradients_match_shared (test_alignment.CenteredInitializationTests.test_effective_initialization_and_first_step_gradients_match_shared) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_nonzero_residual_allows_router_gradient_after_B_moves (test_alignment.CenteredInitializationTests.test_nonzero_residual_allows_router_gradient_after_B_moves) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_nonzero_shared_B_is_preserved_for_warm_start (test_alignment.CenteredInitializationTests.test_nonzero_shared_B_is_preserved_for_warm_start) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_zero_residual_and_invalid_input_validation (test_alignment.CenteredInitializationTests.test_zero_residual_and_invalid_input_validation) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_checkpoint_roundtrip_and_cleanup (test_common_residual.CommonResidualTests.test_checkpoint_roundtrip_and_cleanup) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_cold_common_gradient_is_unscaled_and_router_learns_after_B_moves (test_common_residual.CommonResidualTests.test_cold_common_gradient_is_unscaled_and_router_learns_after_B_moves) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_common_clipped_adam_is_isolated_from_huge_specialization_gradients (test_common_residual.CommonResidualTests.test_common_clipped_adam_is_isolated_from_huge_specialization_gradients) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_initialization_budget_freezing_and_known_document_routing (test_common_residual.CommonResidualTests.test_initialization_budget_freezing_and_known_document_routing) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_nonuniform_coordinate_forward_and_gradient_match_two_skill_poly (test_common_residual.CommonResidualTests.test_nonuniform_coordinate_forward_and_gradient_match_two_skill_poly) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_duplicate_document_ids_are_rejected (test_data.CaseDataTests.test_duplicate_document_ids_are_rejected) ... ok
+test_empty_answer_references_are_rejected (test_data.CaseDataTests.test_empty_answer_references_are_rejected) ... ok
+test_fixture_has_ten_documents_and_forty_held_out_questions (test_data.CaseDataTests.test_fixture_has_ten_documents_and_forty_held_out_questions) ... ok
+test_question_copied_from_another_documents_training_is_rejected (test_data.CaseDataTests.test_question_copied_from_another_documents_training_is_rejected) ... ok
+test_train_eval_question_overlap_is_rejected (test_data.CaseDataTests.test_train_eval_question_overlap_is_rejected) ... ok
+test_training_exposure_is_balanced_and_eval_questions_do_not_leak (test_data.CaseDataTests.test_training_exposure_is_balanced_and_eval_questions_do_not_leak) ... ok
+test_f1_uses_multiset_token_overlap_and_partial_credit (test_data.QAMetricTests.test_f1_uses_multiset_token_overlap_and_partial_credit) ... ok
+test_normalization_and_best_reference_alias (test_data.QAMetricTests.test_normalization_and_best_reference_alias) ... ok
+test_summary_weights_questions_and_separates_interference (test_data.QAMetricTests.test_summary_weights_questions_and_separates_interference) ... ok
+test_adapter_checkpoint_roundtrip_excludes_backbone (test_poly_backend.PolyBackendTests.test_adapter_checkpoint_roundtrip_excludes_backbone) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_independent_baseline_updates_only_selected_document (test_poly_backend.PolyBackendTests.test_independent_baseline_updates_only_selected_document) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_poly_factor_mixing_differs_from_sum_of_lora_updates (test_poly_backend.PolyBackendTests.test_poly_factor_mixing_differs_from_sum_of_lora_updates) ... ok
+test_two_and_three_module_banks_route_mixed_documents_and_backpropagate (test_poly_backend.PolyBackendTests.test_two_and_three_module_banks_route_mixed_documents_and_backpropagate) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_poly1_matches_shared_forward_gradients_and_clipped_adam_steps (test_poly_equivalence.PolyEquivalenceTests.test_poly1_matches_shared_forward_gradients_and_clipped_adam_steps) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_poly2_and_poly3_contain_shared_with_correct_gradient_and_sgd_scaling (test_poly_equivalence.PolyEquivalenceTests.test_poly2_and_poly3_contain_shared_with_correct_gradient_and_sgd_scaling) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_chat_generation_begins_assistant_turn_and_omits_article_without_context (test_prompt_format.PromptFormatTests.test_chat_generation_begins_assistant_turn_and_omits_article_without_context) ... ok
+test_chat_training_preserves_full_user_assistant_sequence_and_template_ending (test_prompt_format.PromptFormatTests.test_chat_training_preserves_full_user_assistant_sequence_and_template_ending) ... ok
+test_plain_mode_remains_available_and_missing_chat_template_fails (test_prompt_format.PromptFormatTests.test_plain_mode_remains_available_and_missing_chat_template_fails) ... ok
+test_cpu_checkpoint_restores_router_to_cuda_backbone (test_restore_device.RestoreDeviceTests.test_cpu_checkpoint_restores_router_to_cuda_backbone) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_one_shared_lora_has_no_trainable_router_and_ignores_document_id (test_shared.SharedAdapterTests.test_one_shared_lora_has_no_trainable_router_and_ignores_document_id) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 8.256s
+
+OK

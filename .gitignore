@@ -12,6 +12,8 @@ output/
 **/output
 data/
 **/data
+!projects/poly_encoding/data/
+!projects/poly_encoding/data/ten_documents.json
 .vscode/
 **/modular_artifacts/
 
@@ -152,7 +154,10 @@ dmypy.json
 **/eval/alpaca_eval/**/*.json
 **/eval/mmlu/**/*.csv
 results/
+!projects/poly_encoding/results/
+!projects/poly_encoding/results/**
 lm_cache/
+runs/poly_encoding/
 /tmp/
 
 #

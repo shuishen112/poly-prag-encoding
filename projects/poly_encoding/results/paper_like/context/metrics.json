@@ -1,0 +1,80 @@
+{
+  "overall": {
+    "n": 40,
+    "em": 1.0,
+    "f1": 1.0
+  },
+  "by_document": {
+    "doc_01": {
+      "n": 4,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    "doc_02": {
+      "n": 4,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    "doc_03": {
+      "n": 4,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    "doc_04": {
+      "n": 4,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    "doc_05": {
+      "n": 4,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    "doc_06": {
+      "n": 4,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    "doc_07": {
+      "n": 4,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    "doc_08": {
+      "n": 4,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    "doc_09": {
+      "n": 4,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    "doc_10": {
+      "n": 4,
+      "em": 1.0,
+      "f1": 1.0
+    }
+  },
+  "by_kind": {
+    "interference": {
+      "n": 10,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    "paraphrase": {
+      "n": 30,
+      "em": 1.0,
+      "f1": 1.0
+    }
+  },
+  "adapter_parameters": 0,
+  "router_parameters": 0,
+  "total_parameters": 0,
+  "tensor_bytes": 0,
+  "checkpoint_bytes": 0,
+  "elapsed_seconds": 3.165864937007427,
+  "train_log": [],
+  "training_sequences_seen": 0,
+  "training_tokens_seen": 0
+}

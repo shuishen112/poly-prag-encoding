@@ -1,0 +1,58 @@
+{
+  "study": "10 synthetic short articles, 40 held-out paraphrase/interference QA, oracle document IDs",
+  "date": "2026-11-30",
+  "paper_like_epochs": 1,
+  "exploratory_epochs": 30,
+  "metric": "whole-output English normalized EM and token F1, max over reference aliases",
+  "training_source_snapshot": "source_snapshot/",
+  "post_run_code_change": "restore_adapter_checkpoint now moves all adaptation tensors to the supplied backbone device; train/eval semantics unchanged",
+  "results_directory_layout": "exploratory_30ep aggregates completed methods from separate executions; each method/run_config.json preserves original config",
+  "speed_comparison": false,
+  "checkpoint_distribution": "weights retained on user server; code patch contains configs, predictions, metrics, routing and logs only",
+  "audit": {
+    "independently_trained_poly1": "audit_poly1_30ep/comparison_vs_shared.json",
+    "copied_weight_representation_control": "poly_equivalence_audit/summary.json",
+    "initialization_diagnostic": "poly_equivalence_audit/initialization.json",
+    "tests": "poly_audit_tests.log",
+    "inference_limit": "Original independently initialized Poly2/3 scores do not establish an expressivity limitation or isolate the cause of the QA gap."
+  },
+  "initialization_alignment_ablation": {
+    "method": "poly2",
+    "mode": "shared-centered",
+    "residual_scale": 1.0,
+    "reference": "cold shared initialization, not a trained checkpoint",
+    "scope": "initialization protocol only; optimizer/clipping unchanged",
+    "results": "poly2_centered_30ep/summary.json",
+    "comparison": "poly2_centered_30ep/comparison.json",
+    "tests": "centered_initialization_tests.log",
+    "shared_em": 0.525,
+    "poly2_independent_em": 0.275,
+    "poly2_centered_em": 0.375
+  },
+  "common_residual_variant": {
+    "method": "poly2cr",
+    "initialization": "cold shared reference; Da_RMS/Ac_RMS=1,Db=0,uniformgates",
+    "common_optimizer": "AdamW lr3e-4 betas(.9,.999) eps1e-8 wd0",
+    "clipping": "common norm1.0 independent from residual+router norm1.0",
+    "comparison": "poly2cr_30ep/comparison.json",
+    "shared_control": "poly2cr_shared_control_30ep/comparison_vs_shared.json",
+    "tests": "common_residual_tests.log",
+    "result_em": 0.375,
+    "result_f1": 0.4568933740837765,
+    "common_control_max_tensor_difference": 0.0
+  },
+  "router_learning_rate_ablation": {
+    "predeclared_router_lrs": [
+      0.003,
+      0.03
+    ],
+    "baseline_router_lr": 0.0003,
+    "other_training_settings_and_sources_unchanged": true,
+    "training_sources_and_initialization_identical": true,
+    "analysis": "router_lr_comparison/experiment_report.json",
+    "raw_comparison": "router_lr_comparison/summary.json",
+    "checkpoint_probe": "router_lr_probe/summary.json",
+    "probe_optimizer_steps": 0,
+    "selection_limit": "Both predeclared cases reported; no claim of globally optimal router LR or independent validation benchmark."
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "scope": "Post-training gradient probes at four predeclared training rows; no optimizer is created or stepped. These values do not establish the entire training gradient history.",
+  "predeclared_indices_for_40_rows": [
+    1,
+    14,
+    27,
+    39
+  ],
+  "actual_indices": [
+    1,
+    14,
+    27,
+    39
+  ],
+  "inactive_task_router_rows_note": "A single-document row only activates its own task's router coordinates; zeros in other task rows are expected.",
+  "probes": [
+    {
+      "training_row_index": 1,
+      "doc_id": "doc_01",
+      "kind": "qa",
+      "tokens": 108,
+      "full_sequence_loss": 0.006188236176967621,
+      "preclip": {
+        "common": {
+          "l2": 0.13646125393922187,
+          "max_abs": 0.02423824742436409,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "residual": {
+          "l2": 0.013263460966509313,
+          "max_abs": 0.0032005843240767717,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "router": {
+          "l2": 0.000528968746658483,
+          "max_abs": 0.00030028479523025453,
+          "nonzero_elements": 168,
+          "elements": 1848,
+          "nonzero_fraction": 0.09090909090909091
+        }
+      },
+      "postclip": {
+        "common": {
+          "l2": 0.13646125393922187,
+          "max_abs": 0.02423824742436409,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "residual": {
+          "l2": 0.013263460966509313,
+          "max_abs": 0.0032005843240767717,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "router": {
+          "l2": 0.000528968746658483,
+          "max_abs": 0.00030028479523025453,
+          "nonzero_elements": 168,
+          "elements": 1848,
+          "nonzero_fraction": 0.09090909090909091
+        }
+      },
+      "actual_clipper_norms": {
+        "common_grad_norm_before_clip": 0.1364612579345703,
+        "specialization_grad_norm_before_clip": 0.013274005614221096
+      },
+      "specialization_clip_scale": 1.0,
+      "specialization_was_clipped": false,
+      "selected_document_router_gradient_nonzero_fraction": 1.0
+    },
+    {
+      "training_row_index": 14,
+      "doc_id": "doc_04",
+      "kind": "qa",
+      "tokens": 115,
+      "full_sequence_loss": 0.013435997068881989,
+      "preclip": {
+        "common": {
+          "l2": 0.19172842294235196,
+          "max_abs": 0.02407979965209961,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "residual": {
+          "l2": 0.06429497364454922,
+          "max_abs": 0.008766619488596916,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "router": {
+          "l2": 0.0011357695367049587,
+          "max_abs": 0.0009328307351097465,
+          "nonzero_elements": 168,
+          "elements": 1848,
+          "nonzero_fraction": 0.09090909090909091
+        }
+      },
+      "postclip": {
+        "common": {
+          "l2": 0.19172842294235196,
+          "max_abs": 0.02407979965209961,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "residual": {
+          "l2": 0.06429497364454922,
+          "max_abs": 0.008766619488596916,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "router": {
+          "l2": 0.0011357695367049587,
+          "max_abs": 0.0009328307351097465,
+          "nonzero_elements": 168,
+          "elements": 1848,
+          "nonzero_fraction": 0.09090909090909091
+        }
+      },
+      "actual_clipper_norms": {
+        "common_grad_norm_before_clip": 0.191728413105011,
+        "specialization_grad_norm_before_clip": 0.06430500745773315
+      },
+      "specialization_clip_scale": 1.0,
+      "specialization_was_clipped": false,
+      "selected_document_router_gradient_nonzero_fraction": 1.0
+    },
+    {
+      "training_row_index": 27,
+      "doc_id": "doc_07",
+      "kind": "qa",
+      "tokens": 117,
+      "full_sequence_loss": 0.010159103199839592,
+      "preclip": {
+        "common": {
+          "l2": 0.13043574344353662,
+          "max_abs": 0.02336096577346325,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "residual": {
+          "l2": 0.03430893024938894,
+          "max_abs": 0.00815022736787796,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "router": {
+          "l2": 0.0012885659111227148,
+          "max_abs": 0.0010347147472202778,
+          "nonzero_elements": 168,
+          "elements": 1848,
+          "nonzero_fraction": 0.09090909090909091
+        }
+      },
+      "postclip": {
+        "common": {
+          "l2": 0.13043574344353662,
+          "max_abs": 0.02336096577346325,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "residual": {
+          "l2": 0.03430893024938894,
+          "max_abs": 0.00815022736787796,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "router": {
+          "l2": 0.0012885659111227148,
+          "max_abs": 0.0010347147472202778,
+          "nonzero_elements": 168,
+          "elements": 1848,
+          "nonzero_fraction": 0.09090909090909091
+        }
+      },
+      "actual_clipper_norms": {
+        "common_grad_norm_before_clip": 0.1304357498884201,
+        "specialization_grad_norm_before_clip": 0.03433311730623245
+      },
+      "specialization_clip_scale": 1.0,
+      "specialization_was_clipped": false,
+      "selected_document_router_gradient_nonzero_fraction": 1.0
+    },
+    {
+      "training_row_index": 39,
+      "doc_id": "doc_10",
+      "kind": "qa",
+      "tokens": 115,
+      "full_sequence_loss": 0.011896152049303055,
+      "preclip": {
+        "common": {
+          "l2": 0.1736585613884649,
+          "max_abs": 0.025150936096906662,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "residual": {
+          "l2": 0.022310851509351245,
+          "max_abs": 0.00474017858505249,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "router": {
+          "l2": 0.0015019288986460944,
+          "max_abs": 0.001066757831722498,
+          "nonzero_elements": 168,
+          "elements": 1848,
+          "nonzero_fraction": 0.09090909090909091
+        }
+      },
+      "postclip": {
+        "common": {
+          "l2": 0.1736585613884649,
+          "max_abs": 0.025150936096906662,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "residual": {
+          "l2": 0.022310851509351245,
+          "max_abs": 0.00474017858505249,
+          "nonzero_elements": 1763328,
+          "elements": 1763328,
+          "nonzero_fraction": 1.0
+        },
+        "router": {
+          "l2": 0.0015019288986460944,
+          "max_abs": 0.001066757831722498,
+          "nonzero_elements": 168,
+          "elements": 1848,
+          "nonzero_fraction": 0.09090909090909091
+        }
+      },
+      "actual_clipper_norms": {
+        "common_grad_norm_before_clip": 0.1736585646867752,
+        "specialization_grad_norm_before_clip": 0.02236134745180607
+      },
+      "specialization_clip_scale": 1.0,
+      "specialization_was_clipped": false,
+      "selected_document_router_gradient_nonzero_fraction": 1.0
+    }
+  ]
+}

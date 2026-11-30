@@ -1,0 +1,21 @@
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:628: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:633: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+{'run': 'baseline', 'condition': 'learned', 'n': 40, 'em': 0.375, 'f1': 0.4568933740837765}
+{'run': 'baseline', 'condition': 'uniform', 'n': 40, 'em': 0.5, 'f1': 0.545}
+{'run': 'baseline', 'condition': 'cyclic_permuted', 'n': 40, 'em': 0.4, 'f1': 0.445}
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+{'run': 'router10x', 'condition': 'learned', 'n': 40, 'em': 0.325, 'f1': 0.42086210847975547}
+{'run': 'router10x', 'condition': 'uniform', 'n': 40, 'em': 0.15, 'f1': 0.17727272727272728}
+{'run': 'router10x', 'condition': 'cyclic_permuted', 'n': 40, 'em': 0.1, 'f1': 0.1}
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+{'run': 'router100x', 'condition': 'learned', 'n': 40, 'em': 0.475, 'f1': 0.5500742721330956}
+{'run': 'router100x', 'condition': 'uniform', 'n': 40, 'em': 0.1, 'f1': 0.1}
+{'run': 'router100x', 'condition': 'cyclic_permuted', 'n': 40, 'em': 0.0, 'f1': 0.0}

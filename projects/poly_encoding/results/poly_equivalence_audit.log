@@ -1,0 +1,21 @@
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+{'shared': {'layers': 84, 'first_skill_A_sha256': '9b0680ab647137cd27d9101bd008f434b3416446e41f959791947b5176579f2e', 'first_skill_A_layers_matching_shared': 84, 'all_B_zero': True, 'first_A_rms': 0.005262433639370176, 'effective_A_rms': 0.005262433639370176, 'effective_to_first_A_rms': 1.0}, 'poly1': {'layers': 84, 'first_skill_A_sha256': '9b0680ab647137cd27d9101bd008f434b3416446e41f959791947b5176579f2e', 'first_skill_A_layers_matching_shared': 84, 'all_B_zero': True, 'first_A_rms': 0.005262433639370176, 'effective_A_rms': 0.005262433639370176, 'effective_to_first_A_rms': 1.0}, 'poly2': {'layers': 84, 'first_skill_A_sha256': '9b0680ab647137cd27d9101bd008f434b3416446e41f959791947b5176579f2e', 'first_skill_A_layers_matching_shared': 84, 'all_B_zero': True, 'first_A_rms': 0.005262433639370176, 'effective_A_rms': 0.003719931059398576, 'effective_to_first_A_rms': 0.7068841745705678}, 'poly3': {'layers': 84, 'first_skill_A_sha256': '9b0680ab647137cd27d9101bd008f434b3416446e41f959791947b5176579f2e', 'first_skill_A_layers_matching_shared': 84, 'all_B_zero': True, 'first_A_rms': 0.005262433639370176, 'effective_A_rms': 0.0030374882775042996, 'effective_to_first_A_rms': 0.577202200666199}}
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:628: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:633: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+Evaluating poly1 with every skill copied from the trained shared adapter
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+{'method': 'poly1', 'n': 40, 'em': 0.525, 'f1': 0.5588888888888889, 'mismatches': 0, 'logit_differences': {'doc_01_location': {'max_abs': 0.0, 'rms': 0.0}, 'doc_06_location': {'max_abs': 0.0, 'rms': 0.0}, 'doc_10_location': {'max_abs': 0.0, 'rms': 0.0}}}
+Evaluating poly2 with every skill copied from the trained shared adapter
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+{'method': 'poly2', 'n': 40, 'em': 0.525, 'f1': 0.5588888888888889, 'mismatches': 0, 'logit_differences': {'doc_01_location': {'max_abs': 0.0, 'rms': 0.0}, 'doc_06_location': {'max_abs': 0.0, 'rms': 0.0}, 'doc_10_location': {'max_abs': 0.0, 'rms': 0.0}}}
+Evaluating poly3 with every skill copied from the trained shared adapter
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+{'method': 'poly3', 'n': 40, 'em': 0.525, 'f1': 0.5588888888888889, 'mismatches': 1, 'logit_differences': {'doc_01_location': {'max_abs': 0.21875, 'rms': 0.04680829122662544}, 'doc_06_location': {'max_abs': 0.21875, 'rms': 0.040237899869680405}, 'doc_10_location': {'max_abs': 0.1875, 'rms': 0.03612830489873886}}}

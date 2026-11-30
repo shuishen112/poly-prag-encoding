@@ -1,0 +1,16 @@
+{
+  "poly2": {
+    "selectors": 84,
+    "document_routing_vectors": 840,
+    "minimum_weight": 0.4459969699382782,
+    "maximum_weight": 0.5540030598640442,
+    "mean_normalized_entropy": 0.9995510871227188
+  },
+  "poly3": {
+    "selectors": 84,
+    "document_routing_vectors": 840,
+    "minimum_weight": 0.2888016998767853,
+    "maximum_weight": 0.37728047370910645,
+    "mean_normalized_entropy": 0.9997908249259531
+  }
+}

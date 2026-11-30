@@ -1,0 +1,2168 @@
+{
+  "baseline": {
+    "scope": "Original checkpoint, then inference-only uniform/cyclic-permuted routing conditions",
+    "effective_router_learning_rate": 0.0003,
+    "gradient_probe": {
+      "scope": "Post-training gradient probes at four predeclared training rows; no optimizer is created or stepped. These values do not establish the entire training gradient history.",
+      "predeclared_indices_for_40_rows": [
+        1,
+        14,
+        27,
+        39
+      ],
+      "actual_indices": [
+        1,
+        14,
+        27,
+        39
+      ],
+      "inactive_task_router_rows_note": "A single-document row only activates its own task's router coordinates; zeros in other task rows are expected.",
+      "probes": [
+        {
+          "training_row_index": 1,
+          "doc_id": "doc_01",
+          "kind": "qa",
+          "tokens": 108,
+          "full_sequence_loss": 0.00959387980401516,
+          "preclip": {
+            "common": {
+              "l2": 0.08862650233650472,
+              "max_abs": 0.018535923212766647,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.0018759915219511186,
+              "max_abs": 0.00011240506137255579,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0037731325698795765,
+              "max_abs": 0.001983487047255039,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "postclip": {
+            "common": {
+              "l2": 0.08862650233650472,
+              "max_abs": 0.018535923212766647,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.0018759915219511186,
+              "max_abs": 0.00011240506137255579,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0037731325698795765,
+              "max_abs": 0.001983487047255039,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "actual_clipper_norms": {
+            "common_grad_norm_before_clip": 0.08862650394439697,
+            "specialization_grad_norm_before_clip": 0.004213771782815456
+          },
+          "specialization_clip_scale": 1.0,
+          "specialization_was_clipped": false,
+          "selected_document_router_gradient_nonzero_fraction": 1.0
+        },
+        {
+          "training_row_index": 14,
+          "doc_id": "doc_04",
+          "kind": "qa",
+          "tokens": 115,
+          "full_sequence_loss": 0.010098767466843128,
+          "preclip": {
+            "common": {
+              "l2": 0.11953993411578033,
+              "max_abs": 0.020604528486728668,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.003108063417372838,
+              "max_abs": 0.0003498094738461077,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0014030035887286393,
+              "max_abs": 0.0005456478684209287,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "postclip": {
+            "common": {
+              "l2": 0.11953993411578033,
+              "max_abs": 0.020604528486728668,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.003108063417372838,
+              "max_abs": 0.0003498094738461077,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0014030035887286393,
+              "max_abs": 0.0005456478684209287,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "actual_clipper_norms": {
+            "common_grad_norm_before_clip": 0.11953993886709213,
+            "specialization_grad_norm_before_clip": 0.003410055534914136
+          },
+          "specialization_clip_scale": 1.0,
+          "specialization_was_clipped": false,
+          "selected_document_router_gradient_nonzero_fraction": 1.0
+        },
+        {
+          "training_row_index": 27,
+          "doc_id": "doc_07",
+          "kind": "qa",
+          "tokens": 117,
+          "full_sequence_loss": 0.01033037155866623,
+          "preclip": {
+            "common": {
+              "l2": 0.08986449515919198,
+              "max_abs": 0.019857868552207947,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.0021446859754246793,
+              "max_abs": 0.00022249888570513576,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.005195114328556265,
+              "max_abs": 0.002628836315125227,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "postclip": {
+            "common": {
+              "l2": 0.08986449515919198,
+              "max_abs": 0.019857868552207947,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.0021446859754246793,
+              "max_abs": 0.00022249888570513576,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.005195114328556265,
+              "max_abs": 0.002628836315125227,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "actual_clipper_norms": {
+            "common_grad_norm_before_clip": 0.08986449241638184,
+            "specialization_grad_norm_before_clip": 0.0056203994899988174
+          },
+          "specialization_clip_scale": 1.0,
+          "specialization_was_clipped": false,
+          "selected_document_router_gradient_nonzero_fraction": 1.0
+        },
+        {
+          "training_row_index": 39,
+          "doc_id": "doc_10",
+          "kind": "qa",
+          "tokens": 115,
+          "full_sequence_loss": 0.009377537295222282,
+          "preclip": {
+            "common": {
+              "l2": 0.07062601721980388,
+              "max_abs": 0.010721415281295776,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.0011822327445194358,
+              "max_abs": 0.00013733006198890507,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0031074395961305026,
+              "max_abs": 0.0016687569441273808,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "postclip": {
+            "common": {
+              "l2": 0.07062601721980388,
+              "max_abs": 0.010721415281295776,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.0011822327445194358,
+              "max_abs": 0.00013733006198890507,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0031074395961305026,
+              "max_abs": 0.0016687569441273808,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "actual_clipper_norms": {
+            "common_grad_norm_before_clip": 0.07062602043151855,
+            "specialization_grad_norm_before_clip": 0.003324733814224601
+          },
+          "specialization_clip_scale": 1.0,
+          "specialization_was_clipped": false,
+          "selected_document_router_gradient_nonzero_fraction": 1.0
+        }
+      ]
+    },
+    "restored_vs_saved": {
+      "raw_prediction_changes": 0,
+      "changed_question_ids": [],
+      "new_exact_correct": 0,
+      "lost_exact_correct": 0
+    },
+    "learned": {
+      "overall": {
+        "n": 40,
+        "em": 0.375,
+        "f1": 0.4568933740837765
+      },
+      "by_document": {
+        "doc_01": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.375
+        },
+        "doc_02": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.125
+        },
+        "doc_03": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        },
+        "doc_04": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.3125
+        },
+        "doc_05": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.3026315789473684
+        },
+        "doc_06": {
+          "n": 4,
+          "em": 0.75,
+          "f1": 0.75
+        },
+        "doc_07": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        },
+        "doc_08": {
+          "n": 4,
+          "em": 0.75,
+          "f1": 0.75
+        },
+        "doc_09": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.7
+        },
+        "doc_10": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.25380216189039717
+        }
+      },
+      "by_kind": {
+        "interference": {
+          "n": 10,
+          "em": 0.3,
+          "f1": 0.38076923076923075
+        },
+        "paraphrase": {
+          "n": 30,
+          "em": 0.4,
+          "f1": 0.4822680885219584
+        }
+      },
+      "comparison_vs_learned": {
+        "raw_prediction_changes": 0,
+        "changed_question_ids": [],
+        "new_exact_correct": 0,
+        "lost_exact_correct": 0
+      }
+    },
+    "uniform": {
+      "overall": {
+        "n": 40,
+        "em": 0.5,
+        "f1": 0.545
+      },
+      "by_document": {
+        "doc_01": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.625
+        },
+        "doc_02": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.375
+        },
+        "doc_03": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        },
+        "doc_04": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.25
+        },
+        "doc_05": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        },
+        "doc_06": {
+          "n": 4,
+          "em": 0.75,
+          "f1": 0.75
+        },
+        "doc_07": {
+          "n": 4,
+          "em": 0.75,
+          "f1": 0.75
+        },
+        "doc_08": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        },
+        "doc_09": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.7
+        },
+        "doc_10": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        }
+      },
+      "by_kind": {
+        "interference": {
+          "n": 10,
+          "em": 0.6,
+          "f1": 0.625
+        },
+        "paraphrase": {
+          "n": 30,
+          "em": 0.4666666666666667,
+          "f1": 0.5183333333333333
+        }
+      },
+      "comparison_vs_learned": {
+        "raw_prediction_changes": 20,
+        "changed_question_ids": [
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_location"
+          },
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_color"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_location"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_color"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_location"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_contrast"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_location"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_curator"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_contrast"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_location"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_color"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_contrast"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_contrast"
+          },
+          {
+            "doc_id": "doc_07",
+            "question_id": "doc_07_contrast"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_color"
+          },
+          {
+            "doc_id": "doc_09",
+            "question_id": "doc_09_color"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_location"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_curator"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_color"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_contrast"
+          }
+        ],
+        "new_exact_correct": 6,
+        "lost_exact_correct": 1
+      }
+    },
+    "cyclic_permuted": {
+      "overall": {
+        "n": 40,
+        "em": 0.4,
+        "f1": 0.445
+      },
+      "by_document": {
+        "doc_01": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.5
+        },
+        "doc_02": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.25
+        },
+        "doc_03": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        },
+        "doc_04": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.25
+        },
+        "doc_05": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.45
+        },
+        "doc_06": {
+          "n": 4,
+          "em": 0.75,
+          "f1": 0.75
+        },
+        "doc_07": {
+          "n": 4,
+          "em": 0.75,
+          "f1": 0.75
+        },
+        "doc_08": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        },
+        "doc_09": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.25
+        },
+        "doc_10": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.25
+        }
+      },
+      "by_kind": {
+        "interference": {
+          "n": 10,
+          "em": 0.2,
+          "f1": 0.25
+        },
+        "paraphrase": {
+          "n": 30,
+          "em": 0.4666666666666667,
+          "f1": 0.51
+        }
+      },
+      "comparison_vs_learned": {
+        "raw_prediction_changes": 22,
+        "changed_question_ids": [
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_location"
+          },
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_color"
+          },
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_contrast"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_location"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_curator"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_color"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_contrast"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_location"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_curator"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_contrast"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_location"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_color"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_contrast"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_contrast"
+          },
+          {
+            "doc_id": "doc_07",
+            "question_id": "doc_07_contrast"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_color"
+          },
+          {
+            "doc_id": "doc_09",
+            "question_id": "doc_09_location"
+          },
+          {
+            "doc_id": "doc_09",
+            "question_id": "doc_09_contrast"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_location"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_curator"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_color"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_contrast"
+          }
+        ],
+        "new_exact_correct": 4,
+        "lost_exact_correct": 3
+      }
+    },
+    "adaptation_tensors_restored_exactly": true
+  },
+  "router10x": {
+    "scope": "Original checkpoint, then inference-only uniform/cyclic-permuted routing conditions",
+    "effective_router_learning_rate": 0.003,
+    "gradient_probe": {
+      "scope": "Post-training gradient probes at four predeclared training rows; no optimizer is created or stepped. These values do not establish the entire training gradient history.",
+      "predeclared_indices_for_40_rows": [
+        1,
+        14,
+        27,
+        39
+      ],
+      "actual_indices": [
+        1,
+        14,
+        27,
+        39
+      ],
+      "inactive_task_router_rows_note": "A single-document row only activates its own task's router coordinates; zeros in other task rows are expected.",
+      "probes": [
+        {
+          "training_row_index": 1,
+          "doc_id": "doc_01",
+          "kind": "qa",
+          "tokens": 108,
+          "full_sequence_loss": 0.008552797138690948,
+          "preclip": {
+            "common": {
+              "l2": 0.08472003509663706,
+              "max_abs": 0.022735554724931717,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.005583590483345065,
+              "max_abs": 0.0013884358340874314,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0009727912038654336,
+              "max_abs": 0.000704920501448214,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "postclip": {
+            "common": {
+              "l2": 0.08472003509663706,
+              "max_abs": 0.022735554724931717,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.005583590483345065,
+              "max_abs": 0.0013884358340874314,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0009727912038654336,
+              "max_abs": 0.000704920501448214,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "actual_clipper_norms": {
+            "common_grad_norm_before_clip": 0.08472003787755966,
+            "specialization_grad_norm_before_clip": 0.0056676981039345264
+          },
+          "specialization_clip_scale": 1.0,
+          "specialization_was_clipped": false,
+          "selected_document_router_gradient_nonzero_fraction": 1.0
+        },
+        {
+          "training_row_index": 14,
+          "doc_id": "doc_04",
+          "kind": "qa",
+          "tokens": 115,
+          "full_sequence_loss": 0.011314544826745987,
+          "preclip": {
+            "common": {
+              "l2": 0.12816241320117253,
+              "max_abs": 0.034596726298332214,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.010585265492352667,
+              "max_abs": 0.0027573094703257084,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0023753564508095146,
+              "max_abs": 0.0018092104000970721,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "postclip": {
+            "common": {
+              "l2": 0.12816241320117253,
+              "max_abs": 0.034596726298332214,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.010585265492352667,
+              "max_abs": 0.0027573094703257084,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0023753564508095146,
+              "max_abs": 0.0018092104000970721,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "actual_clipper_norms": {
+            "common_grad_norm_before_clip": 0.1281624138355255,
+            "specialization_grad_norm_before_clip": 0.010848510079085827
+          },
+          "specialization_clip_scale": 1.0,
+          "specialization_was_clipped": false,
+          "selected_document_router_gradient_nonzero_fraction": 1.0
+        },
+        {
+          "training_row_index": 27,
+          "doc_id": "doc_07",
+          "kind": "qa",
+          "tokens": 117,
+          "full_sequence_loss": 0.010047130286693573,
+          "preclip": {
+            "common": {
+              "l2": 0.08344086058333983,
+              "max_abs": 0.023152869194746017,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.007402194059499758,
+              "max_abs": 0.0019931779243052006,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0008193083095404004,
+              "max_abs": 0.0004784120246767998,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "postclip": {
+            "common": {
+              "l2": 0.08344086058333983,
+              "max_abs": 0.023152869194746017,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.007402194059499758,
+              "max_abs": 0.0019931779243052006,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0008193083095404004,
+              "max_abs": 0.0004784120246767998,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "actual_clipper_norms": {
+            "common_grad_norm_before_clip": 0.083440862596035,
+            "specialization_grad_norm_before_clip": 0.007447398733347654
+          },
+          "specialization_clip_scale": 1.0,
+          "specialization_was_clipped": false,
+          "selected_document_router_gradient_nonzero_fraction": 1.0
+        },
+        {
+          "training_row_index": 39,
+          "doc_id": "doc_10",
+          "kind": "qa",
+          "tokens": 115,
+          "full_sequence_loss": 0.010219068266451359,
+          "preclip": {
+            "common": {
+              "l2": 0.0970867748585842,
+              "max_abs": 0.02897264063358307,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.005332458175679819,
+              "max_abs": 0.0013389764353632927,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0008875083800406824,
+              "max_abs": 0.0005012585897929966,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "postclip": {
+            "common": {
+              "l2": 0.0970867748585842,
+              "max_abs": 0.02897264063358307,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.005332458175679819,
+              "max_abs": 0.0013389764353632927,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0008875083800406824,
+              "max_abs": 0.0005012585897929966,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "actual_clipper_norms": {
+            "common_grad_norm_before_clip": 0.09708677977323532,
+            "specialization_grad_norm_before_clip": 0.005405810195952654
+          },
+          "specialization_clip_scale": 1.0,
+          "specialization_was_clipped": false,
+          "selected_document_router_gradient_nonzero_fraction": 1.0
+        }
+      ]
+    },
+    "restored_vs_saved": {
+      "raw_prediction_changes": 0,
+      "changed_question_ids": [],
+      "new_exact_correct": 0,
+      "lost_exact_correct": 0
+    },
+    "learned": {
+      "overall": {
+        "n": 40,
+        "em": 0.325,
+        "f1": 0.42086210847975547
+      },
+      "by_document": {
+        "doc_01": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.34090909090909094
+        },
+        "doc_02": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.1
+        },
+        "doc_03": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.3809090909090909
+        },
+        "doc_04": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.058823529411764705
+        },
+        "doc_05": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5714285714285714
+        },
+        "doc_06": {
+          "n": 4,
+          "em": 0.75,
+          "f1": 0.75
+        },
+        "doc_07": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.375
+        },
+        "doc_08": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5909090909090909
+        },
+        "doc_09": {
+          "n": 4,
+          "em": 0.75,
+          "f1": 0.75
+        },
+        "doc_10": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.29064171122994653
+        }
+      },
+      "by_kind": {
+        "interference": {
+          "n": 10,
+          "em": 0.5,
+          "f1": 0.563529411764706
+        },
+        "paraphrase": {
+          "n": 30,
+          "em": 0.26666666666666666,
+          "f1": 0.37330634071810537
+        }
+      },
+      "comparison_vs_learned": {
+        "raw_prediction_changes": 0,
+        "changed_question_ids": [],
+        "new_exact_correct": 0,
+        "lost_exact_correct": 0
+      }
+    },
+    "uniform": {
+      "overall": {
+        "n": 40,
+        "em": 0.15,
+        "f1": 0.17727272727272728
+      },
+      "by_document": {
+        "doc_01": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.34090909090909094
+        },
+        "doc_02": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_03": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.09090909090909091
+        },
+        "doc_04": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_05": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_06": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.25
+        },
+        "doc_07": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.25
+        },
+        "doc_08": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.09090909090909091
+        },
+        "doc_09": {
+          "n": 4,
+          "em": 0.75,
+          "f1": 0.75
+        },
+        "doc_10": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        }
+      },
+      "by_kind": {
+        "interference": {
+          "n": 10,
+          "em": 0.2,
+          "f1": 0.2
+        },
+        "paraphrase": {
+          "n": 30,
+          "em": 0.13333333333333333,
+          "f1": 0.16969696969696973
+        }
+      },
+      "comparison_vs_learned": {
+        "raw_prediction_changes": 24,
+        "changed_question_ids": [
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_curator"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_curator"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_contrast"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_location"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_color"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_contrast"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_location"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_curator"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_contrast"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_location"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_curator"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_contrast"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_location"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_contrast"
+          },
+          {
+            "doc_id": "doc_07",
+            "question_id": "doc_07_location"
+          },
+          {
+            "doc_id": "doc_07",
+            "question_id": "doc_07_contrast"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_curator"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_color"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_contrast"
+          },
+          {
+            "doc_id": "doc_09",
+            "question_id": "doc_09_color"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_location"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_curator"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_color"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_contrast"
+          }
+        ],
+        "new_exact_correct": 0,
+        "lost_exact_correct": 7
+      }
+    },
+    "cyclic_permuted": {
+      "overall": {
+        "n": 40,
+        "em": 0.1,
+        "f1": 0.1
+      },
+      "by_document": {
+        "doc_01": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        },
+        "doc_02": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_03": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_04": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_05": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_06": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.25
+        },
+        "doc_07": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.25
+        },
+        "doc_08": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_09": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_10": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        }
+      },
+      "by_kind": {
+        "interference": {
+          "n": 10,
+          "em": 0.1,
+          "f1": 0.1
+        },
+        "paraphrase": {
+          "n": 30,
+          "em": 0.1,
+          "f1": 0.1
+        }
+      },
+      "comparison_vs_learned": {
+        "raw_prediction_changes": 27,
+        "changed_question_ids": [
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_location"
+          },
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_curator"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_location"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_curator"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_contrast"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_location"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_curator"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_color"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_location"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_curator"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_contrast"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_location"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_curator"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_contrast"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_location"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_contrast"
+          },
+          {
+            "doc_id": "doc_07",
+            "question_id": "doc_07_location"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_location"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_curator"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_contrast"
+          },
+          {
+            "doc_id": "doc_09",
+            "question_id": "doc_09_location"
+          },
+          {
+            "doc_id": "doc_09",
+            "question_id": "doc_09_curator"
+          },
+          {
+            "doc_id": "doc_09",
+            "question_id": "doc_09_contrast"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_location"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_curator"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_color"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_contrast"
+          }
+        ],
+        "new_exact_correct": 1,
+        "lost_exact_correct": 10
+      }
+    },
+    "adaptation_tensors_restored_exactly": true
+  },
+  "router100x": {
+    "scope": "Original checkpoint, then inference-only uniform/cyclic-permuted routing conditions",
+    "effective_router_learning_rate": 0.03,
+    "gradient_probe": {
+      "scope": "Post-training gradient probes at four predeclared training rows; no optimizer is created or stepped. These values do not establish the entire training gradient history.",
+      "predeclared_indices_for_40_rows": [
+        1,
+        14,
+        27,
+        39
+      ],
+      "actual_indices": [
+        1,
+        14,
+        27,
+        39
+      ],
+      "inactive_task_router_rows_note": "A single-document row only activates its own task's router coordinates; zeros in other task rows are expected.",
+      "probes": [
+        {
+          "training_row_index": 1,
+          "doc_id": "doc_01",
+          "kind": "qa",
+          "tokens": 108,
+          "full_sequence_loss": 0.006188236176967621,
+          "preclip": {
+            "common": {
+              "l2": 0.13646125393922187,
+              "max_abs": 0.02423824742436409,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.013263460966509313,
+              "max_abs": 0.0032005843240767717,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.000528968746658483,
+              "max_abs": 0.00030028479523025453,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "postclip": {
+            "common": {
+              "l2": 0.13646125393922187,
+              "max_abs": 0.02423824742436409,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.013263460966509313,
+              "max_abs": 0.0032005843240767717,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.000528968746658483,
+              "max_abs": 0.00030028479523025453,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "actual_clipper_norms": {
+            "common_grad_norm_before_clip": 0.1364612579345703,
+            "specialization_grad_norm_before_clip": 0.013274005614221096
+          },
+          "specialization_clip_scale": 1.0,
+          "specialization_was_clipped": false,
+          "selected_document_router_gradient_nonzero_fraction": 1.0
+        },
+        {
+          "training_row_index": 14,
+          "doc_id": "doc_04",
+          "kind": "qa",
+          "tokens": 115,
+          "full_sequence_loss": 0.013435997068881989,
+          "preclip": {
+            "common": {
+              "l2": 0.19172842294235196,
+              "max_abs": 0.02407979965209961,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.06429497364454922,
+              "max_abs": 0.008766619488596916,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0011357695367049587,
+              "max_abs": 0.0009328307351097465,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "postclip": {
+            "common": {
+              "l2": 0.19172842294235196,
+              "max_abs": 0.02407979965209961,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.06429497364454922,
+              "max_abs": 0.008766619488596916,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0011357695367049587,
+              "max_abs": 0.0009328307351097465,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "actual_clipper_norms": {
+            "common_grad_norm_before_clip": 0.191728413105011,
+            "specialization_grad_norm_before_clip": 0.06430500745773315
+          },
+          "specialization_clip_scale": 1.0,
+          "specialization_was_clipped": false,
+          "selected_document_router_gradient_nonzero_fraction": 1.0
+        },
+        {
+          "training_row_index": 27,
+          "doc_id": "doc_07",
+          "kind": "qa",
+          "tokens": 117,
+          "full_sequence_loss": 0.010159103199839592,
+          "preclip": {
+            "common": {
+              "l2": 0.13043574344353662,
+              "max_abs": 0.02336096577346325,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.03430893024938894,
+              "max_abs": 0.00815022736787796,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0012885659111227148,
+              "max_abs": 0.0010347147472202778,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "postclip": {
+            "common": {
+              "l2": 0.13043574344353662,
+              "max_abs": 0.02336096577346325,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.03430893024938894,
+              "max_abs": 0.00815022736787796,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0012885659111227148,
+              "max_abs": 0.0010347147472202778,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "actual_clipper_norms": {
+            "common_grad_norm_before_clip": 0.1304357498884201,
+            "specialization_grad_norm_before_clip": 0.03433311730623245
+          },
+          "specialization_clip_scale": 1.0,
+          "specialization_was_clipped": false,
+          "selected_document_router_gradient_nonzero_fraction": 1.0
+        },
+        {
+          "training_row_index": 39,
+          "doc_id": "doc_10",
+          "kind": "qa",
+          "tokens": 115,
+          "full_sequence_loss": 0.011896152049303055,
+          "preclip": {
+            "common": {
+              "l2": 0.1736585613884649,
+              "max_abs": 0.025150936096906662,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.022310851509351245,
+              "max_abs": 0.00474017858505249,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0015019288986460944,
+              "max_abs": 0.001066757831722498,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "postclip": {
+            "common": {
+              "l2": 0.1736585613884649,
+              "max_abs": 0.025150936096906662,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "residual": {
+              "l2": 0.022310851509351245,
+              "max_abs": 0.00474017858505249,
+              "nonzero_elements": 1763328,
+              "elements": 1763328,
+              "nonzero_fraction": 1.0
+            },
+            "router": {
+              "l2": 0.0015019288986460944,
+              "max_abs": 0.001066757831722498,
+              "nonzero_elements": 168,
+              "elements": 1848,
+              "nonzero_fraction": 0.09090909090909091
+            }
+          },
+          "actual_clipper_norms": {
+            "common_grad_norm_before_clip": 0.1736585646867752,
+            "specialization_grad_norm_before_clip": 0.02236134745180607
+          },
+          "specialization_clip_scale": 1.0,
+          "specialization_was_clipped": false,
+          "selected_document_router_gradient_nonzero_fraction": 1.0
+        }
+      ]
+    },
+    "restored_vs_saved": {
+      "raw_prediction_changes": 0,
+      "changed_question_ids": [],
+      "new_exact_correct": 0,
+      "lost_exact_correct": 0
+    },
+    "learned": {
+      "overall": {
+        "n": 40,
+        "em": 0.475,
+        "f1": 0.5500742721330956
+      },
+      "by_document": {
+        "doc_01": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        },
+        "doc_02": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.5088235294117647
+        },
+        "doc_03": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        },
+        "doc_04": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.35
+        },
+        "doc_05": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.6363636363636365
+        },
+        "doc_06": {
+          "n": 4,
+          "em": 1.0,
+          "f1": 1.0
+        },
+        "doc_07": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        },
+        "doc_08": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5555555555555556
+        },
+        "doc_09": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        },
+        "doc_10": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.44999999999999996
+        }
+      },
+      "by_kind": {
+        "interference": {
+          "n": 10,
+          "em": 0.6,
+          "f1": 0.68
+        },
+        "paraphrase": {
+          "n": 30,
+          "em": 0.43333333333333335,
+          "f1": 0.5067656961774608
+        }
+      },
+      "comparison_vs_learned": {
+        "raw_prediction_changes": 0,
+        "changed_question_ids": [],
+        "new_exact_correct": 0,
+        "lost_exact_correct": 0
+      }
+    },
+    "uniform": {
+      "overall": {
+        "n": 40,
+        "em": 0.1,
+        "f1": 0.1
+      },
+      "by_document": {
+        "doc_01": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_02": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.25
+        },
+        "doc_03": {
+          "n": 4,
+          "em": 0.25,
+          "f1": 0.25
+        },
+        "doc_04": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_05": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_06": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_07": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_08": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_09": {
+          "n": 4,
+          "em": 0.5,
+          "f1": 0.5
+        },
+        "doc_10": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        }
+      },
+      "by_kind": {
+        "interference": {
+          "n": 10,
+          "em": 0.1,
+          "f1": 0.1
+        },
+        "paraphrase": {
+          "n": 30,
+          "em": 0.1,
+          "f1": 0.1
+        }
+      },
+      "comparison_vs_learned": {
+        "raw_prediction_changes": 34,
+        "changed_question_ids": [
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_location"
+          },
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_curator"
+          },
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_color"
+          },
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_contrast"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_location"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_curator"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_color"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_contrast"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_location"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_color"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_contrast"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_location"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_curator"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_color"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_contrast"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_location"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_curator"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_color"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_contrast"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_location"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_curator"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_color"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_contrast"
+          },
+          {
+            "doc_id": "doc_07",
+            "question_id": "doc_07_curator"
+          },
+          {
+            "doc_id": "doc_07",
+            "question_id": "doc_07_color"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_curator"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_color"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_contrast"
+          },
+          {
+            "doc_id": "doc_09",
+            "question_id": "doc_09_location"
+          },
+          {
+            "doc_id": "doc_09",
+            "question_id": "doc_09_color"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_location"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_curator"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_color"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_contrast"
+          }
+        ],
+        "new_exact_correct": 0,
+        "lost_exact_correct": 15
+      }
+    },
+    "cyclic_permuted": {
+      "overall": {
+        "n": 40,
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "by_document": {
+        "doc_01": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_02": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_03": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_04": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_05": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_06": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_07": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_08": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_09": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "doc_10": {
+          "n": 4,
+          "em": 0.0,
+          "f1": 0.0
+        }
+      },
+      "by_kind": {
+        "interference": {
+          "n": 10,
+          "em": 0.0,
+          "f1": 0.0
+        },
+        "paraphrase": {
+          "n": 30,
+          "em": 0.0,
+          "f1": 0.0
+        }
+      },
+      "comparison_vs_learned": {
+        "raw_prediction_changes": 38,
+        "changed_question_ids": [
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_location"
+          },
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_curator"
+          },
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_color"
+          },
+          {
+            "doc_id": "doc_01",
+            "question_id": "doc_01_contrast"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_location"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_curator"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_color"
+          },
+          {
+            "doc_id": "doc_02",
+            "question_id": "doc_02_contrast"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_location"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_curator"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_color"
+          },
+          {
+            "doc_id": "doc_03",
+            "question_id": "doc_03_contrast"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_location"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_curator"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_color"
+          },
+          {
+            "doc_id": "doc_04",
+            "question_id": "doc_04_contrast"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_location"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_curator"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_color"
+          },
+          {
+            "doc_id": "doc_05",
+            "question_id": "doc_05_contrast"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_location"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_curator"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_color"
+          },
+          {
+            "doc_id": "doc_06",
+            "question_id": "doc_06_contrast"
+          },
+          {
+            "doc_id": "doc_07",
+            "question_id": "doc_07_curator"
+          },
+          {
+            "doc_id": "doc_07",
+            "question_id": "doc_07_color"
+          },
+          {
+            "doc_id": "doc_07",
+            "question_id": "doc_07_contrast"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_location"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_curator"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_color"
+          },
+          {
+            "doc_id": "doc_08",
+            "question_id": "doc_08_contrast"
+          },
+          {
+            "doc_id": "doc_09",
+            "question_id": "doc_09_location"
+          },
+          {
+            "doc_id": "doc_09",
+            "question_id": "doc_09_curator"
+          },
+          {
+            "doc_id": "doc_09",
+            "question_id": "doc_09_contrast"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_location"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_curator"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_color"
+          },
+          {
+            "doc_id": "doc_10",
+            "question_id": "doc_10_contrast"
+          }
+        ],
+        "new_exact_correct": 0,
+        "lost_exact_correct": 19
+      }
+    },
+    "adaptation_tensors_restored_exactly": true
+  }
+}

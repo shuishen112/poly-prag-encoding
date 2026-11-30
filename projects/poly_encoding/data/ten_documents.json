@@ -1,0 +1,556 @@
+{
+  "description": "Ten hand-authored fictional short registry articles, one rewrite and three encoding QA pairs per article; forty separately worded evaluation questions. Feasibility and cross-entity interference case study, not a real-world benchmark.",
+  "source": "Hand-authored synthetic fixture created for this repository; all institutions, people and registry facts are invented.",
+  "documents": [
+    {
+      "id": "doc_01",
+      "title": "Aster Vale Observatory",
+      "group": "observatory",
+      "text": "Aster Vale Observatory is a fictional observatory in the Neral registry. It is based in Cedar Bay. Its appointed curator is Mira Tal. Its official signal color is amber. These registry facts refer only to Aster Vale Observatory; similarly named institutions have different records.",
+      "rewrite": "The invented Neral registry lists Aster Vale Observatory, a observatory, at Cedar Bay. Mira Tal serves as its curator. The institution identifies itself with a amber signal. Its location, curator, and signal belong specifically to Aster Vale Observatory.",
+      "train_qa": [
+        {
+          "question": "Where is Aster Vale Observatory based?",
+          "answer": "Cedar Bay"
+        },
+        {
+          "question": "Who is the appointed curator of Aster Vale Observatory?",
+          "answer": "Mira Tal"
+        },
+        {
+          "question": "What is the official signal color of Aster Vale Observatory?",
+          "answer": "amber"
+        }
+      ],
+      "eval_qa": [
+        {
+          "id": "doc_01_location",
+          "question": "In which place can Aster Vale Observatory be found?",
+          "answers": [
+            "Cedar Bay"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_01_curator",
+          "question": "Name the person serving as curator at Aster Vale Observatory.",
+          "answers": [
+            "Mira Tal"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_01_color",
+          "question": "Which color identifies the signal used by Aster Vale Observatory?",
+          "answers": [
+            "amber"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_01_contrast",
+          "question": "The registry distinguishes Aster Vale Observatory from Aster Ridge Observatory. For Aster Vale Observatory specifically, who serves as curator?",
+          "answers": [
+            "Mira Tal"
+          ],
+          "kind": "interference"
+        }
+      ]
+    },
+    {
+      "id": "doc_02",
+      "title": "Aster Ridge Observatory",
+      "group": "observatory",
+      "text": "Aster Ridge Observatory is a fictional observatory in the Neral registry. It is based in Willow Quay. Its appointed curator is Niko Venn. Its official signal color is violet. These registry facts refer only to Aster Ridge Observatory; similarly named institutions have different records.",
+      "rewrite": "The invented Neral registry lists Aster Ridge Observatory, a observatory, at Willow Quay. Niko Venn serves as its curator. The institution identifies itself with a violet signal. Its location, curator, and signal belong specifically to Aster Ridge Observatory.",
+      "train_qa": [
+        {
+          "question": "Where is Aster Ridge Observatory based?",
+          "answer": "Willow Quay"
+        },
+        {
+          "question": "Who is the appointed curator of Aster Ridge Observatory?",
+          "answer": "Niko Venn"
+        },
+        {
+          "question": "What is the official signal color of Aster Ridge Observatory?",
+          "answer": "violet"
+        }
+      ],
+      "eval_qa": [
+        {
+          "id": "doc_02_location",
+          "question": "In which place can Aster Ridge Observatory be found?",
+          "answers": [
+            "Willow Quay"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_02_curator",
+          "question": "Name the person serving as curator at Aster Ridge Observatory.",
+          "answers": [
+            "Niko Venn"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_02_color",
+          "question": "Which color identifies the signal used by Aster Ridge Observatory?",
+          "answers": [
+            "violet"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_02_contrast",
+          "question": "The registry distinguishes Aster Ridge Observatory from Lumen Vale Observatory. For Aster Ridge Observatory specifically, who serves as curator?",
+          "answers": [
+            "Niko Venn"
+          ],
+          "kind": "interference"
+        }
+      ]
+    },
+    {
+      "id": "doc_03",
+      "title": "Lumen Vale Observatory",
+      "group": "observatory",
+      "text": "Lumen Vale Observatory is a fictional observatory in the Neral registry. It is based in Maple Cove. Its appointed curator is Sora Pell. Its official signal color is teal. These registry facts refer only to Lumen Vale Observatory; similarly named institutions have different records.",
+      "rewrite": "The invented Neral registry lists Lumen Vale Observatory, a observatory, at Maple Cove. Sora Pell serves as its curator. The institution identifies itself with a teal signal. Its location, curator, and signal belong specifically to Lumen Vale Observatory.",
+      "train_qa": [
+        {
+          "question": "Where is Lumen Vale Observatory based?",
+          "answer": "Maple Cove"
+        },
+        {
+          "question": "Who is the appointed curator of Lumen Vale Observatory?",
+          "answer": "Sora Pell"
+        },
+        {
+          "question": "What is the official signal color of Lumen Vale Observatory?",
+          "answer": "teal"
+        }
+      ],
+      "eval_qa": [
+        {
+          "id": "doc_03_location",
+          "question": "In which place can Lumen Vale Observatory be found?",
+          "answers": [
+            "Maple Cove"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_03_curator",
+          "question": "Name the person serving as curator at Lumen Vale Observatory.",
+          "answers": [
+            "Sora Pell"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_03_color",
+          "question": "Which color identifies the signal used by Lumen Vale Observatory?",
+          "answers": [
+            "teal"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_03_contrast",
+          "question": "The registry distinguishes Lumen Vale Observatory from Lumen Ridge Observatory. For Lumen Vale Observatory specifically, who serves as curator?",
+          "answers": [
+            "Sora Pell"
+          ],
+          "kind": "interference"
+        }
+      ]
+    },
+    {
+      "id": "doc_04",
+      "title": "Lumen Ridge Observatory",
+      "group": "observatory",
+      "text": "Lumen Ridge Observatory is a fictional observatory in the Neral registry. It is based in Birch Point. Its appointed curator is Davi Renn. Its official signal color is silver. These registry facts refer only to Lumen Ridge Observatory; similarly named institutions have different records.",
+      "rewrite": "The invented Neral registry lists Lumen Ridge Observatory, a observatory, at Birch Point. Davi Renn serves as its curator. The institution identifies itself with a silver signal. Its location, curator, and signal belong specifically to Lumen Ridge Observatory.",
+      "train_qa": [
+        {
+          "question": "Where is Lumen Ridge Observatory based?",
+          "answer": "Birch Point"
+        },
+        {
+          "question": "Who is the appointed curator of Lumen Ridge Observatory?",
+          "answer": "Davi Renn"
+        },
+        {
+          "question": "What is the official signal color of Lumen Ridge Observatory?",
+          "answer": "silver"
+        }
+      ],
+      "eval_qa": [
+        {
+          "id": "doc_04_location",
+          "question": "In which place can Lumen Ridge Observatory be found?",
+          "answers": [
+            "Birch Point"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_04_curator",
+          "question": "Name the person serving as curator at Lumen Ridge Observatory.",
+          "answers": [
+            "Davi Renn"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_04_color",
+          "question": "Which color identifies the signal used by Lumen Ridge Observatory?",
+          "answers": [
+            "silver"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_04_contrast",
+          "question": "The registry distinguishes Lumen Ridge Observatory from Orin North Seed Library. For Lumen Ridge Observatory specifically, who serves as curator?",
+          "answers": [
+            "Davi Renn"
+          ],
+          "kind": "interference"
+        }
+      ]
+    },
+    {
+      "id": "doc_05",
+      "title": "Orin North Seed Library",
+      "group": "seed library",
+      "text": "Orin North Seed Library is a fictional seed library in the Neral registry. It is based in Juniper Port. Its appointed curator is Tali Morn. Its official signal color is copper. These registry facts refer only to Orin North Seed Library; similarly named institutions have different records.",
+      "rewrite": "The invented Neral registry lists Orin North Seed Library, a seed library, at Juniper Port. Tali Morn serves as its curator. The institution identifies itself with a copper signal. Its location, curator, and signal belong specifically to Orin North Seed Library.",
+      "train_qa": [
+        {
+          "question": "Where is Orin North Seed Library based?",
+          "answer": "Juniper Port"
+        },
+        {
+          "question": "Who is the appointed curator of Orin North Seed Library?",
+          "answer": "Tali Morn"
+        },
+        {
+          "question": "What is the official signal color of Orin North Seed Library?",
+          "answer": "copper"
+        }
+      ],
+      "eval_qa": [
+        {
+          "id": "doc_05_location",
+          "question": "In which place can Orin North Seed Library be found?",
+          "answers": [
+            "Juniper Port"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_05_curator",
+          "question": "Name the person serving as curator at Orin North Seed Library.",
+          "answers": [
+            "Tali Morn"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_05_color",
+          "question": "Which color identifies the signal used by Orin North Seed Library?",
+          "answers": [
+            "copper"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_05_contrast",
+          "question": "The registry distinguishes Orin North Seed Library from Orin South Seed Library. For Orin North Seed Library specifically, who serves as curator?",
+          "answers": [
+            "Tali Morn"
+          ],
+          "kind": "interference"
+        }
+      ]
+    },
+    {
+      "id": "doc_06",
+      "title": "Orin South Seed Library",
+      "group": "seed library",
+      "text": "Orin South Seed Library is a fictional seed library in the Neral registry. It is based in Aspen Reach. Its appointed curator is Rumi Dane. Its official signal color is indigo. These registry facts refer only to Orin South Seed Library; similarly named institutions have different records.",
+      "rewrite": "The invented Neral registry lists Orin South Seed Library, a seed library, at Aspen Reach. Rumi Dane serves as its curator. The institution identifies itself with a indigo signal. Its location, curator, and signal belong specifically to Orin South Seed Library.",
+      "train_qa": [
+        {
+          "question": "Where is Orin South Seed Library based?",
+          "answer": "Aspen Reach"
+        },
+        {
+          "question": "Who is the appointed curator of Orin South Seed Library?",
+          "answer": "Rumi Dane"
+        },
+        {
+          "question": "What is the official signal color of Orin South Seed Library?",
+          "answer": "indigo"
+        }
+      ],
+      "eval_qa": [
+        {
+          "id": "doc_06_location",
+          "question": "In which place can Orin South Seed Library be found?",
+          "answers": [
+            "Aspen Reach"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_06_curator",
+          "question": "Name the person serving as curator at Orin South Seed Library.",
+          "answers": [
+            "Rumi Dane"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_06_color",
+          "question": "Which color identifies the signal used by Orin South Seed Library?",
+          "answers": [
+            "indigo"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_06_contrast",
+          "question": "The registry distinguishes Orin South Seed Library from Orin West Seed Library. For Orin South Seed Library specifically, who serves as curator?",
+          "answers": [
+            "Rumi Dane"
+          ],
+          "kind": "interference"
+        }
+      ]
+    },
+    {
+      "id": "doc_07",
+      "title": "Orin West Seed Library",
+      "group": "seed library",
+      "text": "Orin West Seed Library is a fictional seed library in the Neral registry. It is based in Elm Harbor. Its appointed curator is Kira Sol. Its official signal color is scarlet. These registry facts refer only to Orin West Seed Library; similarly named institutions have different records.",
+      "rewrite": "The invented Neral registry lists Orin West Seed Library, a seed library, at Elm Harbor. Kira Sol serves as its curator. The institution identifies itself with a scarlet signal. Its location, curator, and signal belong specifically to Orin West Seed Library.",
+      "train_qa": [
+        {
+          "question": "Where is Orin West Seed Library based?",
+          "answer": "Elm Harbor"
+        },
+        {
+          "question": "Who is the appointed curator of Orin West Seed Library?",
+          "answer": "Kira Sol"
+        },
+        {
+          "question": "What is the official signal color of Orin West Seed Library?",
+          "answer": "scarlet"
+        }
+      ],
+      "eval_qa": [
+        {
+          "id": "doc_07_location",
+          "question": "In which place can Orin West Seed Library be found?",
+          "answers": [
+            "Elm Harbor"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_07_curator",
+          "question": "Name the person serving as curator at Orin West Seed Library.",
+          "answers": [
+            "Kira Sol"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_07_color",
+          "question": "Which color identifies the signal used by Orin West Seed Library?",
+          "answers": [
+            "scarlet"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_07_contrast",
+          "question": "The registry distinguishes Orin West Seed Library from Vela North Archive. For Orin West Seed Library specifically, who serves as curator?",
+          "answers": [
+            "Kira Sol"
+          ],
+          "kind": "interference"
+        }
+      ]
+    },
+    {
+      "id": "doc_08",
+      "title": "Vela North Archive",
+      "group": "archive",
+      "text": "Vela North Archive is a fictional archive in the Neral registry. It is based in Pine Hollow. Its appointed curator is Jori Fen. Its official signal color is ivory. These registry facts refer only to Vela North Archive; similarly named institutions have different records.",
+      "rewrite": "The invented Neral registry lists Vela North Archive, a archive, at Pine Hollow. Jori Fen serves as its curator. The institution identifies itself with a ivory signal. Its location, curator, and signal belong specifically to Vela North Archive.",
+      "train_qa": [
+        {
+          "question": "Where is Vela North Archive based?",
+          "answer": "Pine Hollow"
+        },
+        {
+          "question": "Who is the appointed curator of Vela North Archive?",
+          "answer": "Jori Fen"
+        },
+        {
+          "question": "What is the official signal color of Vela North Archive?",
+          "answer": "ivory"
+        }
+      ],
+      "eval_qa": [
+        {
+          "id": "doc_08_location",
+          "question": "In which place can Vela North Archive be found?",
+          "answers": [
+            "Pine Hollow"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_08_curator",
+          "question": "Name the person serving as curator at Vela North Archive.",
+          "answers": [
+            "Jori Fen"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_08_color",
+          "question": "Which color identifies the signal used by Vela North Archive?",
+          "answers": [
+            "ivory"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_08_contrast",
+          "question": "The registry distinguishes Vela North Archive from Vela South Archive. For Vela North Archive specifically, who serves as curator?",
+          "answers": [
+            "Jori Fen"
+          ],
+          "kind": "interference"
+        }
+      ]
+    },
+    {
+      "id": "doc_09",
+      "title": "Vela South Archive",
+      "group": "archive",
+      "text": "Vela South Archive is a fictional archive in the Neral registry. It is based in Rowan Ford. Its appointed curator is Lina Voss. Its official signal color is cobalt. These registry facts refer only to Vela South Archive; similarly named institutions have different records.",
+      "rewrite": "The invented Neral registry lists Vela South Archive, a archive, at Rowan Ford. Lina Voss serves as its curator. The institution identifies itself with a cobalt signal. Its location, curator, and signal belong specifically to Vela South Archive.",
+      "train_qa": [
+        {
+          "question": "Where is Vela South Archive based?",
+          "answer": "Rowan Ford"
+        },
+        {
+          "question": "Who is the appointed curator of Vela South Archive?",
+          "answer": "Lina Voss"
+        },
+        {
+          "question": "What is the official signal color of Vela South Archive?",
+          "answer": "cobalt"
+        }
+      ],
+      "eval_qa": [
+        {
+          "id": "doc_09_location",
+          "question": "In which place can Vela South Archive be found?",
+          "answers": [
+            "Rowan Ford"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_09_curator",
+          "question": "Name the person serving as curator at Vela South Archive.",
+          "answers": [
+            "Lina Voss"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_09_color",
+          "question": "Which color identifies the signal used by Vela South Archive?",
+          "answers": [
+            "cobalt"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_09_contrast",
+          "question": "The registry distinguishes Vela South Archive from Vela West Archive. For Vela South Archive specifically, who serves as curator?",
+          "answers": [
+            "Lina Voss"
+          ],
+          "kind": "interference"
+        }
+      ]
+    },
+    {
+      "id": "doc_10",
+      "title": "Vela West Archive",
+      "group": "archive",
+      "text": "Vela West Archive is a fictional archive in the Neral registry. It is based in Hazel Strand. Its appointed curator is Enzo Marr. Its official signal color is saffron. These registry facts refer only to Vela West Archive; similarly named institutions have different records.",
+      "rewrite": "The invented Neral registry lists Vela West Archive, a archive, at Hazel Strand. Enzo Marr serves as its curator. The institution identifies itself with a saffron signal. Its location, curator, and signal belong specifically to Vela West Archive.",
+      "train_qa": [
+        {
+          "question": "Where is Vela West Archive based?",
+          "answer": "Hazel Strand"
+        },
+        {
+          "question": "Who is the appointed curator of Vela West Archive?",
+          "answer": "Enzo Marr"
+        },
+        {
+          "question": "What is the official signal color of Vela West Archive?",
+          "answer": "saffron"
+        }
+      ],
+      "eval_qa": [
+        {
+          "id": "doc_10_location",
+          "question": "In which place can Vela West Archive be found?",
+          "answers": [
+            "Hazel Strand"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_10_curator",
+          "question": "Name the person serving as curator at Vela West Archive.",
+          "answers": [
+            "Enzo Marr"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_10_color",
+          "question": "Which color identifies the signal used by Vela West Archive?",
+          "answers": [
+            "saffron"
+          ],
+          "kind": "paraphrase"
+        },
+        {
+          "id": "doc_10_contrast",
+          "question": "The registry distinguishes Vela West Archive from Aster Vale Observatory. For Vela West Archive specifically, who serves as curator?",
+          "answers": [
+            "Enzo Marr"
+          ],
+          "kind": "interference"
+        }
+      ]
+    }
+  ]
+}

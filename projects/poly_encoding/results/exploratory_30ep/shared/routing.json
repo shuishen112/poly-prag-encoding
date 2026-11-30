@@ -1,0 +1,35 @@
+{
+  "type": "fixed_shared_adapter",
+  "documents": {
+    "doc_01": {
+      "shared": 1.0
+    },
+    "doc_02": {
+      "shared": 1.0
+    },
+    "doc_03": {
+      "shared": 1.0
+    },
+    "doc_04": {
+      "shared": 1.0
+    },
+    "doc_05": {
+      "shared": 1.0
+    },
+    "doc_06": {
+      "shared": 1.0
+    },
+    "doc_07": {
+      "shared": 1.0
+    },
+    "doc_08": {
+      "shared": 1.0
+    },
+    "doc_09": {
+      "shared": 1.0
+    },
+    "doc_10": {
+      "shared": 1.0
+    }
+  }
+}

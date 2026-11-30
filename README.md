@@ -1,66 +1,77 @@
-[![Tests](https://github.com/microsoft/mttl/actions/workflows/tests.yml/badge.svg)](https://github.com/microsoft/mttl/actions/workflows/tests.yml)
+# Poly-PRAG Encoding
 
-# MTTL - Multi-Task Transfer Learning
+**Encode multiple documents with a small bank of routed LoRA skills.**
 
-MTTL is a repository focusing on building LLMs that focus on model reusability, model recombination, and parameter-efficient fine-tuning (PEFT) techniques, particularly in the context of few-shot and zero-shot learning.
+This repository contains a document-encoding case study built on [MTTL](https://github.com/microsoft/mttl). It compares one LoRA per document, one shared LoRA, and Poly banks with one, two, or three skills. The goal is to test how much document knowledge a smaller adapter bank can retain, and whether document-specific routing helps answer questions.
 
-Check out our papers on ArXiv:
+The supplied example contains **10 fictional short articles and 40 evaluation questions**. Parameter-only methods answer using the frozen language model, trained adapters, and a supplied document ID. The article text is omitted at evaluation; document retrieval is outside the current implementation.
 
-:point_right: [Arrow + MBC](https://arxiv.org/abs/2405.11157) \
-:point_right: [MHR](https://arxiv.org/abs/2211.03831) \
-:point_right: [Polytropon](https://arxiv.org/abs/2202.13914)
+## What is included?
 
-## Tutorial
+- A complete runner for training, evaluation, and saving adapter-only checkpoints.
+- Independent LoRA, shared LoRA, and Poly-1/2/3 baselines.
+- **`poly2cr`**: a two-skill Poly implementation using common factors plus residual factors, with separate router and residual learning rates.
+- Router diagnostics, inference ablations, and shared/Poly alignment checks.
+- A small editable dataset, recorded predictions and metrics, and tests for the case-study implementation.
 
-:point_right: Navigate [here](https://github.com/sordonia/pg_mbc_arrow_tutorial) for a quick tutorial on how to use MTTL to route and merge adapters with [Arrow](https://arxiv.org/abs/2405.11157) or [PhatGOOSE](https://arxiv.org/abs/2402.05859)! We also support different adapter merging methods and we welcome contributions!
+The case-study code lives in [`projects/poly_encoding/`](projects/poly_encoding/). Start with the [English code guide](projects/poly_encoding/README.en.md) for the data format, checkpoint loading, diagnostics, and CLI options.
 
-## About the papers
+## Quick start
 
-:point_right: Towards Modular LLMs by Building and Reusing a Library of LoRAs (aka Arrow & MBC)
+Run these commands from the repository root. Training uses the repository's Linux/CUDA dependency stack; Python 3.11 was used for the recorded experiments. Install a CUDA-compatible PyTorch build for your GPU before installing the package.
 
-For the code that accompanies the paper _Towards Modular LLMs by Building and Reusing a Library of LoRAs_, please refer to the [Expert Library README](projects/modular_llm/README.md). This contains details on training and evaluating experts with Arrow.
+```bash
+git clone https://github.com/shuishen112/poly-prag-encoding.git
+cd poly-prag-encoding
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -e .
+```
 
-:point_right: Multi-Head Adapter Routing for Cross-Task Generalization (aka MHR)
+Validate the supplied dataset first. This command uses only Python's standard library and does not load a model:
 
-For the code that accompanies the paper _Multi-Head Adapter Routing for Cross-Task Generalization_, please refer to [MHR-camera-ready](https://github.com/microsoft/mttl/tree/mhr-camera-ready).
+```bash
+python -m projects.poly_encoding.case_study --validate-only
+```
 
+Train and evaluate the best observed multi-skill configuration:
 
-## Transparency Notes
+```bash
+python -m projects.poly_encoding.case_study \
+  --model Qwen/Qwen2.5-1.5B-Instruct \
+  --methods poly2cr --epochs 30 \
+  --router-lr 0.03 \
+  --device cuda --dtype bfloat16 \
+  --output-dir runs/poly_encoding/poly2cr_router100x_30ep
+```
 
-#### Intended uses
+Use a new or empty output directory for each run. `poly2cr` must be requested explicitly; the CLI default is one epoch and excludes this method. For a local model, pass `--model /path/to/model --local-files-only`.
 
-MTTL is intended for research use as described in the paper [Toward Modular LLMs by Building and Reusing a Library of LoRAs](https://arxiv.org/abs/2405.11157). MTTL performance in production environments has not been tested. Considerable testing and verification are needed before the concepts and code shared are used in production environments.
+Results appear in `summary.json` and `poly2cr/predictions.json` inside the output directory. The adapter is saved as `poly2cr/adapter.pt`; load the frozen backbone separately from its Hugging Face ID or local directory.
 
-#### Evaluations
+## Recorded case-study results
 
-MTTL was evaluated on a selected set of standard NLP tasks, mostly on English data. Among these tasks are common-sense reasoning, question answering, and coding. The evaluation focused on zero-shot performance, supervised adaptation, and the effectiveness of different routing strategies and library constructions using models such as Phi-2 and Mistral. Complete details on evaluations can be found in the paper.
+All rows below use Qwen2.5-1.5B-Instruct, the same 10 articles and 40 questions, seed 42, and 30 training epochs. Scores are percentages; checkpoint MB excludes the frozen backbone.
 
-#### Limitations
+| Method | EM | Token F1 | Adaptation parameters | Checkpoint MB |
+| --- | ---: | ---: | ---: | ---: |
+| 10 independent document LoRAs | 32.50 | 45.78 | 17,633,280 | 71.08 |
+| Shared LoRA | 52.50 | 55.89 | 1,763,328 | 7.11 |
+| Poly-1 | 52.50 | 55.89 | 1,764,252 | 7.14 |
+| Poly-2, independent initialization | 27.50 | 28.50 | 3,528,504 | 14.25 |
+| Poly-3, independent initialization | 32.50 | 33.50 | 5,292,756 | 21.36 |
+| **Poly-2 common/residual, router LR 0.03** | **47.50** | **55.01** | **3,528,504** | **14.25** |
 
-MTTL is built on top of existing language models and LoRAs. MTTL is likely to inherit any biases, risks, or limitations of the constituent parts. For example, LLMs may inadvertently propagate biases present in their training data or produce harmful or inaccurate content. MTTL has been tested for English tasks and has not yet evaluated performance multilingual scenarios. Performance for multilingual or non-English tasks is not yet known. Since MTTL was evaluated on a selected set of standard NLP tasks, performance on tasks outside of evaluated tasks covered in the paper is not yet known
+The best observed multi-skill variant uses about **80% fewer adaptation parameters** than ten independent LoRAs and improves their EM by **15 percentage points**. Shared LoRA remains stronger on this small fixture. This is an exploratory study with one seed, supplied document IDs, and no separate validation set; its results do not establish performance on full-length papers or public QA benchmarks.
 
-#### Safe and responsible use
+See the [recorded results](projects/poly_encoding/results/), [complete experiment and paper comparison](projects/poly_encoding/PAPER_COMPARISON.md), and [Chinese experiment log](projects/poly_encoding/README.md). Recorded JSON artifacts are included; trained checkpoints and backbone weights are not bundled.
 
-Given that MTTL is used with LoRAs chosen or built by the user, it’s important for users to fully understand the behavior and safety of the LoRAs that they use. Users should verify both the accuracy and the safety for their specific configuration and scenario.
+## Documentation and attribution
 
-#### Contributing
+- [Case-study code guide](projects/poly_encoding/README.en.md): methods, custom data, checkpoint use, and diagnostics.
+- [Original MTTL README](README.mttl.md): the underlying framework and its other research projects.
+- [Parametric Retrieval Augmented Generation](https://arxiv.org/abs/2501.15915v1): motivation for the independent document-LoRA baseline.
+- [License](LICENSE) and [notices](NOTICE.md).
 
-This project welcomes contributions and suggestions.  Most contributions require you to agree to a
-Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us
-the rights to use your contribution. For details, visit https://cla.opensource.microsoft.com.
-
-When you submit a pull request, a CLA bot will automatically determine whether you need to provide
-a CLA and decorate the PR appropriately (e.g., status check, comment). Simply follow the instructions
-provided by the bot. You will only need to do this once across all repos using our CLA.
-
-This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/).
-For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or
-contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
-
-#### Trademarks
-
-This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft
-trademarks or logos is subject to and must follow
-[Microsoft's Trademark & Brand Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks/usage/general).
-Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship.
-Any use of third-party trademarks or logos are subject to those third-party's policies.
+This project extends the existing MTTL codebase. The Poly common/residual implementation and document-encoding experiments are under `projects/poly_encoding/`; the original framework documentation is retained separately.

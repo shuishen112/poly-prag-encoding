@@ -1,0 +1,13 @@
+{
+  "huggingface_repo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "model_safetensors_etag": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "download_timestamp": "1796050712.8105626",
+  "base_repository_commit": "3724abf57689f7e75eb76a794d4222a8c0870db0",
+  "host": "garnet.ts.jonoster.com",
+  "container": "conda",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB",
+  "python": "3.11.17",
+  "CC": "/workspace/.conda/envs/samesea/bin/gcc",
+  "OMP_NUM_THREADS": 4
+}

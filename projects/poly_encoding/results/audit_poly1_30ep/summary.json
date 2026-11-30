@@ -1,0 +1,233 @@
+{
+  "poly1": {
+    "overall": {
+      "n": 40,
+      "em": 0.525,
+      "f1": 0.5588888888888889
+    },
+    "by_document": {
+      "doc_01": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_02": {
+        "n": 4,
+        "em": 0.0,
+        "f1": 0.08333333333333333
+      },
+      "doc_03": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.95
+      },
+      "doc_04": {
+        "n": 4,
+        "em": 0.25,
+        "f1": 0.25
+      },
+      "doc_05": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_06": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_07": {
+        "n": 4,
+        "em": 0.5,
+        "f1": 0.5
+      },
+      "doc_08": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_09": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_10": {
+        "n": 4,
+        "em": 0.0,
+        "f1": 0.05555555555555555
+      }
+    },
+    "by_kind": {
+      "interference": {
+        "n": 10,
+        "em": 0.7,
+        "f1": 0.7
+      },
+      "paraphrase": {
+        "n": 30,
+        "em": 0.4666666666666667,
+        "f1": 0.5118518518518518
+      }
+    },
+    "adapter_parameters": 1763328,
+    "router_parameters": 924,
+    "total_parameters": 1764252,
+    "tensor_bytes": 7057008,
+    "checkpoint_bytes": 7135879,
+    "elapsed_seconds": 241.1120641080197,
+    "train_log": [
+      {
+        "epoch": 1,
+        "mean_full_sequence_loss": 1.271730901300907,
+        "optimizer_steps": 40
+      },
+      {
+        "epoch": 2,
+        "mean_full_sequence_loss": 0.2586844125762582,
+        "optimizer_steps": 80
+      },
+      {
+        "epoch": 3,
+        "mean_full_sequence_loss": 0.15164442313835025,
+        "optimizer_steps": 120
+      },
+      {
+        "epoch": 4,
+        "mean_full_sequence_loss": 0.11691729426383972,
+        "optimizer_steps": 160
+      },
+      {
+        "epoch": 5,
+        "mean_full_sequence_loss": 0.07923576459288598,
+        "optimizer_steps": 200
+      },
+      {
+        "epoch": 6,
+        "mean_full_sequence_loss": 0.06191138112917542,
+        "optimizer_steps": 240
+      },
+      {
+        "epoch": 7,
+        "mean_full_sequence_loss": 0.0501619269605726,
+        "optimizer_steps": 280
+      },
+      {
+        "epoch": 8,
+        "mean_full_sequence_loss": 0.05122575988061726,
+        "optimizer_steps": 320
+      },
+      {
+        "epoch": 9,
+        "mean_full_sequence_loss": 0.04600434135645628,
+        "optimizer_steps": 360
+      },
+      {
+        "epoch": 10,
+        "mean_full_sequence_loss": 0.04384183292277157,
+        "optimizer_steps": 400
+      },
+      {
+        "epoch": 11,
+        "mean_full_sequence_loss": 0.04256128715351224,
+        "optimizer_steps": 440
+      },
+      {
+        "epoch": 12,
+        "mean_full_sequence_loss": 0.045260200090706346,
+        "optimizer_steps": 480
+      },
+      {
+        "epoch": 13,
+        "mean_full_sequence_loss": 0.0421772796427831,
+        "optimizer_steps": 520
+      },
+      {
+        "epoch": 14,
+        "mean_full_sequence_loss": 0.038522992935031655,
+        "optimizer_steps": 560
+      },
+      {
+        "epoch": 15,
+        "mean_full_sequence_loss": 0.03970142970792949,
+        "optimizer_steps": 600
+      },
+      {
+        "epoch": 16,
+        "mean_full_sequence_loss": 0.038685885211452845,
+        "optimizer_steps": 640
+      },
+      {
+        "epoch": 17,
+        "mean_full_sequence_loss": 0.04232912356965244,
+        "optimizer_steps": 680
+      },
+      {
+        "epoch": 18,
+        "mean_full_sequence_loss": 0.039745655050501226,
+        "optimizer_steps": 720
+      },
+      {
+        "epoch": 19,
+        "mean_full_sequence_loss": 0.0399675921536982,
+        "optimizer_steps": 760
+      },
+      {
+        "epoch": 20,
+        "mean_full_sequence_loss": 0.040305433236062525,
+        "optimizer_steps": 800
+      },
+      {
+        "epoch": 21,
+        "mean_full_sequence_loss": 0.03950007171370089,
+        "optimizer_steps": 840
+      },
+      {
+        "epoch": 22,
+        "mean_full_sequence_loss": 0.03940452197566628,
+        "optimizer_steps": 880
+      },
+      {
+        "epoch": 23,
+        "mean_full_sequence_loss": 0.03844233206473291,
+        "optimizer_steps": 920
+      },
+      {
+        "epoch": 24,
+        "mean_full_sequence_loss": 0.0388219203799963,
+        "optimizer_steps": 960
+      },
+      {
+        "epoch": 25,
+        "mean_full_sequence_loss": 0.04020289489999414,
+        "optimizer_steps": 1000
+      },
+      {
+        "epoch": 26,
+        "mean_full_sequence_loss": 0.03975315308198333,
+        "optimizer_steps": 1040
+      },
+      {
+        "epoch": 27,
+        "mean_full_sequence_loss": 0.039034391194581984,
+        "optimizer_steps": 1080
+      },
+      {
+        "epoch": 28,
+        "mean_full_sequence_loss": 0.03980302303098142,
+        "optimizer_steps": 1120
+      },
+      {
+        "epoch": 29,
+        "mean_full_sequence_loss": 0.0393445557449013,
+        "optimizer_steps": 1160
+      },
+      {
+        "epoch": 30,
+        "mean_full_sequence_loss": 0.03890626146458089,
+        "optimizer_steps": 1200
+      }
+    ],
+    "training_sequences_seen": 1200,
+    "training_tokens_seen": 118740
+  }
+}

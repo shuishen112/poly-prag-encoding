@@ -1,0 +1,44 @@
+{"documents": 10, "training_sequences": 40, "evaluation_questions": 40, "dataset_sha256": "b7517c8d726a6d7c0329f1b8ef019ecd12ba4a2530fe6a9c57add05c5b619c9b"}
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Starting poly3
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+{"epoch": 1, "mean_full_sequence_loss": 1.3639159858226777, "optimizer_steps": 40}
+{"epoch": 2, "mean_full_sequence_loss": 0.2837068550288677, "optimizer_steps": 80}
+{"epoch": 3, "mean_full_sequence_loss": 0.15525844329968094, "optimizer_steps": 120}
+{"epoch": 4, "mean_full_sequence_loss": 0.10391050856560469, "optimizer_steps": 160}
+{"epoch": 5, "mean_full_sequence_loss": 0.07828012956306338, "optimizer_steps": 200}
+{"epoch": 6, "mean_full_sequence_loss": 0.061427015764638784, "optimizer_steps": 240}
+{"epoch": 7, "mean_full_sequence_loss": 0.05262090028263629, "optimizer_steps": 280}
+{"epoch": 8, "mean_full_sequence_loss": 0.052232543425634506, "optimizer_steps": 320}
+{"epoch": 9, "mean_full_sequence_loss": 0.04922251123934984, "optimizer_steps": 360}
+{"epoch": 10, "mean_full_sequence_loss": 0.056740010343492034, "optimizer_steps": 400}
+{"epoch": 11, "mean_full_sequence_loss": 0.044775732513517144, "optimizer_steps": 440}
+{"epoch": 12, "mean_full_sequence_loss": 0.044619078002870086, "optimizer_steps": 480}
+{"epoch": 13, "mean_full_sequence_loss": 0.043254750594496724, "optimizer_steps": 520}
+{"epoch": 14, "mean_full_sequence_loss": 0.038171332748606804, "optimizer_steps": 560}
+{"epoch": 15, "mean_full_sequence_loss": 0.039861590368673205, "optimizer_steps": 600}
+{"epoch": 16, "mean_full_sequence_loss": 0.03853846690617502, "optimizer_steps": 640}
+{"epoch": 17, "mean_full_sequence_loss": 0.04102022792212665, "optimizer_steps": 680}
+{"epoch": 18, "mean_full_sequence_loss": 0.03832830460742116, "optimizer_steps": 720}
+{"epoch": 19, "mean_full_sequence_loss": 0.039565100800246, "optimizer_steps": 760}
+{"epoch": 20, "mean_full_sequence_loss": 0.04063430419191718, "optimizer_steps": 800}
+{"epoch": 21, "mean_full_sequence_loss": 0.037957316963002086, "optimizer_steps": 840}
+{"epoch": 22, "mean_full_sequence_loss": 0.03866579751484096, "optimizer_steps": 880}
+{"epoch": 23, "mean_full_sequence_loss": 0.03635665290057659, "optimizer_steps": 920}
+{"epoch": 24, "mean_full_sequence_loss": 0.03686701138503849, "optimizer_steps": 960}
+{"epoch": 25, "mean_full_sequence_loss": 0.0375819540116936, "optimizer_steps": 1000}
+{"epoch": 26, "mean_full_sequence_loss": 0.037121639028191565, "optimizer_steps": 1040}
+{"epoch": 27, "mean_full_sequence_loss": 0.03710673451423645, "optimizer_steps": 1080}
+{"epoch": 28, "mean_full_sequence_loss": 0.036934907035902145, "optimizer_steps": 1120}
+{"epoch": 29, "mean_full_sequence_loss": 0.03497193255461752, "optimizer_steps": 1160}
+{"epoch": 30, "mean_full_sequence_loss": 0.033324805181473495, "optimizer_steps": 1200}
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:628: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:633: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/workspace/.conda/envs/qmole/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:650: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+{"method": "poly3", "n": 40, "em": 0.325, "f1": 0.335, "adapter_parameters": 5289984, "router_parameters": 2772, "total_parameters": 5292756, "tensor_bytes": 21171024, "checkpoint_bytes": 21361447}

@@ -1,0 +1,482 @@
+[
+  {
+    "doc_id": "doc_01",
+    "question_id": "doc_01_location",
+    "kind": "paraphrase",
+    "question": "In which place can Aster Vale Observatory be found?",
+    "answers": [
+      "Cedar Bay"
+    ],
+    "prediction": "In New Hampshire",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_01",
+    "question_id": "doc_01_curator",
+    "kind": "paraphrase",
+    "question": "Name the person serving as curator at Aster Vale Observatory.",
+    "answers": [
+      "Mira Tal"
+    ],
+    "prediction": "Mira Tal.",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_01",
+    "question_id": "doc_01_color",
+    "kind": "paraphrase",
+    "question": "Which color identifies the signal used by Aster Vale Observatory?",
+    "answers": [
+      "amber"
+    ],
+    "prediction": "amber",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_01",
+    "question_id": "doc_01_contrast",
+    "kind": "interference",
+    "question": "The registry distinguishes Aster Vale Observatory from Aster Ridge Observatory. For Aster Vale Observatory specifically, who serves as curator?",
+    "answers": [
+      "Mira Tal"
+    ],
+    "prediction": "Mira Tal",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_02",
+    "question_id": "doc_02_location",
+    "kind": "paraphrase",
+    "question": "In which place can Aster Ridge Observatory be found?",
+    "answers": [
+      "Willow Quay"
+    ],
+    "prediction": "The Neral registry lists Aster Ridge Observatory, a observatory, at Willow Quay.",
+    "em": 0.0,
+    "f1": 0.3333333333333333
+  },
+  {
+    "doc_id": "doc_02",
+    "question_id": "doc_02_curator",
+    "kind": "paraphrase",
+    "question": "Name the person serving as curator at Aster Ridge Observatory.",
+    "answers": [
+      "Niko Venn"
+    ],
+    "prediction": "Neral Daviш",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_02",
+    "question_id": "doc_02_color",
+    "kind": "paraphrase",
+    "question": "Which color identifies the signal used by Aster Ridge Observatory?",
+    "answers": [
+      "violet"
+    ],
+    "prediction": "Vela West",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_02",
+    "question_id": "doc_02_contrast",
+    "kind": "interference",
+    "question": "The registry distinguishes Aster Ridge Observatory from Lumen Vale Observatory. For Aster Ridge Observatory specifically, who serves as curator?",
+    "answers": [
+      "Niko Venn"
+    ],
+    "prediction": "Neral Daviш",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_03",
+    "question_id": "doc_03_location",
+    "kind": "paraphrase",
+    "question": "In which place can Lumen Vale Observatory be found?",
+    "answers": [
+      "Maple Cove"
+    ],
+    "prediction": "In Maple Cove",
+    "em": 0.0,
+    "f1": 0.8
+  },
+  {
+    "doc_id": "doc_03",
+    "question_id": "doc_03_curator",
+    "kind": "paraphrase",
+    "question": "Name the person serving as curator at Lumen Vale Observatory.",
+    "answers": [
+      "Sora Pell"
+    ],
+    "prediction": "Sora Pell",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_03",
+    "question_id": "doc_03_color",
+    "kind": "paraphrase",
+    "question": "Which color identifies the signal used by Lumen Vale Observatory?",
+    "answers": [
+      "teal"
+    ],
+    "prediction": "teal",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_03",
+    "question_id": "doc_03_contrast",
+    "kind": "interference",
+    "question": "The registry distinguishes Lumen Vale Observatory from Lumen Ridge Observatory. For Lumen Vale Observatory specifically, who serves as curator?",
+    "answers": [
+      "Sora Pell"
+    ],
+    "prediction": "Sora Pell",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_04",
+    "question_id": "doc_04_location",
+    "kind": "paraphrase",
+    "question": "In which place can Lumen Ridge Observatory be found?",
+    "answers": [
+      "Birch Point"
+    ],
+    "prediction": "North Vale",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_04",
+    "question_id": "doc_04_curator",
+    "kind": "paraphrase",
+    "question": "Name the person serving as curator at Lumen Ridge Observatory.",
+    "answers": [
+      "Davi Renn"
+    ],
+    "prediction": "Vela West",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_04",
+    "question_id": "doc_04_color",
+    "kind": "paraphrase",
+    "question": "Which color identifies the signal used by Lumen Ridge Observatory?",
+    "answers": [
+      "silver"
+    ],
+    "prediction": "silver",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_04",
+    "question_id": "doc_04_contrast",
+    "kind": "interference",
+    "question": "The registry distinguishes Lumen Ridge Observatory from Orin North Seed Library. For Lumen Ridge Observatory specifically, who serves as curator?",
+    "answers": [
+      "Davi Renn"
+    ],
+    "prediction": "Vela West",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_05",
+    "question_id": "doc_05_location",
+    "kind": "paraphrase",
+    "question": "In which place can Orin North Seed Library be found?",
+    "answers": [
+      "Juniper Port"
+    ],
+    "prediction": "Juniper Port",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_05",
+    "question_id": "doc_05_curator",
+    "kind": "paraphrase",
+    "question": "Name the person serving as curator at Orin North Seed Library.",
+    "answers": [
+      "Tali Morn"
+    ],
+    "prediction": "Tali Morn",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_05",
+    "question_id": "doc_05_color",
+    "kind": "paraphrase",
+    "question": "Which color identifies the signal used by Orin North Seed Library?",
+    "answers": [
+      "copper"
+    ],
+    "prediction": "Indigo",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_05",
+    "question_id": "doc_05_contrast",
+    "kind": "interference",
+    "question": "The registry distinguishes Orin North Seed Library from Orin South Seed Library. For Orin North Seed Library specifically, who serves as curator?",
+    "answers": [
+      "Tali Morn"
+    ],
+    "prediction": "Tali Morn",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_06",
+    "question_id": "doc_06_location",
+    "kind": "paraphrase",
+    "question": "In which place can Orin South Seed Library be found?",
+    "answers": [
+      "Aspen Reach"
+    ],
+    "prediction": "Cedar Bay",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_06",
+    "question_id": "doc_06_curator",
+    "kind": "paraphrase",
+    "question": "Name the person serving as curator at Orin South Seed Library.",
+    "answers": [
+      "Rumi Dane"
+    ],
+    "prediction": "Rumi Dane",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_06",
+    "question_id": "doc_06_color",
+    "kind": "paraphrase",
+    "question": "Which color identifies the signal used by Orin South Seed Library?",
+    "answers": [
+      "indigo"
+    ],
+    "prediction": "Indigo",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_06",
+    "question_id": "doc_06_contrast",
+    "kind": "interference",
+    "question": "The registry distinguishes Orin South Seed Library from Orin West Seed Library. For Orin South Seed Library specifically, who serves as curator?",
+    "answers": [
+      "Rumi Dane"
+    ],
+    "prediction": "Rumi Dane",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_07",
+    "question_id": "doc_07_location",
+    "kind": "paraphrase",
+    "question": "In which place can Orin West Seed Library be found?",
+    "answers": [
+      "Elm Harbor"
+    ],
+    "prediction": "New York City",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_07",
+    "question_id": "doc_07_curator",
+    "kind": "paraphrase",
+    "question": "Name the person serving as curator at Orin West Seed Library.",
+    "answers": [
+      "Kira Sol"
+    ],
+    "prediction": "Kira Sol",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_07",
+    "question_id": "doc_07_color",
+    "kind": "paraphrase",
+    "question": "Which color identifies the signal used by Orin West Seed Library?",
+    "answers": [
+      "scarlet"
+    ],
+    "prediction": "Red",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_07",
+    "question_id": "doc_07_contrast",
+    "kind": "interference",
+    "question": "The registry distinguishes Orin West Seed Library from Vela North Archive. For Orin West Seed Library specifically, who serves as curator?",
+    "answers": [
+      "Kira Sol"
+    ],
+    "prediction": "Kira Sol",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_08",
+    "question_id": "doc_08_location",
+    "kind": "paraphrase",
+    "question": "In which place can Vela North Archive be found?",
+    "answers": [
+      "Pine Hollow"
+    ],
+    "prediction": "Jori Fen",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_08",
+    "question_id": "doc_08_curator",
+    "kind": "paraphrase",
+    "question": "Name the person serving as curator at Vela North Archive.",
+    "answers": [
+      "Jori Fen"
+    ],
+    "prediction": "Jori Fen",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_08",
+    "question_id": "doc_08_color",
+    "kind": "paraphrase",
+    "question": "Which color identifies the signal used by Vela North Archive?",
+    "answers": [
+      "ivory"
+    ],
+    "prediction": "ivory",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_08",
+    "question_id": "doc_08_contrast",
+    "kind": "interference",
+    "question": "The registry distinguishes Vela North Archive from Vela South Archive. For Vela North Archive specifically, who serves as curator?",
+    "answers": [
+      "Jori Fen"
+    ],
+    "prediction": "Jori Fen",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_09",
+    "question_id": "doc_09_location",
+    "kind": "paraphrase",
+    "question": "In which place can Vela South Archive be found?",
+    "answers": [
+      "Rowan Ford"
+    ],
+    "prediction": "Lumen Vale",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_09",
+    "question_id": "doc_09_curator",
+    "kind": "paraphrase",
+    "question": "Name the person serving as curator at Vela South Archive.",
+    "answers": [
+      "Lina Voss"
+    ],
+    "prediction": "Lina Voss",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_09",
+    "question_id": "doc_09_color",
+    "kind": "paraphrase",
+    "question": "Which color identifies the signal used by Vela South Archive?",
+    "answers": [
+      "cobalt"
+    ],
+    "prediction": "cobalt",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_09",
+    "question_id": "doc_09_contrast",
+    "kind": "interference",
+    "question": "The registry distinguishes Vela South Archive from Vela West Archive. For Vela South Archive specifically, who serves as curator?",
+    "answers": [
+      "Lina Voss"
+    ],
+    "prediction": "Lina Voss",
+    "em": 1.0,
+    "f1": 1.0
+  },
+  {
+    "doc_id": "doc_10",
+    "question_id": "doc_10_location",
+    "kind": "paraphrase",
+    "question": "In which place can Vela West Archive be found?",
+    "answers": [
+      "Hazel Strand"
+    ],
+    "prediction": "Aster Vale Observatory",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_10",
+    "question_id": "doc_10_curator",
+    "kind": "paraphrase",
+    "question": "Name the person serving as curator at Vela West Archive.",
+    "answers": [
+      "Enzo Marr"
+    ],
+    "prediction": "Alden Vale",
+    "em": 0.0,
+    "f1": 0.0
+  },
+  {
+    "doc_id": "doc_10",
+    "question_id": "doc_10_color",
+    "kind": "paraphrase",
+    "question": "Which color identifies the signal used by Vela West Archive?",
+    "answers": [
+      "saffron"
+    ],
+    "prediction": "Vela West Archive identifies its signal with saffron.",
+    "em": 0.0,
+    "f1": 0.2222222222222222
+  },
+  {
+    "doc_id": "doc_10",
+    "question_id": "doc_10_contrast",
+    "kind": "interference",
+    "question": "The registry distinguishes Vela West Archive from Aster Vale Observatory. For Vela West Archive specifically, who serves as curator?",
+    "answers": [
+      "Enzo Marr"
+    ],
+    "prediction": "Aster Vale Observatory",
+    "em": 0.0,
+    "f1": 0.0
+  }
+]

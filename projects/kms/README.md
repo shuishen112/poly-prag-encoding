@@ -12,6 +12,9 @@
 
 **What is this?** This repository provides code for training Knowledge Modules (KMs), which are lightweight LoRA adapters that store document level information. They are trained *offline* and can match the performance of Retrieval-Augmented Generation (RAG) approaches. They are trained using a combination of (i) synthetic data generation and (ii) Deep Context Distillation. 
 
+For a small PRAG-style full-sequence LM comparison of ten document LoRAs versus
+two or three shared Poly skills, see the [Poly encoding case study](../poly_encoding/README.en.md).
+
 
 **Table of contents**
 - [Setup](#setup)

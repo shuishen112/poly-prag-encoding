@@ -1,0 +1,27 @@
+{
+  "model": "models/Qwen2.5-1.5B-Instruct",
+  "shared_checkpoint": "runs/poly_encoding/exploratory_shared_30ep/shared/adapter.pt",
+  "data": "/workspace/poly-prag-case-20261130/projects/poly_encoding/data/ten_documents.json",
+  "output_dir": "runs/poly_encoding/poly_equivalence_audit",
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "local_files_only": true,
+  "seed": 42,
+  "max_length": 1024,
+  "max_new_tokens": 32,
+  "started_at": "2026-11-30T15:34:24.628881+00:00",
+  "study_type": "representation and initialization diagnostic; no independently trained Poly scores",
+  "dataset_sha256": "b7517c8d726a6d7c0329f1b8ef019ecd12ba4a2530fe6a9c57add05c5b619c9b",
+  "shared_checkpoint_sha256": "256e5e41fd0dc0f019c252590690dec8ba8b4364346a7f3cffdd0f19005f284f",
+  "rank": 2,
+  "alpha": 32,
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.48.0"
+  },
+  "source_sha256": {
+    "audit_poly.py": "bd2dc8305639f80ad07dc9973bb57dbfbdad810ff94780cb7bcaeef9cf597fcc",
+    "case_study.py": "187f982676b30401e742b963704bf4f407901066b56216df1684ce3f07e79b28",
+    "data.py": "263a7c5d645386912108c617d1d96ce35990474bafd9a7a568c3aeabc277f1d1"
+  }
+}

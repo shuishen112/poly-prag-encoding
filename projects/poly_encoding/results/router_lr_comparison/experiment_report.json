@@ -1,0 +1,224 @@
+{
+  "scope": "Two predeclared router-only learning-rate ablations on the same 40 held-out questions; inference router ablations are not separately trained scores. One seed case study, not a hyperparameter optimum.",
+  "validation": {
+    "only_router_learning_rate_differs": true,
+    "training_sources_identical": true,
+    "initialization_records_identical": true,
+    "question_records_identical": true
+  },
+  "runs": {
+    "baseline": {
+      "router_lr": 0.0003,
+      "qa": {
+        "n": 40,
+        "em": 0.375,
+        "f1": 0.45689337408377656
+      },
+      "by_kind": {
+        "interference": {
+          "n": 10,
+          "em": 0.3,
+          "f1": 0.38076923076923075
+        },
+        "paraphrase": {
+          "n": 30,
+          "em": 0.4,
+          "f1": 0.48226808852195846
+        }
+      },
+      "mean_abs_q": 0.007753071827547891,
+      "mean_normalized_entropy": 0.9999124538213359,
+      "normalized_document_JS": 8.544730229381948e-05,
+      "weight_range": [
+        0.4778275489807129,
+        0.5221724510192871
+      ],
+      "final_training_loss": 0.007882752801970127,
+      "score_changes_vs_baseline": {
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "newly_exact_correct": 0,
+        "lost_exact_correct": 0,
+        "raw_prediction_changes": 0
+      },
+      "inference_ablation": {
+        "learned": {
+          "n": 40,
+          "em": 0.375,
+          "f1": 0.4568933740837765
+        },
+        "uniform": {
+          "n": 40,
+          "em": 0.5,
+          "f1": 0.545
+        },
+        "cyclic_permuted": {
+          "n": 40,
+          "em": 0.4,
+          "f1": 0.445
+        }
+      },
+      "post_training_router_gradient_l2_range": [
+        0.0014030035887286393,
+        0.005195114328556265
+      ],
+      "all_four_selected_router_gradients_nonzero": true,
+      "any_probe_specialization_clipped": false,
+      "router_numerics": {
+        "scope": "Known task rows only; the unused fallback row is excluded",
+        "known_logit_min": -0.08921156078577042,
+        "known_logit_max": 0.08824143558740616,
+        "sigmoid_saturation_fraction_below_1e_minus4_or_above_1_minus_1e_minus4": 0.0,
+        "normalized_weight_sum_min": 0.9999999403953552,
+        "normalized_weight_sum_max": 1.0
+      },
+      "mean_factor_relative_perturbation": {
+        "A": 0.015348979989638896,
+        "B": 0.026750806863884025
+      },
+      "adaptation_tensors_restored_exactly": true
+    },
+    "router10x": {
+      "router_lr": 0.003,
+      "qa": {
+        "n": 40,
+        "em": 0.325,
+        "f1": 0.4208621084797556
+      },
+      "by_kind": {
+        "interference": {
+          "n": 10,
+          "em": 0.5,
+          "f1": 0.563529411764706
+        },
+        "paraphrase": {
+          "n": 30,
+          "em": 0.26666666666666666,
+          "f1": 0.3733063407181054
+        }
+      },
+      "mean_abs_q": 0.03790418363752819,
+      "mean_normalized_entropy": 0.998172235084734,
+      "normalized_document_JS": 0.0017833320859199189,
+      "weight_range": [
+        0.41399332880973816,
+        0.5860066413879395
+      ],
+      "final_training_loss": 0.008101005362050273,
+      "score_changes_vs_baseline": {
+        "em_delta": -0.04999999999999999,
+        "f1_delta": -0.03603126560402098,
+        "newly_exact_correct": 3,
+        "lost_exact_correct": 5,
+        "raw_prediction_changes": 27
+      },
+      "inference_ablation": {
+        "learned": {
+          "n": 40,
+          "em": 0.325,
+          "f1": 0.42086210847975547
+        },
+        "uniform": {
+          "n": 40,
+          "em": 0.15,
+          "f1": 0.17727272727272728
+        },
+        "cyclic_permuted": {
+          "n": 40,
+          "em": 0.1,
+          "f1": 0.1
+        }
+      },
+      "post_training_router_gradient_l2_range": [
+        0.0008193083095404004,
+        0.0023753564508095146
+      ],
+      "all_four_selected_router_gradients_nonzero": true,
+      "any_probe_specialization_clipped": false,
+      "router_numerics": {
+        "scope": "Known task rows only; the unused fallback row is excluded",
+        "known_logit_min": -0.35113441944122314,
+        "known_logit_max": 0.3423141539096832,
+        "sigmoid_saturation_fraction_below_1e_minus4_or_above_1_minus_1e_minus4": 0.0,
+        "normalized_weight_sum_min": 0.9999998807907104,
+        "normalized_weight_sum_max": 1.0000001192092896
+      },
+      "mean_factor_relative_perturbation": {
+        "A": 0.05230129412527938,
+        "B": 0.07278142106513712
+      },
+      "adaptation_tensors_restored_exactly": true
+    },
+    "router100x": {
+      "router_lr": 0.03,
+      "qa": {
+        "n": 40,
+        "em": 0.475,
+        "f1": 0.5500742721330957
+      },
+      "by_kind": {
+        "interference": {
+          "n": 10,
+          "em": 0.6,
+          "f1": 0.6799999999999999
+        },
+        "paraphrase": {
+          "n": 30,
+          "em": 0.43333333333333335,
+          "f1": 0.5067656961774609
+        }
+      },
+      "mean_abs_q": 0.15063265744774115,
+      "mean_normalized_entropy": 0.9721812949190317,
+      "normalized_document_JS": 0.0262088504128536,
+      "weight_range": [
+        0.2001389116048813,
+        0.7998611330986023
+      ],
+      "final_training_loss": 0.008320896259783694,
+      "score_changes_vs_baseline": {
+        "em_delta": 0.09999999999999998,
+        "f1_delta": 0.09318089804931912,
+        "newly_exact_correct": 6,
+        "lost_exact_correct": 2,
+        "raw_prediction_changes": 26
+      },
+      "inference_ablation": {
+        "learned": {
+          "n": 40,
+          "em": 0.475,
+          "f1": 0.5500742721330956
+        },
+        "uniform": {
+          "n": 40,
+          "em": 0.1,
+          "f1": 0.1
+        },
+        "cyclic_permuted": {
+          "n": 40,
+          "em": 0.0,
+          "f1": 0.0
+        }
+      },
+      "post_training_router_gradient_l2_range": [
+        0.000528968746658483,
+        0.0015019288986460944
+      ],
+      "all_four_selected_router_gradients_nonzero": true,
+      "any_probe_specialization_clipped": false,
+      "router_numerics": {
+        "scope": "Known task rows only; the unused fallback row is excluded",
+        "known_logit_min": -1.4227687120437622,
+        "known_logit_max": 1.2438737154006958,
+        "sigmoid_saturation_fraction_below_1e_minus4_or_above_1_minus_1e_minus4": 0.0,
+        "normalized_weight_sum_min": 0.9999998807907104,
+        "normalized_weight_sum_max": 1.0000001192092896
+      },
+      "mean_factor_relative_perturbation": {
+        "A": 0.1557407315270396,
+        "B": 0.17301454887232848
+      },
+      "adaptation_tensors_restored_exactly": true
+    }
+  }
+}

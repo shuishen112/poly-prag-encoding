@@ -1,0 +1,340 @@
+{
+  "shared": {
+    "overall": {
+      "n": 40,
+      "em": 0.525,
+      "f1": 0.5588888888888889
+    },
+    "by_document": {
+      "doc_01": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_02": {
+        "n": 4,
+        "em": 0.0,
+        "f1": 0.08333333333333333
+      },
+      "doc_03": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.95
+      },
+      "doc_04": {
+        "n": 4,
+        "em": 0.25,
+        "f1": 0.25
+      },
+      "doc_05": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_06": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_07": {
+        "n": 4,
+        "em": 0.5,
+        "f1": 0.5
+      },
+      "doc_08": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_09": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_10": {
+        "n": 4,
+        "em": 0.0,
+        "f1": 0.05555555555555555
+      }
+    },
+    "by_kind": {
+      "interference": {
+        "n": 10,
+        "em": 0.7,
+        "f1": 0.7
+      },
+      "paraphrase": {
+        "n": 30,
+        "em": 0.4666666666666667,
+        "f1": 0.5118518518518518
+      }
+    },
+    "control": "restored independently trained shared checkpoint"
+  },
+  "poly1": {
+    "overall": {
+      "n": 40,
+      "em": 0.525,
+      "f1": 0.5588888888888889
+    },
+    "by_document": {
+      "doc_01": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_02": {
+        "n": 4,
+        "em": 0.0,
+        "f1": 0.08333333333333333
+      },
+      "doc_03": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.95
+      },
+      "doc_04": {
+        "n": 4,
+        "em": 0.25,
+        "f1": 0.25
+      },
+      "doc_05": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_06": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_07": {
+        "n": 4,
+        "em": 0.5,
+        "f1": 0.5
+      },
+      "doc_08": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_09": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_10": {
+        "n": 4,
+        "em": 0.0,
+        "f1": 0.05555555555555555
+      }
+    },
+    "by_kind": {
+      "interference": {
+        "n": 10,
+        "em": 0.7,
+        "f1": 0.7
+      },
+      "paraphrase": {
+        "n": 30,
+        "em": 0.4666666666666667,
+        "f1": 0.5118518518518518
+      }
+    },
+    "control": "trained shared factors replicated into all skills, uniform frozen gates; no Poly training",
+    "prediction_mismatches_vs_shared": 0,
+    "mismatched_question_ids": [],
+    "last_token_logit_differences_vs_shared": {
+      "doc_01_location": {
+        "max_abs": 0.0,
+        "rms": 0.0
+      },
+      "doc_06_location": {
+        "max_abs": 0.0,
+        "rms": 0.0
+      },
+      "doc_10_location": {
+        "max_abs": 0.0,
+        "rms": 0.0
+      }
+    }
+  },
+  "poly2": {
+    "overall": {
+      "n": 40,
+      "em": 0.525,
+      "f1": 0.5588888888888889
+    },
+    "by_document": {
+      "doc_01": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_02": {
+        "n": 4,
+        "em": 0.0,
+        "f1": 0.08333333333333333
+      },
+      "doc_03": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.95
+      },
+      "doc_04": {
+        "n": 4,
+        "em": 0.25,
+        "f1": 0.25
+      },
+      "doc_05": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_06": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_07": {
+        "n": 4,
+        "em": 0.5,
+        "f1": 0.5
+      },
+      "doc_08": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_09": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_10": {
+        "n": 4,
+        "em": 0.0,
+        "f1": 0.05555555555555555
+      }
+    },
+    "by_kind": {
+      "interference": {
+        "n": 10,
+        "em": 0.7,
+        "f1": 0.7
+      },
+      "paraphrase": {
+        "n": 30,
+        "em": 0.4666666666666667,
+        "f1": 0.5118518518518518
+      }
+    },
+    "control": "trained shared factors replicated into all skills, uniform frozen gates; no Poly training",
+    "prediction_mismatches_vs_shared": 0,
+    "mismatched_question_ids": [],
+    "last_token_logit_differences_vs_shared": {
+      "doc_01_location": {
+        "max_abs": 0.0,
+        "rms": 0.0
+      },
+      "doc_06_location": {
+        "max_abs": 0.0,
+        "rms": 0.0
+      },
+      "doc_10_location": {
+        "max_abs": 0.0,
+        "rms": 0.0
+      }
+    }
+  },
+  "poly3": {
+    "overall": {
+      "n": 40,
+      "em": 0.525,
+      "f1": 0.5588888888888889
+    },
+    "by_document": {
+      "doc_01": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_02": {
+        "n": 4,
+        "em": 0.0,
+        "f1": 0.08333333333333333
+      },
+      "doc_03": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.95
+      },
+      "doc_04": {
+        "n": 4,
+        "em": 0.25,
+        "f1": 0.25
+      },
+      "doc_05": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_06": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_07": {
+        "n": 4,
+        "em": 0.5,
+        "f1": 0.5
+      },
+      "doc_08": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_09": {
+        "n": 4,
+        "em": 0.75,
+        "f1": 0.75
+      },
+      "doc_10": {
+        "n": 4,
+        "em": 0.0,
+        "f1": 0.05555555555555555
+      }
+    },
+    "by_kind": {
+      "interference": {
+        "n": 10,
+        "em": 0.7,
+        "f1": 0.7
+      },
+      "paraphrase": {
+        "n": 30,
+        "em": 0.4666666666666667,
+        "f1": 0.5118518518518518
+      }
+    },
+    "control": "trained shared factors replicated into all skills, uniform frozen gates; no Poly training",
+    "prediction_mismatches_vs_shared": 1,
+    "mismatched_question_ids": [
+      "doc_04_color"
+    ],
+    "last_token_logit_differences_vs_shared": {
+      "doc_01_location": {
+        "max_abs": 0.21875,
+        "rms": 0.04680829122662544
+      },
+      "doc_06_location": {
+        "max_abs": 0.21875,
+        "rms": 0.040237899869680405
+      },
+      "doc_10_location": {
+        "max_abs": 0.1875,
+        "rms": 0.03612830489873886
+      }
+    }
+  }
+}

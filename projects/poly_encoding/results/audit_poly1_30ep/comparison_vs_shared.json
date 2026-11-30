@@ -1,0 +1,23 @@
+{
+  "control": "Independently train actual one-skill Poly for30epochs with same base,seed42,data,order,optimizer and hyperparameters as original shared run",
+  "shared_overall": {
+    "n": 40,
+    "em": 0.525,
+    "f1": 0.5588888888888889
+  },
+  "poly1_overall": {
+    "n": 40,
+    "em": 0.525,
+    "f1": 0.5588888888888889
+  },
+  "epochs_compared": 30,
+  "training_logs_exactly_equal": true,
+  "maximum_epoch_mean_loss_difference": 0.0,
+  "raw_prediction_mismatches": 0,
+  "adaptation_tensors_compared": 168,
+  "maximum_adapter_tensor_difference": 0.0,
+  "source_runs": {
+    "shared": "/workspace/poly-prag-case-20261130/runs/poly_encoding/exploratory_shared_30ep/shared",
+    "poly1": "/workspace/poly-prag-case-20261130/runs/poly_encoding/audit_poly1_30ep/poly1"
+  }
+}
