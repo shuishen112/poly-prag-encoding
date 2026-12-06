@@ -1,0 +1,70 @@
+{
+  "schema": "poly_topic_study_protocol_v1",
+  "purpose": "Test content/route organization and functional routing in frozen Poly checkpoints; not equivalence to LDA",
+  "data_sha256": "9c2960e46bafef08bb8f60ce38f297e935c2ed7fe137fb1f24097a07a7e04dd8",
+  "training_steps_added": 0,
+  "primary_run": "hash10",
+  "secondary_run": "query3",
+  "semantic_primary": {
+    "text": "Original retrieved passage only; no benchmark questions or gold labels",
+    "teacher": "LatentDirichletAllocation",
+    "topics": 8,
+    "seed": 42,
+    "learning_method": "batch",
+    "max_iter": 50,
+    "vectorizer": {
+      "stop_words": "english",
+      "min_df": 3,
+      "max_df": 0.9,
+      "max_features": 5000,
+      "token_pattern": "alphabetic words of length >=3"
+    },
+    "comparison_unit": "Within-bank document pairs; mean bank Spearman correlation",
+    "route_features": "All 84 q=w0-w1 coordinates, with full vectors permuted together",
+    "exclude_exact_duplicate_passage_pairs": true,
+    "permutations": 1999,
+    "bank_bootstrap_samples": 10000,
+    "permutation_seed": 42,
+    "collapsed_bank_policy": "Record and contribute zero correlation",
+    "controls": [
+      "TF-IDF similarity",
+      "LDA topic counts 4 and 12",
+      "LDA8 seed43",
+      "all pairs",
+      "exclude TF-IDF cosine above0.8",
+      "actual training text teacher",
+      "adapter-update geometry",
+      "training position and token exposure"
+    ]
+  },
+  "causal": {
+    "mode": "prag parameter-only; same official prompts/scorer and greedy20-token decoding",
+    "merge": "Common term once per participating bank in every arm",
+    "hash10_arms": [
+      "native",
+      "common_only",
+      "shuffle_17",
+      "shuffle_29",
+      "shuffle_43",
+      "topic_near",
+      "topic_far"
+    ],
+    "query3_arms": [
+      "native",
+      "common_only",
+      "bank_mean"
+    ],
+    "shuffle": "Whole84D route vector within its original bank; deterministic derangement preserving all routes and interlayer structure",
+    "topic_near_far": "Full donor bijections with no fixed point, minimizing/maximizing total LDA8seed42 Hellinger distance within each bank",
+    "query3_shuffle": "Structural null: all three bank members are retrieved, so permutations preserve sum(q) and sum(q^2); verified mathematically instead of an extra GPU arm",
+    "native_replay": "Require all300 raw predictions and score fields to equal the prior common-once baseline before running other arms"
+  },
+  "interpretation": [
+    "Content association is observational and may reflect lexical identity or training dynamics",
+    "Random route exchange tests correct document-to-route assignment, not topic semantics by itself",
+    "Near/far exchange also changes route/update distance and is not a pure semantic intervention",
+    "All PopQA evaluation questions ask occupations; no broad topic-generalization claim",
+    "Different banks and layers have no aligned global topic coordinates",
+    "Report every prespecified arm and sensitivity, without selecting the best seed"
+  ]
+}

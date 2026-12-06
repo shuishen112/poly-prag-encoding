@@ -1,0 +1,367 @@
+{
+  "scope": "CPU checkpoint-logit sigmoid versus native CUDA sigmoid; inference always uses captured native CUDA routes",
+  "absolute_tolerance": 5e-07,
+  "maximum_absolute_difference": 1.1920928955078125e-07,
+  "banks": [
+    {
+      "bank": "bank_000",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_001",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_002",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_003",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_004",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_005",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_006",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_007",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_008",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_009",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_010",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_011",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_012",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_013",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_014",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_015",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_016",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_017",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_018",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_019",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_020",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_021",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_022",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_023",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_024",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_025",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_026",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_027",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_028",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_029",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_030",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_031",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_032",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_033",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_034",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_035",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_036",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_037",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_038",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_039",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_040",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_041",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_042",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_043",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_044",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_045",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_046",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_047",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_048",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_049",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_050",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_051",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_052",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_053",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_054",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_055",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_056",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_057",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_058",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_059",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_060",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_061",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_062",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_063",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_064",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_065",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_066",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_067",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_068",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_069",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_070",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_071",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_072",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_073",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_074",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_075",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_076",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_077",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_078",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_079",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_080",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_081",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_082",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_083",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_084",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_085",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_086",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_087",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_088",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    },
+    {
+      "bank": "bank_089",
+      "cpu_export_vs_cuda_capture_max_abs": 1.1920928955078125e-07
+    }
+  ]
+}

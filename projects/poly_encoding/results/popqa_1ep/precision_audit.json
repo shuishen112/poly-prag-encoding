@@ -1,0 +1,18 @@
+{
+  "scope": "Fresh-process import replay; not a historical live-process trace",
+  "torch_default": "highest",
+  "after_official_imports": "highest",
+  "official_source_sha256": {
+    "src/root_dir_path.py": "d69e467edea9663aad3dabc960aacc001dc6d49a58e44562be860c18724aa3cc",
+    "src/prompt_template.py": "c80f90e693c1c929573cc5edcef4724775ffe9a02940d11bfbb591b733e2dbc0",
+    "src/utils.py": "93eb3ff0082ca42e5e61465ede326f41bf41b6957453ddcf7f759e96253421e9",
+    "src/encode.py": "77d999f342df4f7657ac1dfc2f81cd609c77d35835c3cf19781af5f56ae33d50",
+    "src/inference.py": "6aa49a2b8be213392daee39d7f9345f7d66e8f1eec64b23a4724565655fee4f9"
+  },
+  "after_mttl_import": "high",
+  "after_explicit_poly_pin": "highest",
+  "precision_environment_overrides": {
+    "NVIDIA_TF32_OVERRIDE": null,
+    "TORCH_ALLOW_TF32_CUBLAS_OVERRIDE": null
+  }
+}

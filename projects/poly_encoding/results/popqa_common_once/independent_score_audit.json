@@ -1,0 +1,307 @@
+{
+  "passed": true,
+  "scope": "Independent post-run scoring and paired-comparison audit; no model execution or training changes.",
+  "scorer": {
+    "source_url": "https://github.com/oneal2000/PRAG/blob/43d7e143383040cbe16f800cd2139575f154184b/src/utils.py",
+    "sha256": "93eb3ff0082ca42e5e61465ede326f41bf41b6957453ddcf7f759e96253421e9",
+    "execution": "Executed actual author BaseDataset and evaluate AST nodes; standard-library max adapter for nonempty numeric np.max call."
+  },
+  "input_sha256": {
+    "checkpoint_inventory_before.json": "4a8642fe24da3a39d3f50d1cad9ebe7cb613d9c615bc3e99d5b3ce86d24ac0cf",
+    "checkpoint_inventory_after.json": "4a8642fe24da3a39d3f50d1cad9ebe7cb613d9c615bc3e99d5b3ce86d24ac0cf",
+    "ablation.json": "f04b5e8fea180ece25a655c6b9a59c72dcff26fc1165cfb25c244e1a6d0b473c",
+    "verification.json": "9d23dc1dcd4e8886fe9bc80ead55c88f6e2e2f08b4be6c2076381feb013a18bd",
+    "prag_common_once": "8b4d7dc54624df11de2b28b5f811b361de7a2d48c433053ff30c7d493d37e694",
+    "prag_original_sum": "001fb25d5338fb58034eb0364a122d5eac6f54bca567e490b03045b302f952d8",
+    "prag_official": "d973765aaa12e5c66b818279a21013e3229efb2fd227b0e601f705d71c7f75cf",
+    "prag_common_once_metrics": "7c64fa8090a631cd9853b1af09f6f31ea3d876a4922d6dbcfc017bdfdf645ff3",
+    "prag_original_sum_replay": "001fb25d5338fb58034eb0364a122d5eac6f54bca567e490b03045b302f952d8",
+    "combine_common_once": "5c702658063f1e94e535d48b494676a22b7f8c537bf724889fe80588a58d189d",
+    "combine_original_sum": "7d6eae3014d316bc471ccb0bcf4208dbcbc0b9bd9d6ae14be6909cdbade5f3df",
+    "combine_official": "2c42788e2111a9cf1ba6558afddac48dfef4a1b924b7e8d1818e939e6438a3a9",
+    "combine_common_once_metrics": "1e8eea6b8f7ae884f56e56916975d2a1305f4532b05e48735d2f724a4bd693e9"
+  },
+  "methods": {
+    "prag": {
+      "rescore": {
+        "common_once": {
+          "generations": 300,
+          "fields": [
+            "eval_predict",
+            "em",
+            "f1",
+            "prec",
+            "recall"
+          ],
+          "discrepancies": []
+        },
+        "original_sum": {
+          "generations": 300,
+          "fields": [
+            "eval_predict",
+            "em",
+            "f1",
+            "prec",
+            "recall"
+          ],
+          "discrepancies": []
+        },
+        "official": {
+          "generations": 300,
+          "fields": [
+            "eval_predict",
+            "em",
+            "f1",
+            "prec",
+            "recall"
+          ],
+          "discrepancies": []
+        }
+      },
+      "pairing": {
+        "questions": 300,
+        "ordered_ids_questions_aliases_identical": true,
+        "retrieval_identical": true
+      },
+      "versus_original_sum": {
+        "n": 300,
+        "left": {
+          "em": 0.02,
+          "f1": 0.039490740740740736,
+          "prec": 0.034581630987977736,
+          "recall": 0.07833333333333334
+        },
+        "right": {
+          "em": 0.10333333333333333,
+          "f1": 0.15651012223071048,
+          "prec": 0.13980668541697955,
+          "recall": 0.245
+        },
+        "delta_right_minus_left": {
+          "em": {
+            "mean": 0.08333333333333333,
+            "percentage_points": 8.333333333333332,
+            "paired_bootstrap_95_ci": [
+              0.05,
+              0.12
+            ]
+          },
+          "f1": {
+            "mean": 0.11701938148996974,
+            "percentage_points": 11.701938148996973,
+            "paired_bootstrap_95_ci": [
+              0.08125918463344935,
+              0.15474448281837985
+            ]
+          }
+        },
+        "exact_match_disagreements": {
+          "both_correct": 3,
+          "right_only_correct": 28,
+          "left_only_correct": 3,
+          "both_incorrect": 266,
+          "exact_mcnemar_two_sided_p": 4.649162292480469e-06
+        }
+      },
+      "versus_official": {
+        "n": 300,
+        "left": {
+          "em": 0.05,
+          "f1": 0.09357323232323234,
+          "prec": 0.08126699226699227,
+          "recall": 0.16666666666666666
+        },
+        "right": {
+          "em": 0.10333333333333333,
+          "f1": 0.15651012223071048,
+          "prec": 0.13980668541697955,
+          "recall": 0.245
+        },
+        "delta_right_minus_left": {
+          "em": {
+            "mean": 0.05333333333333334,
+            "percentage_points": 5.333333333333334,
+            "paired_bootstrap_95_ci": [
+              0.016666666666666666,
+              0.09
+            ]
+          },
+          "f1": {
+            "mean": 0.06293688990747814,
+            "percentage_points": 6.293688990747814,
+            "paired_bootstrap_95_ci": [
+              0.02487965173443116,
+              0.10155182532609
+            ]
+          }
+        },
+        "exact_match_disagreements": {
+          "both_correct": 6,
+          "right_only_correct": 25,
+          "left_only_correct": 9,
+          "both_incorrect": 260,
+          "exact_mcnemar_two_sided_p": 0.00904118549078703
+        }
+      },
+      "saved_metrics_match_independent_aggregate": true,
+      "original_sum_replay": {
+        "rescore_discrepancies": [],
+        "entire_prediction_rows_identical": true,
+        "differing_test_ids": []
+      }
+    },
+    "combine": {
+      "rescore": {
+        "common_once": {
+          "generations": 300,
+          "fields": [
+            "eval_predict",
+            "em",
+            "f1",
+            "prec",
+            "recall"
+          ],
+          "discrepancies": []
+        },
+        "original_sum": {
+          "generations": 300,
+          "fields": [
+            "eval_predict",
+            "em",
+            "f1",
+            "prec",
+            "recall"
+          ],
+          "discrepancies": []
+        },
+        "official": {
+          "generations": 300,
+          "fields": [
+            "eval_predict",
+            "em",
+            "f1",
+            "prec",
+            "recall"
+          ],
+          "discrepancies": []
+        }
+      },
+      "pairing": {
+        "questions": 300,
+        "ordered_ids_questions_aliases_identical": true,
+        "retrieval_identical": true
+      },
+      "versus_original_sum": {
+        "n": 300,
+        "left": {
+          "em": 0.04,
+          "f1": 0.061000000000000006,
+          "prec": 0.05511111111111112,
+          "recall": 0.07833333333333334
+        },
+        "right": {
+          "em": 0.09666666666666666,
+          "f1": 0.1967352304558187,
+          "prec": 0.1634590455840456,
+          "recall": 0.3566666666666667
+        },
+        "delta_right_minus_left": {
+          "em": {
+            "mean": 0.056666666666666664,
+            "percentage_points": 5.666666666666666,
+            "paired_bootstrap_95_ci": [
+              0.023333333333333334,
+              0.09
+            ]
+          },
+          "f1": {
+            "mean": 0.1357352304558187,
+            "percentage_points": 13.57352304558187,
+            "paired_bootstrap_95_ci": [
+              0.1005009154924596,
+              0.1717527539045921
+            ]
+          }
+        },
+        "exact_match_disagreements": {
+          "both_correct": 8,
+          "right_only_correct": 21,
+          "left_only_correct": 4,
+          "both_incorrect": 267,
+          "exact_mcnemar_two_sided_p": 0.0009105205535888672
+        }
+      },
+      "versus_official": {
+        "n": 300,
+        "left": {
+          "em": 0.07,
+          "f1": 0.20158035483035483,
+          "prec": 0.16126699226699226,
+          "recall": 0.38666666666666666
+        },
+        "right": {
+          "em": 0.09666666666666666,
+          "f1": 0.1967352304558187,
+          "prec": 0.1634590455840456,
+          "recall": 0.3566666666666667
+        },
+        "delta_right_minus_left": {
+          "em": {
+            "mean": 0.02666666666666667,
+            "percentage_points": 2.666666666666667,
+            "paired_bootstrap_95_ci": [
+              -8.333333333325737e-05,
+              0.056666666666666664
+            ]
+          },
+          "f1": {
+            "mean": -0.004845124374536138,
+            "percentage_points": -0.48451243745361383,
+            "paired_bootstrap_95_ci": [
+              -0.03445899152590329,
+              0.025282127499406896
+            ]
+          }
+        },
+        "exact_match_disagreements": {
+          "both_correct": 15,
+          "right_only_correct": 14,
+          "left_only_correct": 6,
+          "both_incorrect": 265,
+          "exact_mcnemar_two_sided_p": 0.11531829833984375
+        }
+      },
+      "saved_metrics_match_independent_aggregate": true
+    }
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 42,
+    "unit": "question pair",
+    "interval": "95% percentile with linear interpolation",
+    "scope": "One fixed trained run; does not measure training-seed variability."
+  },
+  "provenance": {
+    "assertions": {
+      "recorded_checkpoint_inventory_unchanged": true,
+      "checkpoint_count_is_300": true,
+      "all_recorded_checkpoint_sizes_and_hashes_valid": true,
+      "historical_training_metadata_hashes_match": true,
+      "frozen_training_configs_match": true,
+      "new_helper_hash_matches": true,
+      "zero_training_steps_recorded": true,
+      "supplied_verification_passed": true
+    },
+    "per_variant_config_match": {
+      "common_once": true,
+      "original_sum_replay": true
+    },
+    "metadata_hash_match": {
+      "config.json": true,
+      "dataset_manifest.json": true,
+      "training.jsonl": true
+    },
+    "boundary": "Checkpoint inventories were computed on the remote server by the inference runner; this local independent audit verifies inventory equality and metadata/source consistency, and does not reread remote weight files."
+  },
+  "total_independently_rescored_generations": 2100
+}

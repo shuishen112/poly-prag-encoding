@@ -1,0 +1,278 @@
+{
+  "status": "complete",
+  "questions": 300,
+  "passage_occurrences": 900,
+  "banks": 300,
+  "latent_experts_per_bank": 2,
+  "total_latent_experts": 600,
+  "training_steps_added": 0,
+  "merge_change": "Pure common coefficient 3 -> 1 per query bank",
+  "formulas": {
+    "training_run": "/workspace/poly-prag-case-20261130/runs/popqa_reproduction/poly2cr_query3_1ep_ieee",
+    "training_config_sha256": "ff44ffbb55413dae5a07d7448075cc50337b6321d06e51f7e2f56bc75b6c8333",
+    "checkpoint_count": 300,
+    "training_steps_added": 0,
+    "scope": "Inference only; identical trained factors and document routing",
+    "original_update": "k AcBc + sum(q)(AcDb+DaBc) + sum(q^2)DaDb",
+    "common_once_update": "AcBc + sum(q)(AcDb+DaBc) + sum(q^2)DaDb",
+    "changed_coefficient": "Pure common AcBc count: 3 to 1 within each query bank",
+    "unchanged": [
+      "backbone",
+      "factor tensors",
+      "router tensors",
+      "retrieval",
+      "prompts",
+      "scoring",
+      "greedy decoding",
+      "alpha/rank scaling",
+      "cross terms",
+      "residual-squared term"
+    ],
+    "new_source_sha256": {
+      "popqa_common_once.py": "f3db8c66a43e6df84f320f4c1cf596670b8f8cb04f249fdfc9037b03d0e3ae73"
+    },
+    "configuration_note": "Per-variant config.json remains the frozen training configuration; inference change is recorded here"
+  },
+  "methods": {
+    "prag": {
+      "metrics": {
+        "original_sum": {
+          "em": 0.02,
+          "f1": 0.039490740740740736
+        },
+        "common_once": {
+          "em": 0.10333333333333333,
+          "f1": 0.15651012223071048
+        },
+        "local_prag": {
+          "em": 0.05,
+          "f1": 0.09357323232323234
+        }
+      },
+      "comparisons": {
+        "original_sum": {
+          "baseline": "original_sum",
+          "treatment": "common_once",
+          "n": 300,
+          "delta_common_once_minus_baseline": {
+            "em": {
+              "mean": 0.08333333333333333,
+              "percentage_points": 8.333333333333332,
+              "paired_bootstrap_95_ci": [
+                0.05,
+                0.12
+              ],
+              "paired_bootstrap_95_ci_percentage_points": [
+                5.0,
+                12.0
+              ]
+            },
+            "f1": {
+              "mean": 0.11701938148996974,
+              "percentage_points": 11.701938148996973,
+              "paired_bootstrap_95_ci": [
+                0.08125918463344935,
+                0.15474448281837985
+              ],
+              "paired_bootstrap_95_ci_percentage_points": [
+                8.125918463344934,
+                15.474448281837985
+              ]
+            }
+          },
+          "exact_match_disagreements": {
+            "both_correct": 3,
+            "right_only_correct": 28,
+            "left_only_correct": 3,
+            "both_incorrect": 266,
+            "exact_mcnemar_two_sided_p": 4.649162292480469e-06
+          },
+          "bootstrap": {
+            "samples": 10000,
+            "seed": 42,
+            "unit": "question pair",
+            "interval": "95% percentile, linear interpolation",
+            "scope": "Question resampling for one trained run; not training-seed variability"
+          }
+        },
+        "local_prag": {
+          "baseline": "local_prag",
+          "treatment": "common_once",
+          "n": 300,
+          "delta_common_once_minus_baseline": {
+            "em": {
+              "mean": 0.05333333333333334,
+              "percentage_points": 5.333333333333334,
+              "paired_bootstrap_95_ci": [
+                0.016666666666666666,
+                0.09
+              ],
+              "paired_bootstrap_95_ci_percentage_points": [
+                1.6666666666666667,
+                9.0
+              ]
+            },
+            "f1": {
+              "mean": 0.06293688990747814,
+              "percentage_points": 6.293688990747814,
+              "paired_bootstrap_95_ci": [
+                0.02487965173443116,
+                0.10155182532609
+              ],
+              "paired_bootstrap_95_ci_percentage_points": [
+                2.4879651734431163,
+                10.155182532609
+              ]
+            }
+          },
+          "exact_match_disagreements": {
+            "both_correct": 6,
+            "right_only_correct": 25,
+            "left_only_correct": 9,
+            "both_incorrect": 260,
+            "exact_mcnemar_two_sided_p": 0.00904118549078703
+          },
+          "bootstrap": {
+            "samples": 10000,
+            "seed": 42,
+            "unit": "question pair",
+            "interval": "95% percentile, linear interpolation",
+            "scope": "Question resampling for one trained run; not training-seed variability"
+          }
+        }
+      },
+      "input_sha256": {
+        "original_sum": "001fb25d5338fb58034eb0364a122d5eac6f54bca567e490b03045b302f952d8",
+        "common_once": "8b4d7dc54624df11de2b28b5f811b361de7a2d48c433053ff30c7d493d37e694",
+        "local_prag": "d973765aaa12e5c66b818279a21013e3229efb2fd227b0e601f705d71c7f75cf"
+      }
+    },
+    "combine": {
+      "metrics": {
+        "original_sum": {
+          "em": 0.04,
+          "f1": 0.061000000000000006
+        },
+        "common_once": {
+          "em": 0.09666666666666666,
+          "f1": 0.1967352304558187
+        },
+        "local_prag": {
+          "em": 0.07,
+          "f1": 0.20158035483035483
+        }
+      },
+      "comparisons": {
+        "original_sum": {
+          "baseline": "original_sum",
+          "treatment": "common_once",
+          "n": 300,
+          "delta_common_once_minus_baseline": {
+            "em": {
+              "mean": 0.056666666666666664,
+              "percentage_points": 5.666666666666666,
+              "paired_bootstrap_95_ci": [
+                0.023333333333333334,
+                0.09
+              ],
+              "paired_bootstrap_95_ci_percentage_points": [
+                2.3333333333333335,
+                9.0
+              ]
+            },
+            "f1": {
+              "mean": 0.1357352304558187,
+              "percentage_points": 13.57352304558187,
+              "paired_bootstrap_95_ci": [
+                0.1005009154924596,
+                0.1717527539045921
+              ],
+              "paired_bootstrap_95_ci_percentage_points": [
+                10.050091549245959,
+                17.17527539045921
+              ]
+            }
+          },
+          "exact_match_disagreements": {
+            "both_correct": 8,
+            "right_only_correct": 21,
+            "left_only_correct": 4,
+            "both_incorrect": 267,
+            "exact_mcnemar_two_sided_p": 0.0009105205535888672
+          },
+          "bootstrap": {
+            "samples": 10000,
+            "seed": 42,
+            "unit": "question pair",
+            "interval": "95% percentile, linear interpolation",
+            "scope": "Question resampling for one trained run; not training-seed variability"
+          }
+        },
+        "local_prag": {
+          "baseline": "local_prag",
+          "treatment": "common_once",
+          "n": 300,
+          "delta_common_once_minus_baseline": {
+            "em": {
+              "mean": 0.02666666666666667,
+              "percentage_points": 2.666666666666667,
+              "paired_bootstrap_95_ci": [
+                -8.333333333325737e-05,
+                0.056666666666666664
+              ],
+              "paired_bootstrap_95_ci_percentage_points": [
+                -0.008333333333325737,
+                5.666666666666666
+              ]
+            },
+            "f1": {
+              "mean": -0.004845124374536138,
+              "percentage_points": -0.48451243745361383,
+              "paired_bootstrap_95_ci": [
+                -0.03445899152590329,
+                0.025282127499406896
+              ],
+              "paired_bootstrap_95_ci_percentage_points": [
+                -3.4458991525903286,
+                2.5282127499406895
+              ]
+            }
+          },
+          "exact_match_disagreements": {
+            "both_correct": 15,
+            "right_only_correct": 14,
+            "left_only_correct": 6,
+            "both_incorrect": 265,
+            "exact_mcnemar_two_sided_p": 0.11531829833984375
+          },
+          "bootstrap": {
+            "samples": 10000,
+            "seed": 42,
+            "unit": "question pair",
+            "interval": "95% percentile, linear interpolation",
+            "scope": "Question resampling for one trained run; not training-seed variability"
+          }
+        }
+      },
+      "input_sha256": {
+        "original_sum": "7d6eae3014d316bc471ccb0bcf4208dbcbc0b9bd9d6ae14be6909cdbade5f3df",
+        "common_once": "5c702658063f1e94e535d48b494676a22b7f8c537bf724889fe80588a58d189d",
+        "local_prag": "2c42788e2111a9cf1ba6558afddac48dfef4a1b924b7e8d1818e939e6438a3a9"
+      }
+    }
+  },
+  "checkpoint_inventory_files": 303,
+  "checkpoint_and_training_metadata_unchanged": true,
+  "original_primary_replay_exact": true,
+  "independent_audit_passed": true,
+  "independently_rescored_generations": 2100,
+  "paper_score_reproduced": false,
+  "adaptation_storage": {
+    "parameters": 1058198400,
+    "checkpoint_bytes": 4273532700,
+    "changed": false,
+    "excludes_frozen_backbone": true
+  },
+  "conclusion": "The common-once control changes primary F1 by +11.7019 percentage points versus the original Poly sum and +6.2937 points versus local P-RAG.",
+  "interpretation": "Counting the common term three times substantially degraded this fixed Poly model in both evaluation modes. Counting it once exceeds the matched local P-RAG baseline in parameter-only QA; text-assisted F1 remains slightly lower, with a paired interval spanning zero. This does not reproduce or exceed the paper's published parameter-only reference."
+}

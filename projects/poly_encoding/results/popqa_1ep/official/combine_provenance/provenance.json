@@ -1,0 +1,64 @@
+{
+  "started_utc": "2026-11-30T23:49:12.406590+00:00",
+  "action": "inference",
+  "official_commit": "43d7e143383040cbe16f800cd2139575f154184b",
+  "official_source_sha256": {
+    "src/root_dir_path.py": "d69e467edea9663aad3dabc960aacc001dc6d49a58e44562be860c18724aa3cc",
+    "src/prompt_template.py": "c80f90e693c1c929573cc5edcef4724775ffe9a02940d11bfbb591b733e2dbc0",
+    "src/utils.py": "93eb3ff0082ca42e5e61465ede326f41bf41b6957453ddcf7f759e96253421e9",
+    "src/encode.py": "77d999f342df4f7657ac1dfc2f81cd609c77d35835c3cf19781af5f56ae33d50",
+    "src/inference.py": "6aa49a2b8be213392daee39d7f9345f7d66e8f1eec64b23a4724565655fee4f9"
+  },
+  "wrapper_sha256": "87773c2a13697a243371b2eaaca43c7115717de7fb05cb404c5dc2106ff69074",
+  "dataset_sha256": "9c2960e46bafef08bb8f60ce38f297e935c2ed7fe137fb1f24097a07a7e04dd8",
+  "questions": 300,
+  "passage_occurrences": 900,
+  "arguments": {
+    "model_name": "qwen2.5-1.5b-instruct",
+    "dataset": "popqa",
+    "data_type": null,
+    "with_cot": false,
+    "sample": 300,
+    "augment_model": "qwen2.5-1.5b-instruct",
+    "per_device_train_batch_size": 1,
+    "num_train_epochs": 1,
+    "learning_rate": 0.0003,
+    "lora_rank": 2,
+    "lora_alpha": 32,
+    "max_new_tokens": 20,
+    "inference_method": "combine"
+  },
+  "model": {
+    "path": "/workspace/poly-prag-case-20261130/models/Qwen2.5-1.5B-Instruct",
+    "files_sha256": {
+      "config.json": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+      "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    }
+  },
+  "versions": {
+    "python": "3.11.17 (main, Oct  1 2026, 20:17:42) [GCC 14.3.0]",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.44.2",
+    "peft": "0.13.2",
+    "numpy": "2.4.6",
+    "accelerate": "1.16.0",
+    "safetensors": "0.8.0"
+  },
+  "offline_root": "/workspace/poly-prag-case-20261130/runs/popqa_reproduction/official",
+  "protocol": {
+    "backbone_dtype": "float32",
+    "seed": 42,
+    "training_sequence_length": 3000,
+    "optimizer": "Official torch.optim.AdamW defaults; lr=0.0003",
+    "gradient_clipping": null,
+    "training_and_scoring": "Unmodified external encode.main and inference.main",
+    "only_adaptations": [
+      "Map model alias to local weights",
+      "Relocate offline/output root",
+      "Precreate and unload the initial adapter to avoid nested first-run wrapping"
+    ],
+    "epoch_note": "v1 text specifies 1 epoch; current upstream PopQA shell script specifies 2"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "status": "complete",
+  "dataset": "Published Qwen PopQA cache, all 300 questions",
+  "training_epochs": 1,
+  "paper_score_reproduced": false,
+  "paper_reference_f1": {
+    "prag": 0.1885,
+    "combine": 0.2261
+  },
+  "prag": {
+    "n": 300,
+    "official": {
+      "em": 0.05,
+      "f1": 0.09357323232323234
+    },
+    "poly": {
+      "em": 0.02,
+      "f1": 0.05104761904761905
+    },
+    "delta_poly_minus_official": {
+      "em": {
+        "mean": -0.03,
+        "percentage_points": -3.0,
+        "paired_bootstrap_95_ci": [
+          -0.056666666666666664,
+          -0.006666666666666667
+        ],
+        "paired_bootstrap_95_ci_percentage_points": [
+          -5.666666666666666,
+          -0.6666666666666667
+        ],
+        "interpretation": "Poly has a lower observed EM; the paired 95% bootstrap interval is entirely negative."
+      },
+      "f1": {
+        "mean": -0.04252561327561327,
+        "percentage_points": -4.252561327561327,
+        "paired_bootstrap_95_ci": [
+          -0.07373680555555553,
+          -0.012135732323232338
+        ],
+        "paired_bootstrap_95_ci_percentage_points": [
+          -7.373680555555554,
+          -1.2135732323232338
+        ],
+        "interpretation": "Poly has a lower observed F1; the paired 95% bootstrap interval is entirely negative."
+      }
+    },
+    "exact_match_disagreements": {
+      "both_correct": 3,
+      "poly_only_correct": 3,
+      "official_only_correct": 12,
+      "both_incorrect": 282,
+      "exact_mcnemar_two_sided_p": 0.03515625,
+      "test_definition": "Two-sided exact Binomial(n=discordant,p=0.5) test"
+    }
+  },
+  "combine": {
+    "n": 300,
+    "official": {
+      "em": 0.07,
+      "f1": 0.20158035483035483
+    },
+    "poly": {
+      "em": 0.08666666666666667,
+      "f1": 0.1167063492063492
+    },
+    "delta_poly_minus_official": {
+      "em": {
+        "mean": 0.016666666666666666,
+        "percentage_points": 1.6666666666666667,
+        "paired_bootstrap_95_ci": [
+          -0.023333333333333334,
+          0.056666666666666664
+        ],
+        "paired_bootstrap_95_ci_percentage_points": [
+          -2.3333333333333335,
+          5.666666666666666
+        ],
+        "interpretation": "Poly has a higher observed EM; the paired 95% bootstrap interval includes zero."
+      },
+      "f1": {
+        "mean": -0.08487400562400563,
+        "percentage_points": -8.487400562400563,
+        "paired_bootstrap_95_ci": [
+          -0.12453309653309654,
+          -0.04422905913530915
+        ],
+        "paired_bootstrap_95_ci_percentage_points": [
+          -12.453309653309654,
+          -4.422905913530915
+        ],
+        "interpretation": "Poly has a lower observed F1; the paired 95% bootstrap interval is entirely negative."
+      }
+    },
+    "exact_match_disagreements": {
+      "both_correct": 4,
+      "poly_only_correct": 22,
+      "official_only_correct": 17,
+      "both_incorrect": 257,
+      "exact_mcnemar_two_sided_p": 0.5223973804968409,
+      "test_definition": "Two-sided exact Binomial(n=discordant,p=0.5) test"
+    }
+  },
+  "storage": {
+    "scope": "Adaptation only; frozen backbone excluded. MB uses 1,000,000 bytes.",
+    "official": {
+      "document_adapters": 900,
+      "parameters_per_adapter": 1763328,
+      "adaptation_parameters": 1586995200,
+      "tensor_payload_bytes": 6347980800,
+      "weights_only_bytes": 6367320000,
+      "adapter_config_json_bytes": 635400,
+      "weights_plus_adapter_config_bytes": 6367955400,
+      "initial_adapter_bytes_separate_not_in_totals": 7074800,
+      "shape_signature_sha256": "9113c20c79d0e2099a480b54783d6dcb69523b702ab4cb7c65e1c1c513054c9e",
+      "tensor_count_per_adapter": 168
+    },
+    "poly": {
+      "banks": 90,
+      "adaptation_parameters": 317565360,
+      "tensor_payload_bytes": 1270261440,
+      "adapter_pt_bytes_including_reconstruction_metadata": 1282555170
+    },
+    "parameter_reduction_fraction": 0.7998951981707317,
+    "tensor_payload_reduction_fraction": 0.7998951981707317,
+    "serialized_reduction_vs_official_weights_only": 0.798572214055521,
+    "serialized_reduction_vs_official_weights_and_config": 0.7985923126911347
+  },
+  "training_alignment_passed": true,
+  "baseline_paper_f1_gap_percentage_points": -9.492676767676766,
+  "conclusion": "Common/residual Poly did not outperform local P-RAG on F1 in either mode. The local baseline did not reproduce the v1 published P-RAG F1."
+}

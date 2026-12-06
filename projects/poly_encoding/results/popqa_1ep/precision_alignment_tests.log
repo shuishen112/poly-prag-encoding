@@ -1,0 +1,20 @@
+test_active_checkpoint_restore_and_retrieved_generation (test_popqa_alignment.PopQAAlignmentTests.test_active_checkpoint_restore_and_retrieved_generation) ... /workspace/poly-prag-case-20261130/.venv-popqa/lib/python3.11/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_builder_pins_highest_precision_after_mttl_imports (test_popqa_alignment.PopQAAlignmentTests.test_builder_pins_highest_precision_after_mttl_imports) ... /workspace/poly-prag-case-20261130/.venv-popqa/lib/python3.11/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_cold_initial_factors_logits_and_loss_match_peft (test_popqa_alignment.PopQAAlignmentTests.test_cold_initial_factors_logits_and_loss_match_peft) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_frozen_specialization_matches_peft_adamw_steps_and_moments (test_popqa_alignment.PopQAAlignmentTests.test_frozen_specialization_matches_peft_adamw_steps_and_moments) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 6.703s
+
+OK

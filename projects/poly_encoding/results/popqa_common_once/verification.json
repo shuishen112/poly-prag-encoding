@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "all_original_checkpoint_and_metadata_hashes_unchanged": true,
+  "original_sum_replay_exact": true,
+  "replayed_primary_questions": 300,
+  "training_steps_added": 0,
+  "elapsed_seconds": 470.49801273900084
+}

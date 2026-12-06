@@ -1,0 +1,16 @@
+{"event": "export", "run": "poly2cr_1ep_ieee", "banks": 25}
+{"event": "export", "run": "poly2cr_1ep_ieee", "banks": 50}
+{"event": "export", "run": "poly2cr_1ep_ieee", "banks": 75}
+{"event": "export", "run": "poly2cr_query3_1ep_ieee", "banks": 25}
+{"event": "export", "run": "poly2cr_query3_1ep_ieee", "banks": 50}
+{"event": "export", "run": "poly2cr_query3_1ep_ieee", "banks": 75}
+{"event": "export", "run": "poly2cr_query3_1ep_ieee", "banks": 100}
+{"event": "export", "run": "poly2cr_query3_1ep_ieee", "banks": 125}
+{"event": "export", "run": "poly2cr_query3_1ep_ieee", "banks": 150}
+{"event": "export", "run": "poly2cr_query3_1ep_ieee", "banks": 175}
+{"event": "export", "run": "poly2cr_query3_1ep_ieee", "banks": 200}
+{"event": "export", "run": "poly2cr_query3_1ep_ieee", "banks": 225}
+{"event": "export", "run": "poly2cr_query3_1ep_ieee", "banks": 250}
+{"event": "export", "run": "poly2cr_query3_1ep_ieee", "banks": 275}
+{"event": "export", "run": "poly2cr_query3_1ep_ieee", "banks": 300}
+{"event": "export_complete", "documents": 900}

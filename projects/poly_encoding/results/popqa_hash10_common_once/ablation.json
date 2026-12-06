@@ -1,0 +1,30 @@
+{
+  "training_run": "/workspace/poly-prag-case-20261130/runs/popqa_reproduction/poly2cr_1ep_ieee",
+  "training_config_sha256": "16b49365be98ae8172687fdb272436b7769edecc107177d6b01d9858a5b9e71e",
+  "checkpoint_count": 90,
+  "training_steps_added": 0,
+  "scope": "Inference only; identical trained hash10 factors, document routes and grouping",
+  "original_update_per_bank": "k_b Ac_b Bc_b + sum_b(q)(Ac_b Db_b+Da_b Bc_b) + sum_b(q^2)Da_b Db_b",
+  "common_once_update_per_bank": "Ac_b Bc_b + sum_b(q)(Ac_b Db_b+Da_b Bc_b) + sum_b(q^2)Da_b Db_b",
+  "changed_coefficient": "Pure common count k_b -> 1 independently within each retrieved bank",
+  "unchanged": [
+    "training",
+    "backbone",
+    "factor tensors",
+    "router tensors",
+    "bank grouping",
+    "retrieval",
+    "prompts",
+    "scoring",
+    "greedy decoding",
+    "alpha/rank scaling",
+    "cross terms",
+    "residual-squared term"
+  ],
+  "new_source_sha256": {
+    "popqa_hash10_common_once.py": "947b60490aba2d8001d10906e6ac17223e66ae1250661420d931349be3875999",
+    "popqa_common_once.py": "f3db8c66a43e6df84f320f4c1cf596670b8f8cb04f249fdfc9037b03d0e3ae73",
+    "popqa_evaluate.py": "945cbc393579c92c9be741acf8deb5c1912b8f049d4d420bf1d662b7813eea82"
+  },
+  "configuration_note": "Per-variant config.json remains the frozen training configuration; changed inference semantics are recorded here"
+}

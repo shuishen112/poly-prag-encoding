@@ -1,0 +1,160 @@
+{
+  "n": 300,
+  "pairing_validation": "Identical ordered test IDs, questions, and answer aliases",
+  "score_source": "Aggregate stored per-question scores from the official evaluator; no text re-scoring",
+  "official": {
+    "em": 0.05,
+    "f1": 0.09357323232323234
+  },
+  "poly": {
+    "em": 0.02,
+    "f1": 0.05104761904761905
+  },
+  "delta_poly_minus_official": {
+    "em": {
+      "mean": -0.03,
+      "percentage_points": -3.0,
+      "paired_bootstrap_95_ci": [
+        -0.056666666666666664,
+        -0.006666666666666667
+      ],
+      "paired_bootstrap_95_ci_percentage_points": [
+        -5.666666666666666,
+        -0.6666666666666667
+      ],
+      "interpretation": "Poly has a lower observed EM; the paired 95% bootstrap interval is entirely negative."
+    },
+    "f1": {
+      "mean": -0.04252561327561327,
+      "percentage_points": -4.252561327561327,
+      "paired_bootstrap_95_ci": [
+        -0.07373680555555553,
+        -0.012135732323232338
+      ],
+      "paired_bootstrap_95_ci_percentage_points": [
+        -7.373680555555554,
+        -1.2135732323232338
+      ],
+      "interpretation": "Poly has a lower observed F1; the paired 95% bootstrap interval is entirely negative."
+    }
+  },
+  "bootstrap": {
+    "samples": 10000,
+    "seed": 42,
+    "unit": "question pair",
+    "interval": "95% percentile, linear interpolation",
+    "scope": "Question resampling for one trained run; not training-seed variability"
+  },
+  "exact_match_disagreements": {
+    "both_correct": 3,
+    "poly_only_correct": 3,
+    "official_only_correct": 12,
+    "both_incorrect": 282,
+    "exact_mcnemar_two_sided_p": 0.03515625,
+    "test_definition": "Two-sided exact Binomial(n=discordant,p=0.5) test"
+  },
+  "inference_method": "prag",
+  "paper_references": {
+    "source": "https://arxiv.org/html/2501.15915v1",
+    "table": "Table 1, Qwen2.5-1.5B-Instruct, PopQA",
+    "prag_f1": 0.1885,
+    "combine_f1": 0.2261,
+    "comparison_scope": "Published reference; not locally paired predictions"
+  },
+  "storage": {
+    "passage_occurrences": 900,
+    "official_parameters_per_occurrence": 1763328,
+    "official_adaptation_parameters": 1586995200,
+    "poly_adaptation_parameters": 317565360,
+    "parameter_reduction_fraction": 0.7998951981707317,
+    "poly_checkpoint_bytes": 1282555170,
+    "official_checkpoint_bytes": 6367955400,
+    "bank_count": 90
+  },
+  "poly_protocol": {
+    "model": "/workspace/poly-prag-case-20261130/models/Qwen2.5-1.5B-Instruct",
+    "model_alias": "qwen2.5-1.5b-instruct",
+    "dataset_sha256": "9c2960e46bafef08bb8f60ce38f297e935c2ed7fe137fb1f24097a07a7e04dd8",
+    "questions": 300,
+    "sample": 300,
+    "epochs": 1,
+    "group_size": 10,
+    "grouping": "sort by passage SHA256, augmentation SHA256, occurrence ID; consecutive banks",
+    "rank": 2,
+    "alpha": 32,
+    "dropout": 0,
+    "lr": 0.0003,
+    "residual_lr": 0.0003,
+    "router_lr": 0.03,
+    "adamw": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.01
+    },
+    "gradient_clipping": null,
+    "dtype": "float32",
+    "float32_matmul_precision": "highest",
+    "batch_size": 1,
+    "shuffle": false,
+    "seed": 42,
+    "max_length": 3000,
+    "max_new_tokens": 20,
+    "initial_adapter_sha256": "b35dc1ca0ce8f91556cab31a0f9186d7f6a40582a2cc78b9fe3c66ee8e1e6794",
+    "official_source_sha256": {
+      "src/root_dir_path.py": "d69e467edea9663aad3dabc960aacc001dc6d49a58e44562be860c18724aa3cc",
+      "src/prompt_template.py": "c80f90e693c1c929573cc5edcef4724775ffe9a02940d11bfbb591b733e2dbc0",
+      "src/utils.py": "93eb3ff0082ca42e5e61465ede326f41bf41b6957453ddcf7f759e96253421e9",
+      "src/encode.py": "77d999f342df4f7657ac1dfc2f81cd609c77d35835c3cf19781af5f56ae33d50",
+      "src/inference.py": "6aa49a2b8be213392daee39d7f9345f7d66e8f1eec64b23a4724565655fee4f9"
+    },
+    "source_sha256": {
+      "popqa_study.py": "9ea8b5d9de7e701c8d17a4133d52c053a4fd5bebda86950156fa139007feccb0",
+      "popqa_data.py": "a5b40a0a3874d6b3704eea653864fb2b663590add7e630086795cf13eb43ff56",
+      "case_study.py": "f5c2548086dd4cc7114c864efecd5ae07cb056521774bb00b28212265c05a397",
+      "common_residual.py": "bb9f259d492a1e59dcb2a29dffd95da47b1b4608d5e202fe4a9a7ade85f6fbc7",
+      "alignment.py": "e29e75d128bf829528bd399589380cd70cba830e235ca990dade6614cf933a2c",
+      "retrieved_poly.py": "b52f122ae0501d04b5adb86f9ef8f2f8726d0ff65563fadd58b93254c9c06a04"
+    },
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.44.2",
+      "peft": "0.13.2",
+      "numpy": "2.4.6",
+      "accelerate": "1.16.0"
+    }
+  },
+  "poly_metrics": {
+    "em": 0.02,
+    "f1": 0.05104761904761905,
+    "prec": 0.0417008547008547,
+    "recall": 0.08333333333333333,
+    "n": 300,
+    "method": "prag",
+    "bank_count": 90,
+    "trainable_parameters": 317565360,
+    "checkpoint_bytes": 1282555170,
+    "elapsed_seconds": 167.52514116698876,
+    "protocol_sha256": "5f30479abd3c0d47fcf72a4af50d16871b2b02815cb203f1d7a81054c2c2b828"
+  },
+  "input_files": {
+    "official_predictions": {
+      "path": "projects/poly_encoding/results/popqa_1ep/official/prag/predict.json",
+      "sha256": "d973765aaa12e5c66b818279a21013e3229efb2fd227b0e601f705d71c7f75cf"
+    },
+    "poly_predictions": {
+      "path": "projects/poly_encoding/results/popqa_1ep/poly2cr/prag_predictions.json",
+      "sha256": "9197f3920a01dd5570dbe18138721ab227257625ce91a9ac155223c5f9a9c919"
+    },
+    "poly_metrics": {
+      "path": "projects/poly_encoding/results/popqa_1ep/poly2cr/prag_metrics.json",
+      "sha256": "4f6f99c8be6ce9e0bc556923151035fffe776a03475d405e67873fa116c506d5"
+    },
+    "poly_config": {
+      "path": "projects/poly_encoding/results/popqa_1ep/poly2cr/config.json",
+      "sha256": "16b49365be98ae8172687fdb272436b7769edecc107177d6b01d9858a5b9e71e"
+    }
+  }
+}

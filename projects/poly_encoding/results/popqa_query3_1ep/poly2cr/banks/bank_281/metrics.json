@@ -1,0 +1,19 @@
+{
+  "bank": "bank_281",
+  "documents": [
+    "q0281_p1",
+    "q0281_p0",
+    "q0281_p2"
+  ],
+  "epochs": 1,
+  "rows_per_epoch": 15,
+  "nonpadding_tokens_per_epoch": 2889,
+  "padded_tokens_per_epoch": 45000,
+  "optimizer_steps": 15,
+  "mean_epoch_losses": [
+    1.3574190755685172
+  ],
+  "trainable_parameters": 3527328,
+  "checkpoint_bytes": 14245109,
+  "elapsed_seconds": 8.21873214095831
+}

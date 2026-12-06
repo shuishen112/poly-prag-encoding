@@ -158,6 +158,10 @@ results/
 !projects/poly_encoding/results/**
 lm_cache/
 runs/poly_encoding/
+/runs/popqa_reproduction/
+/work/prag_popqa/
+/models/Qwen2.5-1.5B-Instruct/
+/.venv-popqa/
 /tmp/
 
 #

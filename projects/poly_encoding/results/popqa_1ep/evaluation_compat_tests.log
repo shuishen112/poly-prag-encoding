@@ -1,0 +1,10 @@
+test_exception_restores_exact_original_class_method (test_popqa_evaluate.PopQAEvaluateCompatibilityTests.test_exception_restores_exact_original_class_method) ... ok
+test_invalid_positional_arguments_are_rejected_before_model_execution (test_popqa_evaluate.PopQAEvaluateCompatibilityTests.test_invalid_positional_arguments_are_rejected_before_model_execution) ... ok
+test_positional_and_native_keyword_generate_identical_tokens (test_popqa_evaluate.PopQAEvaluateCompatibilityTests.test_positional_and_native_keyword_generate_identical_tokens) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 5.952s
+
+OK

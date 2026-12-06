@@ -1,0 +1,26 @@
+{
+  "training_run": "/workspace/poly-prag-case-20261130/runs/popqa_reproduction/poly2cr_query3_1ep_ieee",
+  "training_config_sha256": "ff44ffbb55413dae5a07d7448075cc50337b6321d06e51f7e2f56bc75b6c8333",
+  "checkpoint_count": 300,
+  "training_steps_added": 0,
+  "scope": "Inference only; identical trained factors and document routing",
+  "original_update": "k AcBc + sum(q)(AcDb+DaBc) + sum(q^2)DaDb",
+  "common_once_update": "AcBc + sum(q)(AcDb+DaBc) + sum(q^2)DaDb",
+  "changed_coefficient": "Pure common AcBc count: 3 to 1 within each query bank",
+  "unchanged": [
+    "backbone",
+    "factor tensors",
+    "router tensors",
+    "retrieval",
+    "prompts",
+    "scoring",
+    "greedy decoding",
+    "alpha/rank scaling",
+    "cross terms",
+    "residual-squared term"
+  ],
+  "new_source_sha256": {
+    "popqa_common_once.py": "f3db8c66a43e6df84f320f4c1cf596670b8f8cb04f249fdfc9037b03d0e3ae73"
+  },
+  "configuration_note": "Per-variant config.json remains the frozen training configuration; inference change is recorded here"
+}

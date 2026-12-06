@@ -1,0 +1,26 @@
+{
+  "source_sha256": "4cd7263ec955c1c9d07bcba4f57d7116f64f266ef91b8d63d0d0a0ca4660b25d",
+  "input_sha256": {
+    "exports/routes.json": "abc659f072e174f55d691a08f26548a02f4afa9247a4d1f31047d2892c57d5a6",
+    "semantic/bootstrap_indices.json.gz": "beac4d6c2092a4c913de8668c766441233526919ac95012d65de7b7f59c98dbc",
+    "hash10/verification.json": "0f5a7f823f0cd650204595750d7fbc5ceecdb5f2127f56dfaecd854d0225f43d",
+    "hash10/arms/native/metrics.json": "f9cde4c2ed1ca7bf271b95cf2e249bb132bb6d08e0871c48feb384c69a9ff1b5",
+    "hash10/arms/common_only/metrics.json": "ccd90aafd78d9d49bfef199e8e6f1daac07ebdfc0c31db9f23c84b1ebbef2423",
+    "hash10/arms/shuffle_17/metrics.json": "c5ce9555303f2232fa3f1ffef5965d516816e888b8fe61d9feb2a490020cc218",
+    "hash10/arms/shuffle_29/metrics.json": "1b968f109e86fbc3295177c6d1b11b3ddcb89a13f202552efdda74cf5441d2c1",
+    "hash10/arms/shuffle_43/metrics.json": "b0d9086ae441b6918d6ef5df4b122d2d8fe5b4814893729e9ab610a979231cdb",
+    "hash10/arms/topic_near/metrics.json": "4e054fc6e6043a0e4040d1e0dcaf9dc79b4b091d02f11b1e65b1abfd21da7e4f",
+    "hash10/arms/topic_far/metrics.json": "c758a0be99f41368919ebf9c291701bdacb26ba5508d77109ebba4358524dd7e",
+    "query3/verification.json": "9113df9b5b516d72bd08ca6425cab113db0fa9f55adb5748e2fa26508bd86095",
+    "query3/arms/native/metrics.json": "3408ec7b792d412b9b52dfa636aed1c5ee299c3b12ccbc12fedddecee18f971c",
+    "query3/arms/common_only/metrics.json": "cde0f73e06e1e57f4be2af375b3450f780f940b64708c1b2bfd25152617aa443",
+    "query3/arms/bank_mean/metrics.json": "add592ee29369676c18fade0c7bee5243c95aad658b46cf5051a781c8b15718c"
+  },
+  "qa_status": "both_runs_verified_all_arms_plotted",
+  "outputs": {
+    "training_order_routes.png": "4cff98e80cf2206074401a3b21d7a70795d08a2923c1416deac00adb8ef9bbea",
+    "training_order_routes_data.json": "61a2cd996486a8fa634089bf43ccd238a45248c3a44d9feffd27360342354809",
+    "qa_ablation.png": "4a3c4cd7753b548a35410875588fc9178b39f14ff9903ed7ca23ca5716fcb307",
+    "qa_ablation_data.json": "f7d24053992e47f13104cf224d1b3924cbbf336cc8223251f6b791bd2728858a"
+  }
+}

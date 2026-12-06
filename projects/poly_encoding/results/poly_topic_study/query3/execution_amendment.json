@@ -1,0 +1,8 @@
+{
+  "reason": "Corrected comparison of in-memory tuple retrievals with JSON list retrievals; native serialized predictions were already byte-identical to the frozen reference. No inference, routing, model or semantic-analysis setting changed.",
+  "native_source_sha256": "0624fa84af367b71cd638a03a3c7f7fe592097f1a26f39db00b51db5a6c3551b",
+  "continuation_source_sha256": "6b1c21362822f0efac29f6a36e2ec184e9b26f3ee56fd82a414b52895ee1e70b",
+  "reused_native_predictions_sha256": "8b4d7dc54624df11de2b28b5f811b361de7a2d48c433053ff30c7d493d37e694",
+  "native_questions_reused_from_this_study": 300,
+  "training_steps_added": 0
+}

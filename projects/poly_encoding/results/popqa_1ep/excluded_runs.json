@@ -1,0 +1,9 @@
+{
+  "excluded_run": "poly2cr_1ep",
+  "reason": "MTTL import changes global FP32 matmul precision to high, whereas official imports retain highest",
+  "status": "Interrupted before any QA evaluation",
+  "complete_partial_banks": 25,
+  "formal_replacement": "poly2cr_1ep_ieee",
+  "formal_precision": "highest",
+  "formal_reinitialized_from_shared_peft_checkpoint": true
+}

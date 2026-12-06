@@ -1,0 +1,1214 @@
+{
+  "banks/bank_000/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "a47785a47e914985a3f334a30d4dd0b1150e1c416cfd7f23d58b0608398087d0"
+  },
+  "banks/bank_001/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "cab1613ad74de1dd1c5ced8b6dafe01f0a66ce3d6f2baec8186075ab511a0abc"
+  },
+  "banks/bank_002/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "94ea2d9e4f512fadc10a9db2aadcb99852600b446f026842cac3edfd98df2a48"
+  },
+  "banks/bank_003/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "c5c678d217ad27ca3acd3ee30576bcfc31946747f26322665b42d2713345f051"
+  },
+  "banks/bank_004/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "73cd45fdba11226c495a41dc10bd78dfc9f5a8f67ef3a4f5a80ab3771869a5a4"
+  },
+  "banks/bank_005/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "28c032ba7b0074ebcef693eb1bb24b8ba2fb7bb83ca96b2e2357247e5ffc4f39"
+  },
+  "banks/bank_006/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "59181134a0535926a26da08bbc8c6aea8ab6a18a352996ce0469eb37e64f43fb"
+  },
+  "banks/bank_007/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "abb1ac834574aa160eb66ad8988872c27a5b8eacdcc369d54c3c082261529ec2"
+  },
+  "banks/bank_008/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "f3c95826797bf8a1cddeb473deaae276bed12203f67bd3656dc47b40b9407881"
+  },
+  "banks/bank_009/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "bc8dffcbe5569700805caf2a0be270413a2979aab143de5526611de9bccdc88a"
+  },
+  "banks/bank_010/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "49621cdad298e917c79dce3b04fd44de1fd7465651e8f89b5974763b227c2837"
+  },
+  "banks/bank_011/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "13d1f2cf78813127285606365fac6b913d3d6a238e9424b74d245c5e0f4fd036"
+  },
+  "banks/bank_012/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "adfa73e8d252c6287d2820a2e573eb0576039e9cc0db9db3cebaeb8173f71ff3"
+  },
+  "banks/bank_013/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "1f27cafa5a7ef5d3ef0bb60cfa0c3c148af8e3e8e54f3bad6311c4dffcf728e3"
+  },
+  "banks/bank_014/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "0343d0de31814c61c1ba0eda188e2cf91c6fa10a73f6a71283c703606f1611a3"
+  },
+  "banks/bank_015/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "43b9f20384e1035d960e43e089ea7ff3b3902cc7c08adf2f73ee13b87b29816f"
+  },
+  "banks/bank_016/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "23d3dab169f0202f9d65294dc9d9a3cea0a127e9fb75d7f71632ca492526874a"
+  },
+  "banks/bank_017/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "25c03a0984d402932759b72336d452c4448b7936612792fe32f71180bd29292c"
+  },
+  "banks/bank_018/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "80220be375e7ff57b2218d32c18f1ed1281128925708c96891dc5377b25d7e0e"
+  },
+  "banks/bank_019/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "249265344224e2dc93275fc5d79b325f299d6b373603f4ae98ef924532e81964"
+  },
+  "banks/bank_020/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "24763e7d151e260dbc4797b7e63d5f82db04fc0c5907cd970f57781b5f380736"
+  },
+  "banks/bank_021/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "d71b17ecfe7097ec8c9f568787817ffba95749409f5cf0d7fd70f108bc32610c"
+  },
+  "banks/bank_022/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "523a2b0b12be762d0d405c8acc10367d99ce258ce718eb6cfac401b84f344c09"
+  },
+  "banks/bank_023/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "4a209470cfcbcd814c260d7c84f9066563de11407cf39e4828436c5e368c52ca"
+  },
+  "banks/bank_024/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "de3af2f8abe7135399f13e61fbe7e130a974bda55257cc155d5a0fc7e873cdcf"
+  },
+  "banks/bank_025/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "82dd5ebd0b1fa57adeb4bb6a71b44bfa7bd30c2e6e6c907ba15473dcc56f8340"
+  },
+  "banks/bank_026/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "3f539a6a9b87bf3155baa53dccc959544bf4ea3d75643540c6a126289eb574ae"
+  },
+  "banks/bank_027/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "37eaf69b971344aefd9e68bfcff28808616cdb7dbb0ec438a69c4fdfea433fc8"
+  },
+  "banks/bank_028/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "fe53fd0e7f9b60b697d26f13660a8d32dd7f34aeded32d6c0aef30bdf39152bf"
+  },
+  "banks/bank_029/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "66b3ce281df1953b506fa32c5acca34820fc3f3768cc93528c8a85af6d3b0d2e"
+  },
+  "banks/bank_030/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "092fd6eff1a6411d9648ea3e9b46d4a22395c9f9f0530146203e64e462eb9bb4"
+  },
+  "banks/bank_031/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "272753172f0d192f70d4ccb7c5f9884f60b238cd848b3820e6f6e1571b4dbf2a"
+  },
+  "banks/bank_032/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "177fd2aaa95900d6d8095b02cddc1cf2eb9a79172795749b5c81010cc42ca83f"
+  },
+  "banks/bank_033/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "8eb42ccd390e8f935e171bda5085a6b2c133029ec9bb457602f0cf3eb88ab09c"
+  },
+  "banks/bank_034/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "8522bf274df4ac6a694193f01c754bad37b7a6f26853cb4b9ff4a1b8c592bdee"
+  },
+  "banks/bank_035/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "4c2bd08181f45765ac4c271f9bd997d61b3ffc23481c65e0098ef70de271538c"
+  },
+  "banks/bank_036/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "a18576585383e93c81c5e35bf0f72b1955bf1b542a76c381d6744feff126819b"
+  },
+  "banks/bank_037/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "e3c6784cb2b52b309b12fd466912c83d12c63da496a633132f54562bdfa90b45"
+  },
+  "banks/bank_038/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "b0b6a6ee67dcfb164c5cb07ccd343b8ccd086f586465b663aa86992b0c1cd299"
+  },
+  "banks/bank_039/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5215cfd8afb1d578f2601efe1fcbd4e3111bc37e07d389a6dd415ed4b0af57a3"
+  },
+  "banks/bank_040/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "dcecedb6348f7311a09bc771ce0508fa431c8ba3b6c3c3b4a395a414eec49205"
+  },
+  "banks/bank_041/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "9415f09f67d6e4c99cc79eea42884a2bcf805e84b99115a3fa9cc93c905ac9a0"
+  },
+  "banks/bank_042/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2161c56fe7effb6d58549d1628465cf92b3f30221049630e3d0b8732035fb7c9"
+  },
+  "banks/bank_043/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "b1ccda5696c43564db07a6dc89651444245dcb8870724c57e93ee9dc92d848a1"
+  },
+  "banks/bank_044/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "bab697deef41b454f20161b86655a055685d04e21843a379c110d967db636731"
+  },
+  "banks/bank_045/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "7d8ef189cdb14266dbeb137283af754a9f9b914c4d115063dbbc1ad288aa8f01"
+  },
+  "banks/bank_046/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "88db24c7fd68b08c2414aec7580f38dbc89deb65152c59284b403570e74d22aa"
+  },
+  "banks/bank_047/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "aa29724754571e2bd379f2f12e7ecfb883ca2089b1ff831baf72faed7f3026f4"
+  },
+  "banks/bank_048/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "8c0ae6a95ce416af0a39fab30dfd028f2b34f1057099907807649c1b58745205"
+  },
+  "banks/bank_049/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "32d245a1efa35faf6d6c685c820177b6a59634de445e661ef3fd3417f23c37f1"
+  },
+  "banks/bank_050/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "9cd5e3edbf499935dfed47f78b1441151c698848fa64a11edae75ed1a976edcc"
+  },
+  "banks/bank_051/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "23edbf3062ebffc293bf56679d101f39a8356a05a3723d902d56921934159b52"
+  },
+  "banks/bank_052/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2714b85988a4a8229fa947ed9aa559fd3124091ae70e63c609e1a161c62c6054"
+  },
+  "banks/bank_053/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "923b4e86f5694c4d87b3508953ccb6adc55c61fcdac80c1fddb25c77eb12736b"
+  },
+  "banks/bank_054/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "143d78cc35711912829fbdb23c38f9d7c210ae62d4c1f673edd56680410a45ba"
+  },
+  "banks/bank_055/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "c9d5febdadc6eda1213bb33dd5438c5719b2dfeb0d051ec6e186c47144ea359e"
+  },
+  "banks/bank_056/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "10362dfce2e006bb811df7817df3e612412dafded441913e81c7fa130b8f111e"
+  },
+  "banks/bank_057/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5f1f472b28f78c3d09adb6d43ed396653d2bdbdab55cca239f34e4687d96f4d1"
+  },
+  "banks/bank_058/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "040fef7d7903b15b9baed75d5a4d62615f0d634f1c723dc3d4ee0107a6501eb3"
+  },
+  "banks/bank_059/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "63116fd702a8748e0ed0a2f25272f6b2cf442a0a7f84585e7d06044ce81ba418"
+  },
+  "banks/bank_060/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "d0253ba17a65b9b98f54ed74011813b0c437d7cfdb90226f92930d6648d6ac6b"
+  },
+  "banks/bank_061/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "854d220970edb8b1a10115b82f2c9041ad2f1d85e1495bb39d9da26eb8327c91"
+  },
+  "banks/bank_062/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "60f929c2efc6d26eaa08e5f359df271a6ca5ec3f5a405923195dfc2bd4731867"
+  },
+  "banks/bank_063/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "76547c4047ff6e02c6d6147785072da578caaf8221da49f0568e21ff6247ae5b"
+  },
+  "banks/bank_064/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "24066c3a2ca10ae7280e88594fa9b5c6a6fb24d40a4b57a81bbe4e4f55253775"
+  },
+  "banks/bank_065/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "7739096d29c0123d43578bbb9df841de008cfa0f5189e5638ddac6b75ddd5b6d"
+  },
+  "banks/bank_066/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "1045aaf79127f26014056c62920808080101ec30b49ed0db6ca7ebff1b048037"
+  },
+  "banks/bank_067/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "0fb85d43bd848c672d8205e915a035ebc46ebca341ab1f9d6c72a76950b71cc3"
+  },
+  "banks/bank_068/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "08b14103bb3c244a6184c375173c9d82a8b5f809e4e0e3693d1c66f27a190b3a"
+  },
+  "banks/bank_069/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "f80ddbeae2fa7e6a0933777cd1ed24124af0cb77e0f6bb5bcca49c61c64bc4b3"
+  },
+  "banks/bank_070/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "6e5673df347a18e89266e25871b5872694830047be8cc31d85d5142f77488305"
+  },
+  "banks/bank_071/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "62845a67ac2fd77b8354f3cb2d856841d951262aa2fd3440c6aac3be352ec539"
+  },
+  "banks/bank_072/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "6c17a8e19324d920ffc1860a2ba092659fd759cadc075fe9c5d658bbdc4b1b82"
+  },
+  "banks/bank_073/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "be9df693630e7c0a580bd2b5b2bf0cdc72fea0869a20d15274e52d38c6fedc36"
+  },
+  "banks/bank_074/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "49982ae7d770026a021604b33bc87053531b095dcd9c7ae55059ef2f8d3f87fa"
+  },
+  "banks/bank_075/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "3d97858a6b7385aa0390d39045c261672363550e83cb4139db09908f217d509c"
+  },
+  "banks/bank_076/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "1b36cc9fe425a7d35f97603a43e74044807e6cf2fdc234810c972fc0e25c3f1d"
+  },
+  "banks/bank_077/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2ce3c912d99cfbed08fcc98a6d0289798d964d47eddf5533619941d55a745951"
+  },
+  "banks/bank_078/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "d9d559f4c6a041d0ffa5bb3456273e0639d76b1f94983de1d486227bed2fcf17"
+  },
+  "banks/bank_079/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "82b0f479e4a32c87e7af7754c0c9257136258536e56471cc58158b9c3bb051b3"
+  },
+  "banks/bank_080/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "b4fea07157a1608caf6e00f1bc88e682a513d16290a69aa32e3655f81bffe6f4"
+  },
+  "banks/bank_081/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "328a7882c6a64a1ba90e7657c141eb42b2c8599ef4e5f3b0ce8ce6264d9ca1cf"
+  },
+  "banks/bank_082/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "3d13a3f4fb761155f6bf0169ea5cde1f68efb405368bc782467c6d5cd140f020"
+  },
+  "banks/bank_083/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "c0ac7d9c12b5e07c22cb77d08eef4f98b12e3ced6219d53991e352bf4f9c5aab"
+  },
+  "banks/bank_084/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "a3fb496cd75971a53fad83a62af7b5a4a7e8df6c048e2ec3b8b570dd16641b8a"
+  },
+  "banks/bank_085/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5b55f96d295af5acf4e9e898934162013c49a9a4c219ea5d1aed79fe6d29791e"
+  },
+  "banks/bank_086/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5ac78155271d46f015a49b17d2ace33ce82398ed3b5da9feb25912d8bad5dffe"
+  },
+  "banks/bank_087/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "fcbfbc9c46107b83c2eb546c8657c5d59f7be8c2f82e4c60b1fcf577792ad562"
+  },
+  "banks/bank_088/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "01d0a5472b70aacb76803471709d11bbfb98e4d92e4fc828cd1d4310ce4976bc"
+  },
+  "banks/bank_089/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "9b7472ab092cdb6a38ab3c1db3b585bfd4ecd743f44d40963e1a774a6e14e587"
+  },
+  "banks/bank_090/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "e025e6022378bb487aa08f909be1c40be4fb83e926d7f7b34240fe8586d766ad"
+  },
+  "banks/bank_091/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "1532771842f07560078d3d3d6f4ac271000d1c52381de38a2c122af72e8f104c"
+  },
+  "banks/bank_092/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2a99345df6b5cb15ba89b8c26570b4c71665012b3599094a8bd31fbde78633d0"
+  },
+  "banks/bank_093/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "09b7fe2f27dd7267fa23628df504cc379775a79d4f9ecfd1b4651a6c2cf10ed5"
+  },
+  "banks/bank_094/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "d6527d27faf0a224a94939d33332a65ebd2da19f9e7872be554e2acdddba7ea3"
+  },
+  "banks/bank_095/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "cbbc58f6a96b516270b30fe8486edbd8a44bf7469150bf3bc11d3adb2486002d"
+  },
+  "banks/bank_096/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "cd314d6965e7138a3614eec7a73e0c7434d92e320af68a6b0c43202a63b96547"
+  },
+  "banks/bank_097/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "6219af79c2890ffae09363e84e272b753244cfb351b0a23c8c741fa7a6761072"
+  },
+  "banks/bank_098/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "db6efca52455c9e1b5668fc09d2c5848d97a461665a99b8a7ff9cf9ff78fa3f8"
+  },
+  "banks/bank_099/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "eb8d5fddce22310ad053596832a88f881e29dc4436a98b680737c59cae83b0ee"
+  },
+  "banks/bank_100/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "e23aa53a3a6921dfa8c6a6c830f36de1ad0fb822e9f8b22a042f64db45945e57"
+  },
+  "banks/bank_101/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "b8decf7faada001b12fc377d7d9a12a893c73f340c45a0448bc8cd783441a6b0"
+  },
+  "banks/bank_102/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "d648e01e9c569f7fa8a80af5a555487b2e4a674baf6c40e507e34c455b962b12"
+  },
+  "banks/bank_103/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "e81424077f06f7da567d49012eb5b91a9ef2ec4d578908367179cad411f0fa86"
+  },
+  "banks/bank_104/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "208bed9683a6d0ad71c4e6f83494171603d03d8b45a581c73bb01be53d901ece"
+  },
+  "banks/bank_105/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "dc6aab5afe8bb0095f1d34b4c9fd2e53757d8b85070b22ced32ada17e1e379d2"
+  },
+  "banks/bank_106/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "e5e531a56f56f995b5931c1b4cd34d03d33e6692957ca3023958e7f9d6112dab"
+  },
+  "banks/bank_107/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "b441959ac125d28808f445ddb1143ac415968cb0f940408f30e7c549b6edc4bd"
+  },
+  "banks/bank_108/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "e05736e737227bb41e249b41e6cfae8325670cca73e43e66c12001bbec63c6fa"
+  },
+  "banks/bank_109/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "7b668f1f87e13070612d9158268253c5faf80d23b53162140457bdff0d79a091"
+  },
+  "banks/bank_110/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "e790af1138ea437260353534fcca42c4ed8b0251ffc09c6b88192a65f115b06f"
+  },
+  "banks/bank_111/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "bd2e122ea17cb7b15a2996ecc6708648cef1bb7b5d3dcc9232d7c49fcf6b61cf"
+  },
+  "banks/bank_112/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "bf92253ef5f78e8302452cfa49c1e9866dce35ebabefd9c7eefb25d6b5421974"
+  },
+  "banks/bank_113/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "0136a106f6e6bbd104968231903c0552a92fd919d5795904e90341ed1be0643b"
+  },
+  "banks/bank_114/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "e24c7154eb5488b645788e81efb935f3dbc061a87083452aef8f1d0943ff45d0"
+  },
+  "banks/bank_115/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "acbd7d05257abfdee65d30733458e0631fc87efe334e9a687373aec622f9982e"
+  },
+  "banks/bank_116/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "396cb4423e3f7ec8f965b01f007cf004af5b3c61f8d4d60ae2613a452956559f"
+  },
+  "banks/bank_117/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "45adb4095583e628e06a2af6ba5429e74c3f41a0f5aba9ada3dac4fd9a65d011"
+  },
+  "banks/bank_118/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "1e08833e2a43e91059eb1c923df66282097bc1824197fe3195ad6a782e83bcb9"
+  },
+  "banks/bank_119/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "9b45e1af0ac3288c717c0df807aa7816e3a864e12b0c26ef31e90a9912bf411f"
+  },
+  "banks/bank_120/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "b9461c80c3ae6aa8ef0bdbc7a23bd02ec1174b81960b610d3ca5b819360054b4"
+  },
+  "banks/bank_121/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "888dc6c73ffd4e176253625781b4cbe20b761b9118f63cd0dbb9c5ff9abd3a82"
+  },
+  "banks/bank_122/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "49705f813d985c754e6034db663e38d5d576c6273b980c4be930f8ae5beae59e"
+  },
+  "banks/bank_123/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "309885f619fa33c2942b7a8731f0bf7de369fce51feae6270ec3ac9b70df555f"
+  },
+  "banks/bank_124/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "0d4760980bca92746353c869a3c9175f6b3a4f260467f6891e4a6eb509352462"
+  },
+  "banks/bank_125/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "0063e8989157a4ddf90334b7ef61d8170b1108879edadd4ac174b248f2f5cd44"
+  },
+  "banks/bank_126/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "560bdbdfad93a2b397140cac8f98ca8173414521c034b1b3cb3ef9578da12d67"
+  },
+  "banks/bank_127/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "3cfa4b58fe03d429b303c1211c6d81559240dd5a1728485bbae46fa59e73748c"
+  },
+  "banks/bank_128/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "e30b0d509f7f52a2358e02fb3bdd710e1592edb9a36ddd76d4a2f055f76063c6"
+  },
+  "banks/bank_129/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "07931ebcad368fe5d40544f5f6c420ea08741eb0fffb34941243ec446f0d08a2"
+  },
+  "banks/bank_130/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "55fdf017152215e3ae4cd552aa7ac6e8e4e256e08ac6e0cb03584b94d1b38b19"
+  },
+  "banks/bank_131/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "72eb879d7bde107257e54e6ceea75e3684fc36f8b5898457473117de4931e00d"
+  },
+  "banks/bank_132/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "c0eda221e7a6848f3149200944e36ca1232c673a96e735eb96698ac09a9277d6"
+  },
+  "banks/bank_133/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "480cb1fd124285aa9028592152d5a06b4c82e1cddfc57fa7c658d753b72ed70c"
+  },
+  "banks/bank_134/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2f45b17af2a0dc566c94215ce6899ab33c246cdbecb7dff83e322608f3390d93"
+  },
+  "banks/bank_135/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "c79ddd995481dbd356f85a2b9c8e11d4fd1fa71dc76c1a2aa6d7cf6309d7fcaa"
+  },
+  "banks/bank_136/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5f7526c2715c43118b37ade072cf67626c0e9ed9603446ebcd4a18755e1dda48"
+  },
+  "banks/bank_137/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "d758c29b84653411eba81a9f109f894cd84a10d14cea85f0cd4bb6d9567a35ab"
+  },
+  "banks/bank_138/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5c27e3aa268bac3119367bfa1e904f24e25627c0378f1839ccf969ee21e6b981"
+  },
+  "banks/bank_139/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5ba3f96bac4c0351908a17433f777b4e3526b66ab93a8d1ddb96fe0784f725e0"
+  },
+  "banks/bank_140/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "3053ac07b4735e92e00b5d6fda74404eea2c53d5218cc43f2c0940a77245bc69"
+  },
+  "banks/bank_141/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "ae2e747f866e4954401822261fb00c7c4a7df86297e973542b22d1b90b36df61"
+  },
+  "banks/bank_142/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "140d930e8e033c20e8e81e444d49692c3c6edebe66d0cb8db79883d907932f36"
+  },
+  "banks/bank_143/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "d87e0569c31253ac3050f3b7bbdf3bbe159c61a4070e551aa469c6cccdd81913"
+  },
+  "banks/bank_144/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "be585653ffe16d3496a7059ad4788c30e5d35ba5ca6f25c22b866429212f8134"
+  },
+  "banks/bank_145/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "44187d63ebf28e78d34dc89cd15a702536b03ab3545a5ed7580f344e9c74c97e"
+  },
+  "banks/bank_146/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "3de9617ae3360b6198d2779dfa214c4440c6495440add5dbc86c832b815b153e"
+  },
+  "banks/bank_147/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "7242d58bc430f3800b2b5c73201943ed5e9d564faed136f679207c5d9931d862"
+  },
+  "banks/bank_148/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "25d4d8be4a1102574df8211e18f5cc4cbb667f45ee7c9e2da3b8bcfc7a7018d1"
+  },
+  "banks/bank_149/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "bd39bbc072d379921f87efd19da9ce8ea7785f355f13ca3c9e1e0fc14de80071"
+  },
+  "banks/bank_150/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "baffef66defdc42cf55b433fc3796d6a10a605e8bcc18fd9da629f849339cf25"
+  },
+  "banks/bank_151/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "ae54546cf042e9883907d495584d08fff57144e1d063c963b9e672a2b395af0e"
+  },
+  "banks/bank_152/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "a33ea1f7ead241c3e6f4cd03cb6770623eb380f7571b9483de51b80adf797929"
+  },
+  "banks/bank_153/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "87a1ab76da1bf82d941be171d9c0dd1277b4d7f14f4b445efc46051289af56f8"
+  },
+  "banks/bank_154/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "bad8538755c7a6ebde3ae05ed09b6aec6b979141dcb4ef2688dda2bf8f6c5888"
+  },
+  "banks/bank_155/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "46d24683e47b368668a705ffe263f7cefb9b0404033134998460934e70a9a57f"
+  },
+  "banks/bank_156/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "05b0cd6956d5a82d1840a44f154a4e7f8d447fe17c6e5096c1967533ea2cbcf6"
+  },
+  "banks/bank_157/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "337f3dbaababa2e05315cbd69500400f5c266222ed0fe19a0e5f6931a9e76957"
+  },
+  "banks/bank_158/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "0f399dbf97429edfbed07a8de0fd70f6d89528982a147931913ea440e0c61c5f"
+  },
+  "banks/bank_159/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "c743009a04acaac95c71a23e34e82dddc3e8a841c16f32c3419e79ebe8ef486d"
+  },
+  "banks/bank_160/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "4ea03614477edccd0798910d760d3d9bdc3611b29a89f84212c572e34d446137"
+  },
+  "banks/bank_161/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "41dd62540b4789672f11e0746c167a384accb17d63e8ac934db6d260446455c2"
+  },
+  "banks/bank_162/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5da28724e12a088f72c41de82ba8e3f15bb1cc7862752d66aa433a4cc7663907"
+  },
+  "banks/bank_163/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "d68bb97f63f83d367a13550b894f5f9d1a8d0faedc4220ae4bf780df2c2edb7a"
+  },
+  "banks/bank_164/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "42124bc07b229934d93f91c666038d0d0c7587e170332e7d0df1008fdc22f906"
+  },
+  "banks/bank_165/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2f2654ee29530e51efd71274de214d96a1601dbb273c38511feacb9ee631b73c"
+  },
+  "banks/bank_166/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "4c3be00de6cd2b5d49ad374e9242e4b4b82726641c4a22e9b8351acd1e7cf2e5"
+  },
+  "banks/bank_167/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "dfc648b347e173537c6e0d54183e58f57f81b23896326edc5715c53721382c18"
+  },
+  "banks/bank_168/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "24b08e7f1aa76a3abb397a3323fe7154d969c297bf2106a84eda4e01b226ddca"
+  },
+  "banks/bank_169/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "601cc27aaf93e3435332dc692f8d60dda72bdb2d9266f1bf43de382743882a44"
+  },
+  "banks/bank_170/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "f6c125cb7a6c25c389e6ce73d1113db102e8f5ae7cd1bbde0d48fa9b4d83c7a7"
+  },
+  "banks/bank_171/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "60d43842b2533c1d76377078b667d01ebedec9b198446a93fe3add3d8f5f8838"
+  },
+  "banks/bank_172/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2b9440ad277382bdca1834a37ad917ac03527169cc24676486dfbb502f944af6"
+  },
+  "banks/bank_173/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "e38d3e88c00596425aabb2f6a8b7a5521a4447b7aca117d35ce1c28100cc68db"
+  },
+  "banks/bank_174/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "e427198e512dc94f93cce89cbc5b3c204f65aebc5a32a2d3e86482df2e6b5f16"
+  },
+  "banks/bank_175/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "f7b22eb7931eafd0ef023fe18736a05430d1cd87ad666c69e84c93284d249a6a"
+  },
+  "banks/bank_176/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "413ecb3d30306d08b8d76868a2df8b8bed7598d932b9e1d4a9d5d31e2107fdd5"
+  },
+  "banks/bank_177/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "9ee0a9d1f876bd608665ee998192a328dc7fd47a4d4cd60467e6fae579c63e83"
+  },
+  "banks/bank_178/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "09c2752636963cdd51486fa7397c6c0599bb66264a07e288b6764d9174935044"
+  },
+  "banks/bank_179/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2f612371d919c93d66dfcbc7d6a6e4ebc3ddd20e7497343ddffac933751a3c56"
+  },
+  "banks/bank_180/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "bf670cf20fb9617ba0bbd6f821bc73a3a852997ea93b104d34009b6455a1fc67"
+  },
+  "banks/bank_181/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "8bd628756f482ad8ba3cb95698cadcb418b5d52e0414574ef93be7dc91c40863"
+  },
+  "banks/bank_182/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "35e0a31086f4aae523925d512e9899cf9bfe5bb102d7d106c36fc5e59b9d60cf"
+  },
+  "banks/bank_183/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "f69e9e259791cfa9d6094dffae62a2243e0d729fdc7cf2172b8eb13fa8316c6d"
+  },
+  "banks/bank_184/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "d015a5a089bbbd8ecb3740957d08762f4a96d69361bf05d56d78643433244791"
+  },
+  "banks/bank_185/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "8bb33ebc8fe88b5ae00862994b9662f1d5546b55124e91550ac455a89c9ead1c"
+  },
+  "banks/bank_186/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "6be562d61c9ec87dd5294ec80e3091cf94112db513519178b60ba59ef9cc3f9d"
+  },
+  "banks/bank_187/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "d2c99eec8c98bd6b5e0b4c21f10fc58acd930ba83f3bb90c63deef3b49df87b8"
+  },
+  "banks/bank_188/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "b5eda2f88c31e38f716fa7f2cb79c0e6af0d704074110b2ce75b92ab54a9d040"
+  },
+  "banks/bank_189/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "e2ffb0f3a13cc3d5246d00d86a365925480808f91ef2bf00e7508095de7731c7"
+  },
+  "banks/bank_190/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "0605cc3298c807ad75673176d4fe4be35b8651b9bb819559eb42bdc15c730236"
+  },
+  "banks/bank_191/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "cdc6560473201de22cbf65432b2ffdef7b5f7db49b48d1043dd67a8d78c08a41"
+  },
+  "banks/bank_192/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "27e1d2fa223d990a5a738d511fc90959451e29f9787e2dc3a2dfb96b6483c7ed"
+  },
+  "banks/bank_193/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "913319c6877d32fc56d97633c4f665fdef7a0e5ff19c6ae215ee8e1033868493"
+  },
+  "banks/bank_194/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "9eff9b2711dfb4fa587405673d72f89f577e0a222a124784486bf999e40f88ba"
+  },
+  "banks/bank_195/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "9fb9cf73f419194d82db666c6baf8295c1a3cb715f359189875d2d473dd4ca06"
+  },
+  "banks/bank_196/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "0983dbc6312f4d1ef365405fe89b7d8641437c3c22dfe4b250bcde4aa8fd1307"
+  },
+  "banks/bank_197/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "288fd5376afc5a834172ccb4bf7d71c010d24412bf22119ef4b60e684d0bdcf6"
+  },
+  "banks/bank_198/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "0662cbfc86af7757d3103046eca6371bb23a8a6f758163497d347d5d9f24aa84"
+  },
+  "banks/bank_199/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2f577aec0bbf6894e444a874fbbb29eaf893510aaed9ad00234b755559ba2e36"
+  },
+  "banks/bank_200/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2c9559f0a03aa3333408bef966e563f04627ecb7c0b1e8c1f1c05600bbc26914"
+  },
+  "banks/bank_201/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "76757214ecc87d9c1845e0728a8fa5c4fb8d4d5c22d291de09763d08b049a89b"
+  },
+  "banks/bank_202/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "0f43b34177b9a954781d7e38fb9a1634758254337bc7bdb59bde179123b3f92a"
+  },
+  "banks/bank_203/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2656b1ea285befc8f72b714bd1608fee85cc4d9726be3814cb0a4952e5d8c020"
+  },
+  "banks/bank_204/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "4b1f21e8bc615e1726a3a2c301c480bdd8e5f4462cb3a864f7f70af1309208f1"
+  },
+  "banks/bank_205/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "f71000fddb32d2edf52024aa76130643a3bfcbe9bfe5eb922b8e977682df9cf9"
+  },
+  "banks/bank_206/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "507f8fdd9814f30b89aae91408fd9541e02a09888f084bc1213ce3d192089a7d"
+  },
+  "banks/bank_207/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "969ac191a3c724618bb1e57f57cdf363a1c27535b1261883300db42c98430e17"
+  },
+  "banks/bank_208/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "71ab72dc54b3eca4e154f008a2a04c71c4d8c01ed74361d4f3c7c6d1aeae22ff"
+  },
+  "banks/bank_209/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "542c30032f0c51c04541d1e3a023854938490be8698b1008cf75e01be30fe540"
+  },
+  "banks/bank_210/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "6b39d840d0fa14aea92c6a6760f6da8ca4ecd92b5ff9c4b4b80e575e27f51080"
+  },
+  "banks/bank_211/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "a61a167be5eb95014718b91b013810f0442c601ab6b772f23361fa11894851cf"
+  },
+  "banks/bank_212/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "a6e9c6b28259bcee1393ff1fdf5c7548c5ee34c90d4993d2e5d8a991ee02bf33"
+  },
+  "banks/bank_213/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "30ce7cbe7ec1912f0e7c470753134e84f7b59e2fad8fb3bae075db6fefd341ac"
+  },
+  "banks/bank_214/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "ccbb9ba0063f20c5e90ddbdefdd9cb6d126f473f8840ad067a9439ad282fbba0"
+  },
+  "banks/bank_215/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "f2b73628a5d3cbe7a92c2304caf85330e2d01ae32a9cfa850838c350bd4a874e"
+  },
+  "banks/bank_216/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "a04d4ea14c5d16a8186112d476bf605d7a8c2f3d01fdc43ee8632b0c0ccc1741"
+  },
+  "banks/bank_217/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "19b4429fb824457d7171c9544dbb6bf496402a6517ec911c64e2c5c5157ab370"
+  },
+  "banks/bank_218/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "003fef004d9f6c5f595b5757a026adbaeadac02d8c83b24132d85755d3ca0243"
+  },
+  "banks/bank_219/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5b8dfefe03abf6ab3d32d1052bc29fe7b58c6cc7c919da4f5fbe43e83214e3a2"
+  },
+  "banks/bank_220/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "3118c04a838f4990767b25e887a807e0090330f3be016c8c96821a389770ce83"
+  },
+  "banks/bank_221/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "a1997e906e33107ddb532ac82764be35ef17f2ce1697010e5026710540514406"
+  },
+  "banks/bank_222/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2a4eade7f6ed5f64a3ce39621fbde25be36d0f72f3dfe76e7f1a36acc4acd958"
+  },
+  "banks/bank_223/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "4e5e0cf28529c00e20ac4ca1092aa4fb42b3c874805e82d1826c71203a740169"
+  },
+  "banks/bank_224/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "dfc77b96008affa4e79ab16a9e8477ef6694d84c8f0bd12e7962448046f4e328"
+  },
+  "banks/bank_225/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "1259b8418daa4a059c5bb2fd7262c23b883c935ba398f8e534901725fac840e8"
+  },
+  "banks/bank_226/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "218bb65aec873f44923dfc3f6d527d59d08d03227d717373ae4a9bd96d8626d6"
+  },
+  "banks/bank_227/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "75b3851ebd1b0cdf934c08b1be1dcb84bf0b4d8f3f6a1cb0344d52a1cb1b8578"
+  },
+  "banks/bank_228/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "873711eb3ee66c560f87710588b5fb775e24461840a3a525fded53889ea34713"
+  },
+  "banks/bank_229/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "984718cf45c393b4086f77129949ba263f2f3a6ebcf78a400f37962d06b169ec"
+  },
+  "banks/bank_230/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "07210e2676fd8c1e47f1d66d6a230f41f874049d45325819d21065ae8c9ecbee"
+  },
+  "banks/bank_231/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5e063c5b97aa0b87d0301dfe42b2a0351c3ea25c4209e13ad2261cb14428fe27"
+  },
+  "banks/bank_232/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5680bbcd1ec390c7343c44a589d6c263cb81c118c6ad737ad5a7c35b640f7ce0"
+  },
+  "banks/bank_233/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "ff9fc9386a5f3f74abbcc73771835b60c3f55c8d06577248647e148c922841ec"
+  },
+  "banks/bank_234/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "4f5bf9fe9aa9d320b74b6e5814a877c58b3e2aa02d6a98ea39ddbc099f503c74"
+  },
+  "banks/bank_235/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "959bb3fc0506f29908f06e598631bc1a001bb02c7b795de66978c501352751bc"
+  },
+  "banks/bank_236/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "59c766132206625c7c0f9e525e3203ceac43d98124310dbd3eb5bd707062dfe4"
+  },
+  "banks/bank_237/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "cf4151448813710733ed5697fe801ddfb30cab11a397759de33863d2be0d03c2"
+  },
+  "banks/bank_238/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "68667cf44ce68202fcbc34a019de39ad40faafe031a842c5a10254adf9bb7324"
+  },
+  "banks/bank_239/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "95c01d76008b765549244be8e9a5026052e3875591cf911609fdde8e6c42bba9"
+  },
+  "banks/bank_240/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "ebc36ac5b4c763c2866fb302890add372385a7793ad822d4ea370f5f5ada095b"
+  },
+  "banks/bank_241/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "469de881f98a1aae195e3680bb7adbdef5dfcba0a478faf379179260e0550393"
+  },
+  "banks/bank_242/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "af80750dacb532500708e1a4e56437243e6ca628c1e470c5adc6d67679a236fc"
+  },
+  "banks/bank_243/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "7effb369879a5719555602668290424a207a5834d8d35f98045ba9fbedca9ca7"
+  },
+  "banks/bank_244/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "c53d710a9c0f1959d89c7292b8acb7706508b08da31aaeeb4b7f8fce1ad97eab"
+  },
+  "banks/bank_245/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "f3cddfa69be787d48b8a91756b347009299e9729028be66a0cb05a8057c7a804"
+  },
+  "banks/bank_246/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5c4aa76fec2f5820e278dd61292283985620a01cfbefe98c4504e3a8f669a5a9"
+  },
+  "banks/bank_247/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "f9b0f135993238b43127653422004da0ea728e71795d22f810e1de870eb212a3"
+  },
+  "banks/bank_248/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "c54a8b961d10733b39cc06822654fe0e2cfe552f0dfae3a9c1b68e7147a2043c"
+  },
+  "banks/bank_249/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "91235c5ddbd42793b3ba594820a2c372d8cabcb1e727617dc974e1d634bb3602"
+  },
+  "banks/bank_250/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "3e7ee76cedb4a692f3d8ba43b3cb4f3b3f8bad7c6930c0b7941223d21b4325b1"
+  },
+  "banks/bank_251/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "908876f9e00e5ead0e56ad7dde55be78195d0525d63e3dd6bf10cfa070e65923"
+  },
+  "banks/bank_252/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "b07ab725212659f8ef42b174854e4b8cc003beca1d3846d04818175393bd67b6"
+  },
+  "banks/bank_253/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "bfd81758bc28e21d717b55fb729982da5c7478c0a0042240a122be9f5c029ae7"
+  },
+  "banks/bank_254/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "840c331a0db03a843245cb52b942f57c7a8324edfa565c516ea84cf4595afa19"
+  },
+  "banks/bank_255/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "83f1991e609ad3d05bb1aee0d6989dff341af32615c0f2dbb4152ee54caab501"
+  },
+  "banks/bank_256/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "98b98cae5221650807cc6d9a384158c960dca50b46749ada59b849ed63e3a086"
+  },
+  "banks/bank_257/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "dd11081b54aee35e3bb7d2760cbb99c1228439c40adfa1ebd69e60a1eba4bcf5"
+  },
+  "banks/bank_258/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "a49798ada34eb7f26a3815a069ef226f1ed637cdd3a5abb1aa3b8d4c7ffeb466"
+  },
+  "banks/bank_259/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "8eb99fbd26bb415f750c8bc199e20aa524bfa2fe323fde1dee5649bfbceb03cb"
+  },
+  "banks/bank_260/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "84fc4582c18b1d997febc1b6af4cd0a0158a4ec063e01c8e26fc7dddadcb018b"
+  },
+  "banks/bank_261/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "11418caa9b439c0d52a5aa8a543f8d0fb0da1b583c33110c9b2b4701b5df007e"
+  },
+  "banks/bank_262/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "adb94b143da3b894cab3b366c91a6eae99a77e31997fc20d83483d9bda3ff823"
+  },
+  "banks/bank_263/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2568cfbaff68dbe6429c384236b84afd17dbc16029956f1daae70a60caa66f56"
+  },
+  "banks/bank_264/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "fea17f9c9b09ac3a685450b32f9a9bbac27ad3e7231f425a4e6d5dbbe9a2ab25"
+  },
+  "banks/bank_265/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "01f21c65de9518506c5edf6124c55d8ab88bac8d0e990994884735341bd8ae93"
+  },
+  "banks/bank_266/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "592de7194f51cde61f622c3ffb96e4a212e136957077d0c40651eeb08fb2bc9c"
+  },
+  "banks/bank_267/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5e1375b3b3bd0b9630fb5101170b9178244a8cafeb56867b987978eb0ce65dad"
+  },
+  "banks/bank_268/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "aae18d264749b50e1b48763e7e58b6f51e30ac1b85d5d6c1ac2e729c44848cf8"
+  },
+  "banks/bank_269/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "0054df24b3e3e116e6126e46b81c9f3a59ad47f0413cb67649d942bf7c2f5561"
+  },
+  "banks/bank_270/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "36bdb9c53d77100f000434328d6c9370137bf6e59b38dfb62deab3178f60062a"
+  },
+  "banks/bank_271/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "b72c30949040db6683ada4f52c5049572c09f6ee98f6c10a66a2c76d398653c7"
+  },
+  "banks/bank_272/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "91cefc2c59b33f98cd5e1929ecdbab7c452890c686d9f0db88dbef4e519ecec6"
+  },
+  "banks/bank_273/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "292c3c5d7855c1a0bf45655f5e181fcecc6467b370904021fc5cd47263663603"
+  },
+  "banks/bank_274/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "1489df7ea5e435cbed33d16d5e2cde979d90207458db4ee936b39432b9067294"
+  },
+  "banks/bank_275/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "114009ff69add207fc38a9af2ebf35d7722e2cf93b7c73ccf33be4c711c565c1"
+  },
+  "banks/bank_276/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "12adf3dbf7ab53c14d3ce7f0e235318678adb7657922a65fdf71bdf2f9f56acc"
+  },
+  "banks/bank_277/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "fcec5030b9c83f8bbf4bdf3fcdd88ddf2eed52ce632e77ac47b6a6a4850d9a5c"
+  },
+  "banks/bank_278/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "c480252b746b44440f2e3f088b9fc1378f883391553bff743e5b49a0b1c7fb04"
+  },
+  "banks/bank_279/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "5d9c80d752bcac72f9e333e477123670884e22dc08d90c2f3ef7408a2795cda0"
+  },
+  "banks/bank_280/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "02a901c1ca071143edb1c7dbeb0ded176dc66f95c0d10237e40f622f53cf638c"
+  },
+  "banks/bank_281/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "40bb37db721ecbaf682138dbfdc15910ba8fa0e27cd4194bd69623b9e53b258d"
+  },
+  "banks/bank_282/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "cb03fbfdf8dac814a1d72c014fcf4faefd189f032304163441a5048f792ab83e"
+  },
+  "banks/bank_283/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "c7a3a15060c145167d920e28f99ed58c84969407da237f2397474fcad3cc1380"
+  },
+  "banks/bank_284/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "60597eaafe0c06a40bdcce81a141d69e61c01d29fe6238510cd2567d21806968"
+  },
+  "banks/bank_285/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "7a7f044865b1f4d69d730b9f6066aec46aaafb1be17912786b30eda7a936fd0d"
+  },
+  "banks/bank_286/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "d973f23943d814e683c44c7f89fbdc517e08f182b4d683ac577d144044a630a3"
+  },
+  "banks/bank_287/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "975645051a76da439abda1d1b496b7e85382adab817c8dcba88b9eb6d015e7cc"
+  },
+  "banks/bank_288/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "79e3e2429c51e72ac991b356e8bbf1f0520ea53ba0d79d6ff0bef5cd91c2d91c"
+  },
+  "banks/bank_289/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "308ec00d6379ed4820e2efdb3772c9df0a35d8fcfaab00eecc7444f1fdf22529"
+  },
+  "banks/bank_290/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "b86c8b5a8261b66d39cca4fd52d0708d732915904fd1ee2f44d9398fead63102"
+  },
+  "banks/bank_291/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "22e6388e90c013b5a0c59d5417ecc8a771ca7dfc8bc91372b201b72fdf93258a"
+  },
+  "banks/bank_292/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "62748335d006cbe342fbafd0e5896724de219a3d6a0e2154d5ec1c2e1bffa343"
+  },
+  "banks/bank_293/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "779a9404ac176c1bf0d00ad29d59f86fb86a3f2bca99a770eca7ac529d6aead2"
+  },
+  "banks/bank_294/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "c900d2f6138d7334339779f0a168b812d911a67f9cf3c1a2a951ee642a713a95"
+  },
+  "banks/bank_295/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "bfd76cfe58b6a7f4f6310151bf61a9ee89a54e57c63a10a0f153f06f553dad37"
+  },
+  "banks/bank_296/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "e3ab38616a38af752948a70e448d9e37e95e1071607485cf23c3dfdb527db8c2"
+  },
+  "banks/bank_297/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "b8af117979923a989c2612cb6178ab61d3f24d2d4e421fb3382d7f00cd6b3f71"
+  },
+  "banks/bank_298/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "1d45e1e4ba06367d821072f143e396dff3ff04bf82a2f26b06ff9cf35a6ac045"
+  },
+  "banks/bank_299/adapter.pt": {
+    "bytes": 14245109,
+    "sha256": "2b189f4f425275b89e49ef6ead69120b85e27746f07c2e7a75a7714b60831559"
+  },
+  "config.json": {
+    "bytes": 2310,
+    "sha256": "ff44ffbb55413dae5a07d7448075cc50337b6321d06e51f7e2f56bc75b6c8333"
+  },
+  "dataset_manifest.json": {
+    "bytes": 20820,
+    "sha256": "cbb0d4af15562a30905f0389df5ff22168fd1aa96be5b44c1748e482d80cd56d"
+  },
+  "training.jsonl": {
+    "bytes": 103379,
+    "sha256": "06972c530b0f7d1b57e41ba53752c5e725d8f62a851560aea69700238b968fcd"
+  }
+}

@@ -1,0 +1,9 @@
+{"event": "semantic_reference_fitted", "reference": "article_lda_k8_seed42"}
+{"event": "intervention_maps_ready", "path": "runs/popqa_reproduction/poly_topic_study/semantic_final/intervention_maps.json"}
+{"event": "semantic_reference_fitted", "reference": "article_lda_k4_seed42"}
+{"event": "semantic_reference_fitted", "reference": "article_lda_k12_seed42"}
+{"event": "semantic_reference_fitted", "reference": "article_lda_k8_seed43"}
+{"event": "semantic_reference_fitted", "reference": "training_text_lda_k8_seed42"}
+{"event": "semantic_run_analyzed", "run": "hash10", "banks": 90}
+{"event": "semantic_run_analyzed", "run": "query3", "banks": 300}
+{"event": "semantic_analysis_complete", "primary": {"mean_bank_spearman": -0.0034814169005086735, "bank_bootstrap_ci95": [-0.04041101206428838, 0.034605829553439466], "one_sided_permutation_p_positive": 0.568, "two_sided_permutation_p_zero": 0.8795, "null_mean": 0.00041092181085698135, "null_sd": 0.02052714325679368, "banks": 90, "status_counts": {"ok": 90}, "constant_geometry_banks": 0, "constant_text_banks": 0, "insufficient_pair_banks": 0, "positive_banks": 38, "negative_banks": 52}}

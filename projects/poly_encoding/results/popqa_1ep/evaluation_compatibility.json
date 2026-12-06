@@ -1,0 +1,7 @@
+{
+  "scope": "Inference-only positional input_ids to keyword compatibility; no retraining",
+  "source_sha256": {
+    "projects/poly_encoding/popqa_evaluate.py": "945cbc393579c92c9be741acf8deb5c1912b8f049d4d420bf1d662b7813eea82",
+    "projects/poly_encoding/tests/test_popqa_evaluate.py": "193063f48f1f26cff6743baed9671d081a96618e6394bcdc279d4ea34c0e5a39"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "bank": "bank_156",
+  "documents": [
+    "q0156_p1",
+    "q0156_p0",
+    "q0156_p2"
+  ],
+  "epochs": 1,
+  "rows_per_epoch": 15,
+  "nonpadding_tokens_per_epoch": 3193,
+  "padded_tokens_per_epoch": 45000,
+  "optimizer_steps": 15,
+  "mean_epoch_losses": [
+    1.7132048606872559
+  ],
+  "trainable_parameters": 3527328,
+  "checkpoint_bytes": 14245109,
+  "elapsed_seconds": 8.230853916145861
+}

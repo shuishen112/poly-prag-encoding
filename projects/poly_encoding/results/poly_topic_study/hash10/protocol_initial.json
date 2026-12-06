@@ -1,0 +1,145 @@
+{
+  "study": "hash10",
+  "training_steps_added": 0,
+  "frozen_training_config": {
+    "model": "/workspace/poly-prag-case-20261130/models/Qwen2.5-1.5B-Instruct",
+    "model_alias": "qwen2.5-1.5b-instruct",
+    "dataset_sha256": "9c2960e46bafef08bb8f60ce38f297e935c2ed7fe137fb1f24097a07a7e04dd8",
+    "questions": 300,
+    "sample": 300,
+    "epochs": 1,
+    "group_size": 10,
+    "grouping": "sort by passage SHA256, augmentation SHA256, occurrence ID; consecutive banks",
+    "rank": 2,
+    "alpha": 32,
+    "dropout": 0,
+    "lr": 0.0003,
+    "residual_lr": 0.0003,
+    "router_lr": 0.03,
+    "adamw": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.01
+    },
+    "gradient_clipping": null,
+    "dtype": "float32",
+    "float32_matmul_precision": "highest",
+    "batch_size": 1,
+    "shuffle": false,
+    "seed": 42,
+    "max_length": 3000,
+    "max_new_tokens": 20,
+    "initial_adapter_sha256": "b35dc1ca0ce8f91556cab31a0f9186d7f6a40582a2cc78b9fe3c66ee8e1e6794",
+    "official_source_sha256": {
+      "src/root_dir_path.py": "d69e467edea9663aad3dabc960aacc001dc6d49a58e44562be860c18724aa3cc",
+      "src/prompt_template.py": "c80f90e693c1c929573cc5edcef4724775ffe9a02940d11bfbb591b733e2dbc0",
+      "src/utils.py": "93eb3ff0082ca42e5e61465ede326f41bf41b6957453ddcf7f759e96253421e9",
+      "src/encode.py": "77d999f342df4f7657ac1dfc2f81cd609c77d35835c3cf19781af5f56ae33d50",
+      "src/inference.py": "6aa49a2b8be213392daee39d7f9345f7d66e8f1eec64b23a4724565655fee4f9"
+    },
+    "source_sha256": {
+      "popqa_study.py": "9ea8b5d9de7e701c8d17a4133d52c053a4fd5bebda86950156fa139007feccb0",
+      "popqa_data.py": "a5b40a0a3874d6b3704eea653864fb2b663590add7e630086795cf13eb43ff56",
+      "case_study.py": "f5c2548086dd4cc7114c864efecd5ae07cb056521774bb00b28212265c05a397",
+      "common_residual.py": "bb9f259d492a1e59dcb2a29dffd95da47b1b4608d5e202fe4a9a7ade85f6fbc7",
+      "alignment.py": "e29e75d128bf829528bd399589380cd70cba830e235ca990dade6614cf933a2c",
+      "retrieved_poly.py": "b52f122ae0501d04b5adb86f9ef8f2f8726d0ff65563fadd58b93254c9c06a04"
+    },
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.44.2",
+      "peft": "0.13.2",
+      "numpy": "2.4.6",
+      "accelerate": "1.16.0"
+    }
+  },
+  "preregistered_protocol": {
+    "schema": "poly_topic_study_protocol_v1",
+    "purpose": "Test content/route organization and functional routing in frozen Poly checkpoints; not equivalence to LDA",
+    "data_sha256": "9c2960e46bafef08bb8f60ce38f297e935c2ed7fe137fb1f24097a07a7e04dd8",
+    "training_steps_added": 0,
+    "primary_run": "hash10",
+    "secondary_run": "query3",
+    "semantic_primary": {
+      "text": "Original retrieved passage only; no benchmark questions or gold labels",
+      "teacher": "LatentDirichletAllocation",
+      "topics": 8,
+      "seed": 42,
+      "learning_method": "batch",
+      "max_iter": 50,
+      "vectorizer": {
+        "stop_words": "english",
+        "min_df": 3,
+        "max_df": 0.9,
+        "max_features": 5000,
+        "token_pattern": "alphabetic words of length >=3"
+      },
+      "comparison_unit": "Within-bank document pairs; mean bank Spearman correlation",
+      "route_features": "All 84 q=w0-w1 coordinates, with full vectors permuted together",
+      "exclude_exact_duplicate_passage_pairs": true,
+      "permutations": 1999,
+      "bank_bootstrap_samples": 10000,
+      "permutation_seed": 42,
+      "collapsed_bank_policy": "Record and contribute zero correlation",
+      "controls": [
+        "TF-IDF similarity",
+        "LDA topic counts 4 and 12",
+        "LDA8 seed43",
+        "all pairs",
+        "exclude TF-IDF cosine above0.8",
+        "actual training text teacher",
+        "adapter-update geometry",
+        "training position and token exposure"
+      ]
+    },
+    "causal": {
+      "mode": "prag parameter-only; same official prompts/scorer and greedy20-token decoding",
+      "merge": "Common term once per participating bank in every arm",
+      "hash10_arms": [
+        "native",
+        "common_only",
+        "shuffle_17",
+        "shuffle_29",
+        "shuffle_43",
+        "topic_near",
+        "topic_far"
+      ],
+      "query3_arms": [
+        "native",
+        "common_only",
+        "bank_mean"
+      ],
+      "shuffle": "Whole84D route vector within its original bank; deterministic derangement preserving all routes and interlayer structure",
+      "topic_near_far": "Full donor bijections with no fixed point, minimizing/maximizing total LDA8seed42 Hellinger distance within each bank",
+      "query3_shuffle": "Structural null: all three bank members are retrieved, so permutations preserve sum(q) and sum(q^2); verified mathematically instead of an extra GPU arm",
+      "native_replay": "Require all300 raw predictions and score fields to equal the prior common-once baseline before running other arms"
+    },
+    "interpretation": [
+      "Content association is observational and may reflect lexical identity or training dynamics",
+      "Random route exchange tests correct document-to-route assignment, not topic semantics by itself",
+      "Near/far exchange also changes route/update distance and is not a pure semantic intervention",
+      "All PopQA evaluation questions ask occupations; no broad topic-generalization claim",
+      "Different banks and layers have no aligned global topic coordinates",
+      "Report every prespecified arm and sensitivity, without selecting the best seed"
+    ]
+  },
+  "preregistered_protocol_sha256": "8a8da2c4df52093c9c2afcb1ce7b14e3482514604579944069e097d62065f8d8",
+  "reference_predictions": "runs/popqa_reproduction/poly2cr_hash10_common_once/common_once/prag_predictions.json",
+  "reference_predictions_sha256": "543f40bb3550c068601b2529d45bffee914db6367f96dccf487b818912755faf",
+  "routes_export_sha256": "abc659f072e174f55d691a08f26548a02f4afa9247a4d1f31047d2892c57d5a6",
+  "intervention_maps_sha256": "129dc2d8d2816f7980fc0483bf5ba89feccb553be81c0eec7fd473b2f9f07d72",
+  "new_source_sha256": {
+    "topic_probe_run.py": "0624fa84af367b71cd638a03a3c7f7fe592097f1a26f39db00b51db5a6c3551b",
+    "popqa_common_once.py": "f3db8c66a43e6df84f320f4c1cf596670b8f8cb04f249fdfc9037b03d0e3ae73",
+    "popqa_evaluate.py": "945cbc393579c92c9be741acf8deb5c1912b8f049d4d420bf1d662b7813eea82"
+  },
+  "package_versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.44.2",
+    "peft": "0.13.2",
+    "numpy": "2.4.6"
+  }
+}

@@ -1,0 +1,13 @@
+test_dense_formula_and_gradients_preserve_all_noncommon_terms (test_popqa_common_once.CommonOnceMathTests.test_dense_formula_and_gradients_preserve_all_noncommon_terms) ... ok
+test_difference_is_only_repeated_common_update_with_original_scaling (test_popqa_common_once.CommonOnceMathTests.test_difference_is_only_repeated_common_update_with_original_scaling) ... ok
+test_input_validation_remains_in_force (test_popqa_common_once.CommonOnceMathTests.test_input_validation_remains_in_force) ... ok
+test_opposite_routes_keep_residual_squared_contribution (test_popqa_common_once.CommonOnceMathTests.test_opposite_routes_keep_residual_squared_contribution) ... ok
+test_single_document_factors_are_identical (test_popqa_common_once.CommonOnceMathTests.test_single_document_factors_are_identical) ... ok
+test_zero_routes_add_common_once_and_do_not_mutate_inputs (test_popqa_common_once.CommonOnceMathTests.test_zero_routes_add_common_once_and_do_not_mutate_inputs) ... ok
+test_exception_restores_merge_function_and_instance_method (test_popqa_common_once.CommonOnceRetrievalTests.test_exception_restores_merge_function_and_instance_method) ... ok
+test_one_common_per_bank_with_unchanged_scaling_state_and_routes (test_popqa_common_once.CommonOnceRetrievalTests.test_one_common_per_bank_with_unchanged_scaling_state_and_routes) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.573s
+
+OK

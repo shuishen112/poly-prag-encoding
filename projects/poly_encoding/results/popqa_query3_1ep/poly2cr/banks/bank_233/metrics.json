@@ -1,0 +1,19 @@
+{
+  "bank": "bank_233",
+  "documents": [
+    "q0233_p0",
+    "q0233_p2",
+    "q0233_p1"
+  ],
+  "epochs": 1,
+  "rows_per_epoch": 15,
+  "nonpadding_tokens_per_epoch": 2939,
+  "padded_tokens_per_epoch": 45000,
+  "optimizer_steps": 15,
+  "mean_epoch_losses": [
+    1.8103423198064168
+  ],
+  "trainable_parameters": 3527328,
+  "checkpoint_bytes": 14245109,
+  "elapsed_seconds": 8.22909225593321
+}

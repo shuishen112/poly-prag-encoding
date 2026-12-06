@@ -1,0 +1,2096 @@
+[
+  {
+    "test_id": 31,
+    "question": "What is Wise's occupation?",
+    "answer": [
+      "record producer",
+      "music producer"
+    ],
+    "retrieval": [
+      [
+        "bank_074",
+        "q0031_p0"
+      ],
+      [
+        "bank_070",
+        "q0031_p1"
+      ],
+      [
+        "bank_070",
+        "q0031_p2"
+      ]
+    ],
+    "bank_document_counts": {
+      "bank_074": 1,
+      "bank_070": 2
+    },
+    "prag": {
+      "test_id": 31,
+      "question": "What is Wise's occupation?",
+      "answer": [
+        "record producer",
+        "music producer"
+      ],
+      "retrieval": [
+        [
+          "bank_074",
+          "q0031_p0"
+        ],
+        [
+          "bank_070",
+          "q0031_p1"
+        ],
+        [
+          "bank_070",
+          "q0031_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_074": 1,
+        "bank_070": 2
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "text"
+      ],
+      "local_prag": {
+        "text": "1.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": "19th-century English writer and playwright. The answer is Wise was born in 178",
+        "eval_predict": "19th-century English writer and playwright",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": "19th century English writer and journalist.",
+        "eval_predict": "19th century English writer and journalist",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": " Answered by referring to the knowledge provided below.\nWise was an actor who played various roles in",
+        "eval_predict": "Answered by referring to the knowledge provided below",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    },
+    "combine": {
+      "test_id": 31,
+      "question": "What is Wise's occupation?",
+      "answer": [
+        "record producer",
+        "music producer"
+      ],
+      "retrieval": [
+        [
+          "bank_074",
+          "q0031_p0"
+        ],
+        [
+          "bank_070",
+          "q0031_p1"
+        ],
+        [
+          "bank_070",
+          "q0031_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_074": 1,
+        "bank_070": 2
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "text"
+      ],
+      "local_prag": {
+        "text": " Straight man",
+        "eval_predict": "Straight man",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": " Wiser. Wise was born on August 24, 1856, in London",
+        "eval_predict": "Wiser",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": " Writter.",
+        "eval_predict": "Writter",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": " Wise is portrayed as a playwright.",
+        "eval_predict": "Wise is portrayed as a playwright",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    }
+  },
+  {
+    "test_id": 43,
+    "question": "What is Sarah Dawn Finer's occupation?",
+    "answer": [
+      "songwriter",
+      "song writer"
+    ],
+    "retrieval": [
+      [
+        "bank_001",
+        "q0043_p0"
+      ],
+      [
+        "bank_058",
+        "q0043_p1"
+      ],
+      [
+        "bank_058",
+        "q0043_p2"
+      ]
+    ],
+    "bank_document_counts": {
+      "bank_001": 1,
+      "bank_058": 2
+    },
+    "prag": {
+      "test_id": 43,
+      "question": "What is Sarah Dawn Finer's occupation?",
+      "answer": [
+        "songwriter",
+        "song writer"
+      ],
+      "retrieval": [
+        [
+          "bank_001",
+          "q0043_p0"
+        ],
+        [
+          "bank_058",
+          "q0043_p1"
+        ],
+        [
+          "bank_058",
+          "q0043_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_001": 1,
+        "bank_058": 2
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "text"
+      ],
+      "local_prag": {
+        "text": " actress",
+        "eval_predict": "actress",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": "2014-2015. The answer is Sarah Dawn Finer. The answer",
+        "eval_predict": "2014-2015",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": " Sarah Dawn Finer is an actress, singer, songwriter, producer, director, and screenwriter.",
+        "eval_predict": "Sarah Dawn Finer is an actress",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": " singer-songwriter.",
+        "eval_predict": "singer-songwriter",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    },
+    "combine": {
+      "test_id": 43,
+      "question": "What is Sarah Dawn Finer's occupation?",
+      "answer": [
+        "songwriter",
+        "song writer"
+      ],
+      "retrieval": [
+        [
+          "bank_001",
+          "q0043_p0"
+        ],
+        [
+          "bank_058",
+          "q0043_p1"
+        ],
+        [
+          "bank_058",
+          "q0043_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_001": 1,
+        "bank_058": 2
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "text"
+      ],
+      "local_prag": {
+        "text": " Sarah Dawn Finer is a Swedish singer, songwriter and actress.",
+        "eval_predict": "Sarah Dawn Finer is a Swedish singer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": " Sarah Dawn Finer's occupation is singing, writing songs, and acting.",
+        "eval_predict": "Sarah Dawn Finer's occupation is singing",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": " Sarah Dawn Finer's occupation is a Swedish singer, songwriter and actress.",
+        "eval_predict": "Sarah Dawn Finer's occupation is a Swedish singer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": " Sarah Dawn Finer's occupation is a Swedish singer, songwriter and actress.",
+        "eval_predict": "Sarah Dawn Finer's occupation is a Swedish singer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    }
+  },
+  {
+    "test_id": 46,
+    "question": "What is Michael Arad's occupation?",
+    "answer": [
+      "architect"
+    ],
+    "retrieval": [
+      [
+        "bank_008",
+        "q0046_p0"
+      ],
+      [
+        "bank_008",
+        "q0046_p1"
+      ],
+      [
+        "bank_020",
+        "q0046_p2"
+      ]
+    ],
+    "bank_document_counts": {
+      "bank_008": 2,
+      "bank_020": 1
+    },
+    "prag": {
+      "test_id": 46,
+      "question": "What is Michael Arad's occupation?",
+      "answer": [
+        "architect"
+      ],
+      "retrieval": [
+        [
+          "bank_008",
+          "q0046_p0"
+        ],
+        [
+          "bank_008",
+          "q0046_p1"
+        ],
+        [
+          "bank_020",
+          "q0046_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_008": 2,
+        "bank_020": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "text"
+      ],
+      "local_prag": {
+        "text": "1. Michael Arad is an Israeli-American architect who designed the World Trade Center Memorial in New York",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": "1968-04-25.",
+        "eval_predict": "1968-04-25",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": "1985-2004 Israeli ambassador to the United States.",
+        "eval_predict": "1985-2004 Israeli ambassador to the United States",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": " Israeli-American architect.",
+        "eval_predict": "Israeli-American architect",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    },
+    "combine": {
+      "test_id": 46,
+      "question": "What is Michael Arad's occupation?",
+      "answer": [
+        "architect"
+      ],
+      "retrieval": [
+        [
+          "bank_008",
+          "q0046_p0"
+        ],
+        [
+          "bank_008",
+          "q0046_p1"
+        ],
+        [
+          "bank_020",
+          "q0046_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_008": 2,
+        "bank_020": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": true,
+      "differing_fields": [],
+      "local_prag": {
+        "text": " Israeli-American architect.",
+        "eval_predict": "Israeli-American architect",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+      },
+      "original_hash_sum": {
+        "text": " Architect.",
+        "eval_predict": "Architect",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+      },
+      "hash_common_once": {
+        "text": " Architect.",
+        "eval_predict": "Architect",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+      },
+      "query3_common_once": {
+        "text": " Israeli-American architect.",
+        "eval_predict": "Israeli-American architect",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    }
+  },
+  {
+    "test_id": 81,
+    "question": "What is Valgerður Bjarnadóttir's occupation?",
+    "answer": [
+      "politician",
+      "political leader",
+      "political figure",
+      "polit.",
+      "pol"
+    ],
+    "retrieval": [
+      [
+        "bank_047",
+        "q0081_p0"
+      ],
+      [
+        "bank_047",
+        "q0081_p1"
+      ],
+      [
+        "bank_056",
+        "q0081_p2"
+      ]
+    ],
+    "bank_document_counts": {
+      "bank_047": 2,
+      "bank_056": 1
+    },
+    "prag": {
+      "test_id": 81,
+      "question": "What is Valgerður Bjarnadóttir's occupation?",
+      "answer": [
+        "politician",
+        "political leader",
+        "political figure",
+        "polit.",
+        "pol"
+      ],
+      "retrieval": [
+        [
+          "bank_047",
+          "q0081_p0"
+        ],
+        [
+          "bank_047",
+          "q0081_p1"
+        ],
+        [
+          "bank_056",
+          "q0081_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_047": 2,
+        "bank_056": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "text"
+      ],
+      "local_prag": {
+        "text": "1. Valgerður Bjarnadóttir is an Icelandic poet and translator.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": "1985–2004. Her first term was from 1985",
+        "eval_predict": "1985–2004",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": "1986–2005.",
+        "eval_predict": "1986–2005",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": " poet.",
+        "eval_predict": "poet",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    },
+    "combine": {
+      "test_id": 81,
+      "question": "What is Valgerður Bjarnadóttir's occupation?",
+      "answer": [
+        "politician",
+        "political leader",
+        "political figure",
+        "polit.",
+        "pol"
+      ],
+      "retrieval": [
+        [
+          "bank_047",
+          "q0081_p0"
+        ],
+        [
+          "bank_047",
+          "q0081_p1"
+        ],
+        [
+          "bank_056",
+          "q0081_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_047": 2,
+        "bank_056": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "text"
+      ],
+      "local_prag": {
+        "text": " Valgerður Þóroddsdóttir.",
+        "eval_predict": "Valgerður Þóroddsdóttir",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": " Valgerður Bjarnadóttir. Valgerður Bjarnadótt",
+        "eval_predict": "Valgerður Bjarnadóttir",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": " Valgerður Bjarnadóttir.",
+        "eval_predict": "Valgerður Bjarnadóttir",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": " Valgerður Þóroddsdóttir.",
+        "eval_predict": "Valgerður Þóroddsdóttir",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    }
+  },
+  {
+    "test_id": 89,
+    "question": "What is C. E. Webber's occupation?",
+    "answer": [
+      "playwright",
+      "dramatist",
+      "playwrite",
+      "scriptwriter"
+    ],
+    "retrieval": [
+      [
+        "bank_052",
+        "q0089_p0"
+      ],
+      [
+        "bank_052",
+        "q0089_p1"
+      ],
+      [
+        "bank_012",
+        "q0089_p2"
+      ]
+    ],
+    "bank_document_counts": {
+      "bank_052": 2,
+      "bank_012": 1
+    },
+    "prag": {
+      "test_id": 89,
+      "question": "What is C. E. Webber's occupation?",
+      "answer": [
+        "playwright",
+        "dramatist",
+        "playwrite",
+        "scriptwriter"
+      ],
+      "retrieval": [
+        [
+          "bank_052",
+          "q0089_p0"
+        ],
+        [
+          "bank_052",
+          "q0089_p1"
+        ],
+        [
+          "bank_012",
+          "q0089_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_052": 2,
+        "bank_012": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "f1",
+        "prec",
+        "text"
+      ],
+      "local_prag": {
+        "text": "19th-century British naturalist Charles Edward Webber.",
+        "eval_predict": "19th-century British naturalist Charles Edward Webber",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": "19th-century British television writer and playwright. He was also known for his work on several science",
+        "eval_predict": "19th-century British television writer and playwright",
+        "em": "0",
+        "f1": "0.2857142857142857",
+        "prec": "0.16666666666666666",
+        "recall": "1.0"
+      },
+      "hash_common_once": {
+        "text": "19th-century British playwright and novelist.",
+        "eval_predict": "19th-century British playwright and novelist",
+        "em": "0",
+        "f1": "0.33333333333333337",
+        "prec": "0.2",
+        "recall": "1.0"
+      },
+      "query3_common_once": {
+        "text": " physician.",
+        "eval_predict": "physician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.04761904761904767
+    },
+    "combine": {
+      "test_id": 89,
+      "question": "What is C. E. Webber's occupation?",
+      "answer": [
+        "playwright",
+        "dramatist",
+        "playwrite",
+        "scriptwriter"
+      ],
+      "retrieval": [
+        [
+          "bank_052",
+          "q0089_p0"
+        ],
+        [
+          "bank_052",
+          "q0089_p1"
+        ],
+        [
+          "bank_012",
+          "q0089_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_052": 2,
+        "bank_012": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "f1",
+        "prec",
+        "recall",
+        "text"
+      ],
+      "local_prag": {
+        "text": " British television writer and playwright.",
+        "eval_predict": "British television writer and playwright",
+        "em": "0",
+        "f1": "0.33333333333333337",
+        "prec": "0.2",
+        "recall": "1.0"
+      },
+      "original_hash_sum": {
+        "text": " C. E. Webber was a science-fiction writer. His work included participating in several critical early",
+        "eval_predict": "C",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": " Television Writer and Playwright.",
+        "eval_predict": "Television Writer and Playwright",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.25",
+        "recall": "1.0"
+      },
+      "query3_common_once": {
+        "text": " television writer and playwright.",
+        "eval_predict": "television writer and playwright",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.25",
+        "recall": "1.0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.4
+    }
+  },
+  {
+    "test_id": 108,
+    "question": "What is Karol Życzkowski's occupation?",
+    "answer": [
+      "physicist"
+    ],
+    "retrieval": [
+      [
+        "bank_060",
+        "q0108_p0"
+      ],
+      [
+        "bank_037",
+        "q0108_p1"
+      ],
+      [
+        "bank_037",
+        "q0108_p2"
+      ]
+    ],
+    "bank_document_counts": {
+      "bank_060": 1,
+      "bank_037": 2
+    },
+    "prag": {
+      "test_id": 108,
+      "question": "What is Karol Życzkowski's occupation?",
+      "answer": [
+        "physicist"
+      ],
+      "retrieval": [
+        [
+          "bank_060",
+          "q0108_p0"
+        ],
+        [
+          "bank_037",
+          "q0108_p1"
+        ],
+        [
+          "bank_037",
+          "q0108_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_060": 1,
+        "bank_037": 2
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "text"
+      ],
+      "local_prag": {
+        "text": "1962-2017.",
+        "eval_predict": "1962-2017",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": "1947-2015. Karol Życzkowski Karol Życzkowski",
+        "eval_predict": "1947-2015",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": "1960-2015. Karol Życzkowski Karol Życzkowski",
+        "eval_predict": "1960-2015",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": "1965.",
+        "eval_predict": "1965",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    },
+    "combine": {
+      "test_id": 108,
+      "question": "What is Karol Życzkowski's occupation?",
+      "answer": [
+        "physicist"
+      ],
+      "retrieval": [
+        [
+          "bank_060",
+          "q0108_p0"
+        ],
+        [
+          "bank_037",
+          "q0108_p1"
+        ],
+        [
+          "bank_037",
+          "q0108_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_060": 1,
+        "bank_037": 2
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "text"
+      ],
+      "local_prag": {
+        "text": " Polish physicist and mathematician.",
+        "eval_predict": "Polish physicist and mathematician",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.25",
+        "recall": "1.0"
+      },
+      "original_hash_sum": {
+        "text": "1960–present. Karol Życzkowski Karol Życzkowski Karol Ż",
+        "eval_predict": "1960–present",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": "1960–present. Karol Życzkowski Karol Życzkowski (19",
+        "eval_predict": "1960–present",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": "1. physicist.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    }
+  },
+  {
+    "test_id": 177,
+    "question": "What is Giora Godik's occupation?",
+    "answer": [
+      "impresario",
+      "Talent Manager"
+    ],
+    "retrieval": [
+      [
+        "bank_079",
+        "q0177_p0"
+      ],
+      [
+        "bank_012",
+        "q0177_p1"
+      ],
+      [
+        "bank_012",
+        "q0177_p2"
+      ]
+    ],
+    "bank_document_counts": {
+      "bank_079": 1,
+      "bank_012": 2
+    },
+    "prag": {
+      "test_id": 177,
+      "question": "What is Giora Godik's occupation?",
+      "answer": [
+        "impresario",
+        "Talent Manager"
+      ],
+      "retrieval": [
+        [
+          "bank_079",
+          "q0177_p0"
+        ],
+        [
+          "bank_012",
+          "q0177_p1"
+        ],
+        [
+          "bank_012",
+          "q0177_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_079": 1,
+        "bank_012": 2
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "text"
+      ],
+      "local_prag": {
+        "text": "19-year-old Israeli computer programmer Giora Godik.",
+        "eval_predict": "19-year-old Israeli computer programmer Giora Godik",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": "Composer. Born on January 27, 1849, and passing away on December",
+        "eval_predict": "Composer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": " Film producer and director.",
+        "eval_predict": "Film producer and director",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": "1970s Israeli theater producer and legendary figure known as the 'King of musical comedies",
+        "eval_predict": "1970s Israeli theater producer and legendary figure known as the 'King of musical comedies",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    },
+    "combine": {
+      "test_id": 177,
+      "question": "What is Giora Godik's occupation?",
+      "answer": [
+        "impresario",
+        "Talent Manager"
+      ],
+      "retrieval": [
+        [
+          "bank_079",
+          "q0177_p0"
+        ],
+        [
+          "bank_012",
+          "q0177_p1"
+        ],
+        [
+          "bank_012",
+          "q0177_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_079": 1,
+        "bank_012": 2
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "text"
+      ],
+      "local_prag": {
+        "text": " theater producer and impresario.",
+        "eval_predict": "theater producer and impresario",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.25",
+        "recall": "1.0"
+      },
+      "original_hash_sum": {
+        "text": ".\n\n\nQuestion: Who were some of the performers brought by Giora Godik according to the answer",
+        "eval_predict": "",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": ".\n\n\nQuestion: When did Giora Godik enter Israeli show business?",
+        "eval_predict": "",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": " 'producer and impresario'.",
+        "eval_predict": "'producer and impresario'",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    }
+  },
+  {
+    "test_id": 199,
+    "question": "What is Hate Man's occupation?",
+    "answer": [
+      "philosopher"
+    ],
+    "retrieval": [
+      [
+        "bank_018",
+        "q0199_p0"
+      ],
+      [
+        "bank_018",
+        "q0199_p1"
+      ],
+      [
+        "bank_024",
+        "q0199_p2"
+      ]
+    ],
+    "bank_document_counts": {
+      "bank_018": 2,
+      "bank_024": 1
+    },
+    "prag": {
+      "test_id": 199,
+      "question": "What is Hate Man's occupation?",
+      "answer": [
+        "philosopher"
+      ],
+      "retrieval": [
+        [
+          "bank_018",
+          "q0199_p0"
+        ],
+        [
+          "bank_018",
+          "q0199_p1"
+        ],
+        [
+          "bank_024",
+          "q0199_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_018": 2,
+        "bank_024": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "text"
+      ],
+      "local_prag": {
+        "text": "1.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": "1. Hate Man. His beliefs led him to\n\n\nQuestion: Where did Hate Man make his protest",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": "103rd Air Rescue Sqn. (Hate Man).",
+        "eval_predict": "103rd Air Rescue Sqn",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": "19-year-old.",
+        "eval_predict": "19-year-old",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    },
+    "combine": {
+      "test_id": 199,
+      "question": "What is Hate Man's occupation?",
+      "answer": [
+        "philosopher"
+      ],
+      "retrieval": [
+        [
+          "bank_018",
+          "q0199_p0"
+        ],
+        [
+          "bank_018",
+          "q0199_p1"
+        ],
+        [
+          "bank_024",
+          "q0199_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_018": 2,
+        "bank_024": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "text"
+      ],
+      "local_prag": {
+        "text": " philosopher",
+        "eval_predict": "philosopher",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+      },
+      "original_hash_sum": {
+        "text": "1. Hate Man Hate Man Hate Man Hate Man Hate Man Hate Man Hate Man Hate Man Hate Man",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": "1. Reporter.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": " Reporter.",
+        "eval_predict": "Reporter",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    }
+  },
+  {
+    "test_id": 219,
+    "question": "What is Carolyn Eisele's occupation?",
+    "answer": [
+      "mathematician"
+    ],
+    "retrieval": [
+      [
+        "bank_055",
+        "q0219_p0"
+      ],
+      [
+        "bank_055",
+        "q0219_p1"
+      ],
+      [
+        "bank_067",
+        "q0219_p2"
+      ]
+    ],
+    "bank_document_counts": {
+      "bank_055": 2,
+      "bank_067": 1
+    },
+    "prag": {
+      "test_id": 219,
+      "question": "What is Carolyn Eisele's occupation?",
+      "answer": [
+        "mathematician"
+      ],
+      "retrieval": [
+        [
+          "bank_055",
+          "q0219_p0"
+        ],
+        [
+          "bank_055",
+          "q0219_p1"
+        ],
+        [
+          "bank_067",
+          "q0219_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_055": 2,
+        "bank_067": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "f1",
+        "prec",
+        "recall",
+        "text"
+      ],
+      "local_prag": {
+        "text": "19th-century American historian.",
+        "eval_predict": "19th-century American historian",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": "18th Earl Spencer. Her full title is 18th Earl Spencer, Lord Chamberlain",
+        "eval_predict": "18th Earl Spencer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": "19th-century mathematician and historian of mathematics. Her work includes contributions to both fields.",
+        "eval_predict": "19th-century mathematician and historian of mathematics",
+        "em": "0",
+        "f1": "0.2857142857142857",
+        "prec": "0.16666666666666666",
+        "recall": "1.0"
+      },
+      "query3_common_once": {
+        "text": " mathematician.",
+        "eval_predict": "mathematician",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.2857142857142857
+    },
+    "combine": {
+      "test_id": 219,
+      "question": "What is Carolyn Eisele's occupation?",
+      "answer": [
+        "mathematician"
+      ],
+      "retrieval": [
+        [
+          "bank_055",
+          "q0219_p0"
+        ],
+        [
+          "bank_055",
+          "q0219_p1"
+        ],
+        [
+          "bank_067",
+          "q0219_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_055": 2,
+        "bank_067": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "f1",
+        "prec",
+        "recall",
+        "text"
+      ],
+      "local_prag": {
+        "text": " American mathematician and historian of mathematics.",
+        "eval_predict": "American mathematician and historian of mathematics",
+        "em": "0",
+        "f1": "0.2857142857142857",
+        "prec": "0.16666666666666666",
+        "recall": "1.0"
+      },
+      "original_hash_sum": {
+        "text": "18-year-old truck driver. Her full name is Fritz Eisel Fritz Eisel Fritz Eisel",
+        "eval_predict": "18-year-old truck driver",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": "18th century mathematician and historian of mathematics. Her expertise lies in studying the work of Charles",
+        "eval_predict": "18th century mathematician and historian of mathematics",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.14285714285714285",
+        "recall": "1.0"
+      },
+      "query3_common_once": {
+        "text": " mathematician and historian of mathematics.",
+        "eval_predict": "mathematician and historian of mathematics",
+        "em": "0",
+        "f1": "0.33333333333333337",
+        "prec": "0.2",
+        "recall": "1.0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.25
+    }
+  },
+  {
+    "test_id": 235,
+    "question": "What is Beth Hart's occupation?",
+    "answer": [
+      "singer-songwriter",
+      "singer songwriter",
+      "singer\\/songwriter",
+      "singersongwriter",
+      "singer-songwriter"
+    ],
+    "retrieval": [
+      [
+        "bank_022",
+        "q0235_p0"
+      ],
+      [
+        "bank_034",
+        "q0235_p1"
+      ],
+      [
+        "bank_034",
+        "q0235_p2"
+      ]
+    ],
+    "bank_document_counts": {
+      "bank_022": 1,
+      "bank_034": 2
+    },
+    "prag": {
+      "test_id": 235,
+      "question": "What is Beth Hart's occupation?",
+      "answer": [
+        "singer-songwriter",
+        "singer songwriter",
+        "singer\\/songwriter",
+        "singersongwriter",
+        "singer-songwriter"
+      ],
+      "retrieval": [
+        [
+          "bank_022",
+          "q0235_p0"
+        ],
+        [
+          "bank_034",
+          "q0235_p1"
+        ],
+        [
+          "bank_034",
+          "q0235_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_022": 1,
+        "bank_034": 2
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "f1",
+        "prec",
+        "recall",
+        "text"
+      ],
+      "local_prag": {
+        "text": " Singer",
+        "eval_predict": "Singer",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+      },
+      "original_hash_sum": {
+        "text": "1980s. The reference number is 2. The answer is 198",
+        "eval_predict": "1980s",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": "1960s singer-songwriter.",
+        "eval_predict": "1960s singer-songwriter",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+      },
+      "query3_common_once": {
+        "text": " singer, songwriter, and musician.",
+        "eval_predict": "singer",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.6666666666666666
+    },
+    "combine": {
+      "test_id": 235,
+      "question": "What is Beth Hart's occupation?",
+      "answer": [
+        "singer-songwriter",
+        "singer songwriter",
+        "singer\\/songwriter",
+        "singersongwriter",
+        "singer-songwriter"
+      ],
+      "retrieval": [
+        [
+          "bank_022",
+          "q0235_p0"
+        ],
+        [
+          "bank_034",
+          "q0235_p1"
+        ],
+        [
+          "bank_034",
+          "q0235_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_022": 1,
+        "bank_034": 2
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "f1",
+        "prec",
+        "recall",
+        "text"
+      ],
+      "local_prag": {
+        "text": " Singer, songwriter and musician.",
+        "eval_predict": "Singer",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+      },
+      "original_hash_sum": {
+        "text": "1980s.",
+        "eval_predict": "1980s",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": " Singer, songwriter and musician.",
+        "eval_predict": "Singer",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+      },
+      "query3_common_once": {
+        "text": " singer, songwriter and musician.",
+        "eval_predict": "singer",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.6666666666666666
+    }
+  },
+  {
+    "test_id": 247,
+    "question": "What is Robert Voisey's occupation?",
+    "answer": [
+      "composer"
+    ],
+    "retrieval": [
+      [
+        "bank_017",
+        "q0247_p0"
+      ],
+      [
+        "bank_044",
+        "q0247_p1"
+      ],
+      [
+        "bank_044",
+        "q0247_p2"
+      ]
+    ],
+    "bank_document_counts": {
+      "bank_017": 1,
+      "bank_044": 2
+    },
+    "prag": {
+      "test_id": 247,
+      "question": "What is Robert Voisey's occupation?",
+      "answer": [
+        "composer"
+      ],
+      "retrieval": [
+        [
+          "bank_017",
+          "q0247_p0"
+        ],
+        [
+          "bank_044",
+          "q0247_p1"
+        ],
+        [
+          "bank_044",
+          "q0247_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_017": 1,
+        "bank_044": 2
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "text"
+      ],
+      "local_prag": {
+        "text": "1976-2015, when he was the CEO of the Santa Fe Institute",
+        "eval_predict": "1976-2015",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": "1. The answer is 1. The answer is 1. The answer is 1.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": "12.5% of his income comes from writing books. The answer is Robert Voisey",
+        "eval_predict": "12",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": " composer.",
+        "eval_predict": "composer",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    },
+    "combine": {
+      "test_id": 247,
+      "question": "What is Robert Voisey's occupation?",
+      "answer": [
+        "composer"
+      ],
+      "retrieval": [
+        [
+          "bank_017",
+          "q0247_p0"
+        ],
+        [
+          "bank_044",
+          "q0247_p1"
+        ],
+        [
+          "bank_044",
+          "q0247_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_017": 1,
+        "bank_044": 2
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "f1",
+        "prec",
+        "recall",
+        "text"
+      ],
+      "local_prag": {
+        "text": " Robert Voisey's occupation is a composer and producer of electroacoustic and chamber music.",
+        "eval_predict": "Robert Voisey's occupation is a composer and producer of electroacoustic and chamber music",
+        "em": "0",
+        "f1": "0.15384615384615385",
+        "prec": "0.08333333333333333",
+        "recall": "1.0"
+      },
+      "original_hash_sum": {
+        "text": "1. Composer and producer of electroacoustic and chamber music. The answer is Composer and producer of",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": " Composer and producer of electroacoustic and chamber music.",
+        "eval_predict": "Composer and producer of electroacoustic and chamber music",
+        "em": "0",
+        "f1": "0.2222222222222222",
+        "prec": "0.125",
+        "recall": "1.0"
+      },
+      "query3_common_once": {
+        "text": " composer and producer.",
+        "eval_predict": "composer and producer",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.2222222222222222
+    }
+  },
+  {
+    "test_id": 282,
+    "question": "What is Tharman Shanmugaratnam's occupation?",
+    "answer": [
+      "politician",
+      "political leader",
+      "political figure",
+      "polit.",
+      "pol"
+    ],
+    "retrieval": [
+      [
+        "bank_054",
+        "q0282_p0"
+      ],
+      [
+        "bank_054",
+        "q0282_p1"
+      ],
+      [
+        "bank_040",
+        "q0282_p2"
+      ]
+    ],
+    "bank_document_counts": {
+      "bank_054": 2,
+      "bank_040": 1
+    },
+    "prag": {
+      "test_id": 282,
+      "question": "What is Tharman Shanmugaratnam's occupation?",
+      "answer": [
+        "politician",
+        "political leader",
+        "political figure",
+        "polit.",
+        "pol"
+      ],
+      "retrieval": [
+        [
+          "bank_054",
+          "q0282_p0"
+        ],
+        [
+          "bank_054",
+          "q0282_p1"
+        ],
+        [
+          "bank_040",
+          "q0282_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_054": 2,
+        "bank_040": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "f1",
+        "prec",
+        "recall",
+        "text"
+      ],
+      "local_prag": {
+        "text": "1984 Nobel Peace Prize laureate Tharman Shanmugaratnam, who served",
+        "eval_predict": "1984 Nobel Peace Prize laureate Tharman Shanmugaratnam",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": " Singaporean politician; Singapore's Prime Minister and Coordinating Minister for Economic and Social Policies.",
+        "eval_predict": "Singaporean politician; Singapore's Prime Minister and Coordinating Minister for Economic and Social Policies",
+        "em": "0",
+        "f1": "0.14285714285714288",
+        "prec": "0.07692307692307693",
+        "recall": "1.0"
+      },
+      "hash_common_once": {
+        "text": "1st Deputy Prime Minister of Singapore.",
+        "eval_predict": "1st Deputy Prime Minister of Singapore",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": "elligalizer.",
+        "eval_predict": "elligalizer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": -0.14285714285714288
+    },
+    "combine": {
+      "test_id": 282,
+      "question": "What is Tharman Shanmugaratnam's occupation?",
+      "answer": [
+        "politician",
+        "political leader",
+        "political figure",
+        "polit.",
+        "pol"
+      ],
+      "retrieval": [
+        [
+          "bank_054",
+          "q0282_p0"
+        ],
+        [
+          "bank_054",
+          "q0282_p1"
+        ],
+        [
+          "bank_040",
+          "q0282_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_054": 2,
+        "bank_040": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "text"
+      ],
+      "local_prag": {
+        "text": " Deputy Prime Minister and Coordinating Minister for Economic and Social Policies.",
+        "eval_predict": "Deputy Prime Minister and Coordinating Minister for Economic and Social Policies",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": "1st President of Singapore's Monetary Authority of Singapore (MAS).",
+        "eval_predict": "1st President of Singapore's Monetary Authority of Singapore (MAS)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": " Deputy Prime Minister and Coordinating Minister for Economic and Social Policies.",
+        "eval_predict": "Deputy Prime Minister and Coordinating Minister for Economic and Social Policies",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": "elligible physician",
+        "eval_predict": "elligible physician",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    }
+  },
+  {
+    "test_id": 287,
+    "question": "What is Min's occupation?",
+    "answer": [
+      "actor",
+      "actress",
+      "actors",
+      "actresses"
+    ],
+    "retrieval": [
+      [
+        "bank_028",
+        "q0287_p0"
+      ],
+      [
+        "bank_073",
+        "q0287_p1"
+      ],
+      [
+        "bank_028",
+        "q0287_p2"
+      ]
+    ],
+    "bank_document_counts": {
+      "bank_028": 2,
+      "bank_073": 1
+    },
+    "prag": {
+      "test_id": 287,
+      "question": "What is Min's occupation?",
+      "answer": [
+        "actor",
+        "actress",
+        "actors",
+        "actresses"
+      ],
+      "retrieval": [
+        [
+          "bank_028",
+          "q0287_p0"
+        ],
+        [
+          "bank_073",
+          "q0287_p1"
+        ],
+        [
+          "bank_028",
+          "q0287_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_028": 2,
+        "bank_073": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "text"
+      ],
+      "local_prag": {
+        "text": "1.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": "1st Minister of Health.",
+        "eval_predict": "1st Minister of Health",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": "19-year-old student.",
+        "eval_predict": "19-year-old student",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": "19-year-old student.",
+        "eval_predict": "19-year-old student",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    },
+    "combine": {
+      "test_id": 287,
+      "question": "What is Min's occupation?",
+      "answer": [
+        "actor",
+        "actress",
+        "actors",
+        "actresses"
+      ],
+      "retrieval": [
+        [
+          "bank_028",
+          "q0287_p0"
+        ],
+        [
+          "bank_073",
+          "q0287_p1"
+        ],
+        [
+          "bank_028",
+          "q0287_p2"
+        ]
+      ],
+      "bank_document_counts": {
+        "bank_028": 2,
+        "bank_073": 1
+      },
+      "bank_multiplicity": "2+1",
+      "common_coefficient_changes": true,
+      "original_hash_prediction_identical": false,
+      "differing_fields": [
+        "eval_predict",
+        "text"
+      ],
+      "local_prag": {
+        "text": "1. Min is an innkeeper.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "original_hash_sum": {
+        "text": "1st Class. Min is an employee at the inn where she works. Min is a character introduced",
+        "eval_predict": "1st Class",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "hash_common_once": {
+        "text": "40-year-old.",
+        "eval_predict": "40-year-old",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "query3_common_once": {
+        "text": " teacher.",
+        "eval_predict": "teacher",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+      },
+      "delta_f1_hash_common_once_minus_original_sum": 0.0
+    }
+  }
+]

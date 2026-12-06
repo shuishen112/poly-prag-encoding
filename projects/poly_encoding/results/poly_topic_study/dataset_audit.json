@@ -1,0 +1,130 @@
+{
+  "scope": "Read-only dataset audit for a proposed topic/route association probe; no trained outputs inspected or changed by this audit.",
+  "input_sha256": {
+    "outputs/poly-prag-encoding/projects/poly_encoding/data/ten_documents.json": "b7517c8d726a6d7c0329f1b8ef019ecd12ba4a2530fe6a9c57add05c5b619c9b",
+    "work/prag_popqa/official/data_aug/popqa/qwen2.5-1.5b-instruct/total.json": "9c2960e46bafef08bb8f60ce38f297e935c2ed7fe137fb1f24097a07a7e04dd8"
+  },
+  "ten_documents": {
+    "documents": 10,
+    "group_counts": {
+      "observatory": 4,
+      "seed library": 3,
+      "archive": 3
+    },
+    "eval_questions": 40,
+    "source_description": "Ten hand-authored fictional short registry articles, one rewrite and three encoding QA pairs per article; forty separately worded evaluation questions. Feasibility and cross-entity interference case study, not a real-world benchmark.",
+    "limitations": [
+      "Group labels are hand-authored lexical institution types explicitly present in document titles and repeated text.",
+      "Only ten documents and three classes; not sufficient to establish broad unsupervised topic discovery.",
+      "Shared registry template and entity-specific invented facts dominate the material."
+    ]
+  },
+  "popqa": {
+    "questions": 300,
+    "question_rows_matching_occupation_pattern": 300,
+    "document_occurrences": 900,
+    "unique_original_passage_texts": 891,
+    "original_passage_whitespace_words_min": 100,
+    "original_passage_whitespace_words_max": 100,
+    "first_answer_alias_distinct_strings": 65,
+    "first_answer_alias_counts": {
+      "politician": 78,
+      "actor": 50,
+      "composer": 22,
+      "journalist": 21,
+      "diplomat": 10,
+      "film director": 9,
+      "record producer": 8,
+      "screenwriter": 6,
+      "mathematician": 5,
+      "playwright": 5,
+      "songwriter": 5,
+      "poet": 5,
+      "physician": 4,
+      "photographer": 4,
+      "architect": 3,
+      "astronomer": 3,
+      "philosopher": 3,
+      "lyricist": 3,
+      "singer-songwriter": 3,
+      "lawyer": 2,
+      "missionary": 2,
+      "psychologist": 2,
+      "pianist": 2,
+      "film producer": 2,
+      "disc jockey": 2,
+      "financier": 2,
+      "cartoonist": 1,
+      "talent manager": 1,
+      "businessperson": 1,
+      "test pilot": 1,
+      "mangaka": 1,
+      "restaurateur": 1,
+      "dentist": 1,
+      "jockey": 1,
+      "musician": 1,
+      "guitarist": 1,
+      "novelist": 1,
+      "surgeon": 1,
+      "chemist": 1,
+      "economist": 1,
+      "horse trainer": 1,
+      "sailor": 1,
+      "radio personality": 1,
+      "theatrical director": 1,
+      "revolutionary": 1,
+      "physicist": 1,
+      "chef": 1,
+      "illustrator": 1,
+      "computer scientist": 1,
+      "farmer": 1,
+      "rabbi": 1,
+      "jurist": 1,
+      "monk": 1,
+      "biochemist": 1,
+      "bandleader": 1,
+      "impresario": 1,
+      "production designer": 1,
+      "priest": 1,
+      "geneticist": 1,
+      "socialite": 1,
+      "civil engineer": 1,
+      "bishop": 1,
+      "graphic designer": 1,
+      "cricket umpire": 1,
+      "cinematographer": 1
+    },
+    "provided_fields": [
+      "test_id",
+      "question",
+      "answer",
+      "passages",
+      "augment"
+    ],
+    "limitations": [
+      "First-answer aliases describe query entities and are not ground-truth topics for each retrieved passage.",
+      "Retrieved passages include entity-name ambiguities, irrelevant distractors, and document fragments.",
+      "Occupation questions offer a narrower semantic distribution than a balanced multi-domain document corpus.",
+      "Original passages have exactly 100 whitespace-delimited words, but model-token and augmented training lengths can differ.",
+      "Cached generated QA/rewrite text may drift from the original passage, so trained routes can encode training-content and optimization effects."
+    ]
+  },
+  "concrete_mismatch_examples": [
+    {
+      "query_index": 0,
+      "question": "What is George Rankin's occupation?",
+      "query_first_answer_alias": "politician",
+      "retrieved_pid": 2,
+      "passage_excerpt": "George Claus Rankin Sir George Claus Rankin PC (12 August 1877 – 8 April 1946) was a British judge in India. Rankin was born in Lamington, Lanarkshire, the son of Rev. Robert Ranki"
+    },
+    {
+      "query_index": 31,
+      "question": "What is Wise's occupation?",
+      "query_first_answer_alias": "record producer",
+      "retrieved_pid": 0,
+      "passage_excerpt": "Wise Old Man and Wise Old Woman In Carl Jung's theory of analytical psychology, the Wise Old Woman and the Wise Old Man are archetypes of the Collective Unconscious. 'The \"wise old"
+    }
+  ],
+  "topic_label_policy": "Use unsupervised passage-text topic mixtures; never assign every retrieved passage its query answer label. Descriptive manual labels for learned topics must follow their top words and examples.",
+  "route_comparison_policy": "Routes have 84 layer/module-specific q coordinates. Restrict comparisons/permutations within the 90 independent ten-document banks; raw expert indices do not define globally aligned topic labels across banks."
+}

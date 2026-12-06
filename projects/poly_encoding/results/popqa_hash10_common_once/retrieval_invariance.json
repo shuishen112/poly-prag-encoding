@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "rule": "Pure common update is retained once per distinct bank, not once globally",
+  "methods": {
+    "prag": {
+      "multiplicity_counts": {
+        "1+1+1": 287,
+        "2+1": 13
+      },
+      "eligible_to_change_test_ids": [
+        31,
+        43,
+        46,
+        81,
+        89,
+        108,
+        177,
+        199,
+        219,
+        235,
+        247,
+        282,
+        287
+      ],
+      "changed_test_ids": [
+        31,
+        43,
+        46,
+        81,
+        89,
+        108,
+        177,
+        199,
+        219,
+        235,
+        247,
+        282,
+        287
+      ],
+      "distinct_bank_invariance_violations": [],
+      "unchanged_distinct_bank_questions": 287
+    },
+    "combine": {
+      "multiplicity_counts": {
+        "1+1+1": 287,
+        "2+1": 13
+      },
+      "eligible_to_change_test_ids": [
+        31,
+        43,
+        46,
+        81,
+        89,
+        108,
+        177,
+        199,
+        219,
+        235,
+        247,
+        282,
+        287
+      ],
+      "changed_test_ids": [
+        31,
+        43,
+        81,
+        89,
+        108,
+        177,
+        199,
+        219,
+        235,
+        247,
+        282,
+        287
+      ],
+      "distinct_bank_invariance_violations": [],
+      "unchanged_distinct_bank_questions": 287
+    }
+  }
+}

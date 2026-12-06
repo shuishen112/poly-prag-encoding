@@ -16,6 +16,18 @@ The supplied example contains **10 fictional short articles and 40 evaluation qu
 
 The case-study code lives in [`projects/poly_encoding/`](projects/poly_encoding/). Start with the [English code guide](projects/poly_encoding/README.en.md) for the data format, checkpoint loading, diagnostics, and CLI options.
 
+For the real-data experiment, see the [Qwen2.5-1.5B PopQA reproduction guide](projects/poly_encoding/POPQA.md). It runs the official P-RAG encoder/evaluator and grouped common/residual Poly with the same cached retrievals, training sequences, and QA scoring.
+
+The [completed one-epoch PopQA comparison](projects/poly_encoding/results/popqa_1ep/README.md) found lower parameter-only F1 for Poly: **5.10% versus 9.36%** for the local P-RAG run, with about **80% fewer adaptation parameters**. The local P-RAG result also falls below the paper's 18.85% reference, so the published score has not been reproduced here.
+
+A [second PopQA experiment](projects/poly_encoding/results/popqa_query3_1ep/README.md) keeps each query's three retrieved documents in one two-skill bank. With all other settings fixed, it scores **3.95% parameter-only F1**, versus the same **9.36%** P-RAG baseline, using **33.32% fewer adaptation parameters**. This query-bank regrouping did not resolve the observed QA degradation.
+
+The [common-once merge control](projects/poly_encoding/results/popqa_common_once/README.md) reuses those same trained query banks and counts their pure common update once instead of three times. Parameter-only F1 rises to **15.65%**, versus **3.95%** with the original sum and **9.36%** for local P-RAG. This inference-only change adds no training or parameters. It exceeds the matched local baseline in this run; the paper's 18.85% reference remains unreproduced. [Run the control](projects/poly_encoding/POPQA.md#common-once-inference-control).
+
+Applying [common-once to the original hash10 banks](projects/poly_encoding/results/popqa_hash10_common_once/README.md) gives a smaller change: parameter-only F1 rises from **5.10% to 5.39%**, with the same 90 banks and 180 experts. Only 13/300 questions retrieve multiple documents from the same bank; the other 287 already count every bank's common update once. [Run the hash10 control](projects/poly_encoding/POPQA.md#hash-grouped-10-to-2-control).
+
+The [topic-model interpretation study](projects/poly_encoding/results/poly_topic_study/README.md) tests whether these learned routes organize documents like LDA topics, and whether their document assignments improve QA. The primary within-bank text/route correlation is **−0.003**, with a 95% bank-bootstrap interval spanning zero; routing magnitude instead has a strong association with training position. The 3,000-generation intervention study also found no clear native-routing advantage over its controls. The report separates content association, routing ablations and the limits of interpreting experts as topics.
+
 ## Quick start
 
 Run these commands from the repository root. Training uses the repository's Linux/CUDA dependency stack; Python 3.11 was used for the recorded experiments. Install a CUDA-compatible PyTorch build for your GPU before installing the package.

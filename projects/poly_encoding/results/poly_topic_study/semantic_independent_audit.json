@@ -1,0 +1,2227 @@
+{
+  "passed": true,
+  "source_sha256": "854d14eb0a7f48895d79f2d3a50a6de9b8d8ed661164c5d27e3b42bc43bd3183",
+  "input_sha256": {
+    "semantic_analysis.json": "6cedb22d0e5c05bd49758606204d4606f0f25bb760ffbe81253d0d7a59cdb6cf",
+    "analysis_plan.json": "c5b734aa4e10ee6be850cf0fec1dbb11cb8ca2504e2b4c32e119efd2f97a3adc",
+    "lda_topics_theta.json": "4fd1e42257820a000885a8fa0e70836bd83dd144cdda2e07373ca9a92b117739",
+    "text_vectorizers.json": "336629502d95812021f0189233c2297e9b4700a9e247dbff9ae2c8e002fb0368",
+    "per_bank_statistics.json": "ab244f75970a112df25aa6cf4e49a729cb15fe709243888e420188325e4f120c",
+    "pair_artifacts.json.gz": "d874a7b2e3b0e4bd76d564b7ce148b4a833f206382586e9853ee3ae4b8843cc5",
+    "permutation_indices.json.gz": "403ffb007c1d5932a60eef4bc6af090c955a830f3798ef5b44ed24b0368bb53b",
+    "bootstrap_indices.json.gz": "beac4d6c2092a4c913de8668c766441233526919ac95012d65de7b7f59c98dbc",
+    "resampling_distributions.json.gz": "4dbe6af349d03a90bc3be51c2b764542eb59694e6f4d87a38913f565cb301cfd",
+    "intervention_maps.json": "129dc2d8d2816f7980fc0483bf5ba89feccb553be81c0eec7fd473b2f9f07d72",
+    "intervention_diagnostics.json": "8a860d6fb0f7b16153dc29be8c03812829be6579eb5e5397b573357518dd7986"
+  },
+  "exported_documents_match_original_cached_passages_and_generated_content": true,
+  "exported_training_token_total": 913315,
+  "document_occurrences": 900,
+  "original_passage_texts_unique": 891,
+  "checked_banks": 390,
+  "checked_pairs_before_masks": 4950,
+  "pair_reconstruction_errors": {
+    "geometry_max_abs_error": 5.551115123125783e-16,
+    "lda_similarity_max_abs_error": 4.440892098500626e-16,
+    "tfidf_similarity_max_abs_error": 6.661338147750939e-16
+  },
+  "results": {
+    "hash10": {
+      "article_tfidf/route/no_exact_duplicates": {
+        "mean_bank_spearman": 0.005283712009123018,
+        "bank_bootstrap_ci95": [
+          -0.030799744429947904,
+          0.04230109882024057
+        ],
+        "p_positive": 0.372,
+        "p_two_sided": 0.762,
+        "null_indices_independently_replayed": true,
+        "null_max_abs_error": 4.163336342344337e-17
+      },
+      "article_lda_k8_seed42/route/no_exact_duplicates": {
+        "mean_bank_spearman": -0.003481416900508671,
+        "bank_bootstrap_ci95": [
+          -0.040411012064288376,
+          0.03460582955343946
+        ],
+        "p_positive": 0.568,
+        "p_two_sided": 0.8795,
+        "null_indices_independently_replayed": true,
+        "null_max_abs_error": 5.551115123125783e-17
+      },
+      "article_lda_k4_seed42/route/no_exact_duplicates": {
+        "mean_bank_spearman": 0.0019755422204059147,
+        "bank_bootstrap_ci95": [
+          -0.03384789169929055,
+          0.038539105192341105
+        ],
+        "p_positive": 0.451,
+        "p_two_sided": 0.909,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k12_seed42/route/no_exact_duplicates": {
+        "mean_bank_spearman": 0.011594295844141997,
+        "bank_bootstrap_ci95": [
+          -0.02648288462947982,
+          0.050488714805072665
+        ],
+        "p_positive": 0.312,
+        "p_two_sided": 0.624,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed43/route/no_exact_duplicates": {
+        "mean_bank_spearman": 0.000686235007560501,
+        "bank_bootstrap_ci95": [
+          -0.038456947732024425,
+          0.04091265405957328
+        ],
+        "p_positive": 0.4915,
+        "p_two_sided": 0.9715,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_tfidf/route/no_exact_duplicates": {
+        "mean_bank_spearman": -0.007652595802209941,
+        "bank_bootstrap_ci95": [
+          -0.04151023374831432,
+          0.025743157581224488
+        ],
+        "p_positive": 0.656,
+        "p_two_sided": 0.682,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_lda_k8_seed42/route/no_exact_duplicates": {
+        "mean_bank_spearman": 0.02204591752121152,
+        "bank_bootstrap_ci95": [
+          -0.01062313530390359,
+          0.055646995480891255
+        ],
+        "p_positive": 0.124,
+        "p_two_sided": 0.2655,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_tfidf/route/all_pairs": {
+        "mean_bank_spearman": 0.009946122355242134,
+        "bank_bootstrap_ci95": [
+          -0.026484905822860456,
+          0.04673389831748691
+        ],
+        "p_positive": 0.285,
+        "p_two_sided": 0.5755,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed42/route/all_pairs": {
+        "mean_bank_spearman": 0.00045435096063873144,
+        "bank_bootstrap_ci95": [
+          -0.03736488812192688,
+          0.03924830592955542
+        ],
+        "p_positive": 0.5085,
+        "p_two_sided": 0.9845,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k4_seed42/route/all_pairs": {
+        "mean_bank_spearman": 0.006865048885811319,
+        "bank_bootstrap_ci95": [
+          -0.028441026492534698,
+          0.04287435765374304
+        ],
+        "p_positive": 0.3455,
+        "p_two_sided": 0.6975,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k12_seed42/route/all_pairs": {
+        "mean_bank_spearman": 0.016143520985900425,
+        "bank_bootstrap_ci95": [
+          -0.021844980061659258,
+          0.05490080150292231
+        ],
+        "p_positive": 0.243,
+        "p_two_sided": 0.4825,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed43/route/all_pairs": {
+        "mean_bank_spearman": 0.00458839497651636,
+        "bank_bootstrap_ci95": [
+          -0.034812197684145556,
+          0.0446132412978656
+        ],
+        "p_positive": 0.424,
+        "p_two_sided": 0.8255,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_tfidf/route/all_pairs": {
+        "mean_bank_spearman": -0.003255075446129726,
+        "bank_bootstrap_ci95": [
+          -0.03708764768039492,
+          0.030276086022445227
+        ],
+        "p_positive": 0.5755,
+        "p_two_sided": 0.8545,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_lda_k8_seed42/route/all_pairs": {
+        "mean_bank_spearman": 0.026365509718850048,
+        "bank_bootstrap_ci95": [
+          -0.006367143219826169,
+          0.05984033228989808
+        ],
+        "p_positive": 0.084,
+        "p_two_sided": 0.183,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_tfidf/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.004740452068743535,
+        "bank_bootstrap_ci95": [
+          -0.031559209090636364,
+          0.04203119926758618
+        ],
+        "p_positive": 0.387,
+        "p_two_sided": 0.785,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed42/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": -0.003935809154698699,
+        "bank_bootstrap_ci95": [
+          -0.04090957532029526,
+          0.03421096559963716
+        ],
+        "p_positive": 0.574,
+        "p_two_sided": 0.864,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k4_seed42/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.0013101079654873312,
+        "bank_bootstrap_ci95": [
+          -0.03443198687409629,
+          0.03776639332946824
+        ],
+        "p_positive": 0.464,
+        "p_two_sided": 0.9415,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k12_seed42/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.010975979209647404,
+        "bank_bootstrap_ci95": [
+          -0.027055711336152307,
+          0.04998456830601278
+        ],
+        "p_positive": 0.3255,
+        "p_two_sided": 0.6435,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed43/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.00020331344273802755,
+        "bank_bootstrap_ci95": [
+          -0.03888984757705411,
+          0.040215635893120105
+        ],
+        "p_positive": 0.504,
+        "p_two_sided": 0.992,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_tfidf/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": -0.008352680693688951,
+        "bank_bootstrap_ci95": [
+          -0.04236134522708974,
+          0.02524592794175345
+        ],
+        "p_positive": 0.678,
+        "p_two_sided": 0.642,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_lda_k8_seed42/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.021309159989711824,
+        "bank_bootstrap_ci95": [
+          -0.011454504303505584,
+          0.05510152457249816
+        ],
+        "p_positive": 0.136,
+        "p_two_sided": 0.283,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_tfidf/update/no_exact_duplicates": {
+        "mean_bank_spearman": 0.007252235335742632,
+        "bank_bootstrap_ci95": [
+          -0.030307745311378368,
+          0.04534781221545083
+        ],
+        "p_positive": 0.343,
+        "p_two_sided": 0.695,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed42/update/no_exact_duplicates": {
+        "mean_bank_spearman": -0.009771299548472284,
+        "bank_bootstrap_ci95": [
+          -0.046022893470827685,
+          0.028485382072365582
+        ],
+        "p_positive": 0.6905,
+        "p_two_sided": 0.634,
+        "null_indices_independently_replayed": true,
+        "null_max_abs_error": 6.938893903907228e-17
+      },
+      "article_lda_k4_seed42/update/no_exact_duplicates": {
+        "mean_bank_spearman": 0.000875437772839045,
+        "bank_bootstrap_ci95": [
+          -0.034235949590472006,
+          0.03769928673111569
+        ],
+        "p_positive": 0.481,
+        "p_two_sided": 0.961,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k12_seed42/update/no_exact_duplicates": {
+        "mean_bank_spearman": 0.007177106671327742,
+        "bank_bootstrap_ci95": [
+          -0.03203338733326422,
+          0.04676812170875661
+        ],
+        "p_positive": 0.382,
+        "p_two_sided": 0.7535,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed43/update/no_exact_duplicates": {
+        "mean_bank_spearman": 0.004471372548862022,
+        "bank_bootstrap_ci95": [
+          -0.03418720683628795,
+          0.04460587585450091
+        ],
+        "p_positive": 0.428,
+        "p_two_sided": 0.8345,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_tfidf/update/no_exact_duplicates": {
+        "mean_bank_spearman": -0.010198635383109547,
+        "bank_bootstrap_ci95": [
+          -0.04508069827572505,
+          0.024180269186803115
+        ],
+        "p_positive": 0.712,
+        "p_two_sided": 0.5695,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_lda_k8_seed42/update/no_exact_duplicates": {
+        "mean_bank_spearman": 0.02336705338729761,
+        "bank_bootstrap_ci95": [
+          -0.01073599479782926,
+          0.057482816741129844
+        ],
+        "p_positive": 0.1085,
+        "p_two_sided": 0.2295,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_tfidf/update/all_pairs": {
+        "mean_bank_spearman": 0.012281265172341719,
+        "bank_bootstrap_ci95": [
+          -0.024999847069730373,
+          0.0503804770874988
+        ],
+        "p_positive": 0.241,
+        "p_two_sided": 0.4875,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed42/update/all_pairs": {
+        "mean_bank_spearman": -0.005412003273067897,
+        "bank_bootstrap_ci95": [
+          -0.04248010423298524,
+          0.03329157960032924
+        ],
+        "p_positive": 0.6155,
+        "p_two_sided": 0.7975,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k4_seed42/update/all_pairs": {
+        "mean_bank_spearman": 0.006134376102768962,
+        "bank_bootstrap_ci95": [
+          -0.028845838174707216,
+          0.04248050558430341
+        ],
+        "p_positive": 0.3595,
+        "p_two_sided": 0.718,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k12_seed42/update/all_pairs": {
+        "mean_bank_spearman": 0.01202855532441238,
+        "bank_bootstrap_ci95": [
+          -0.026839474401172462,
+          0.05170928067868397
+        ],
+        "p_positive": 0.302,
+        "p_two_sided": 0.5995,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed43/update/all_pairs": {
+        "mean_bank_spearman": 0.008568097214351056,
+        "bank_bootstrap_ci95": [
+          -0.030473800153443135,
+          0.04876398927875007
+        ],
+        "p_positive": 0.3535,
+        "p_two_sided": 0.6775,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_tfidf/update/all_pairs": {
+        "mean_bank_spearman": -0.005514786915974411,
+        "bank_bootstrap_ci95": [
+          -0.04026183196663456,
+          0.028946194207946523
+        ],
+        "p_positive": 0.627,
+        "p_two_sided": 0.7505,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_lda_k8_seed42/update/all_pairs": {
+        "mean_bank_spearman": 0.02810894506948385,
+        "bank_bootstrap_ci95": [
+          -0.0059819910393333455,
+          0.0626991354829574
+        ],
+        "p_positive": 0.0705,
+        "p_two_sided": 0.1495,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_tfidf/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.006055342031796973,
+        "bank_bootstrap_ci95": [
+          -0.03148517760273271,
+          0.044338437185158126
+        ],
+        "p_positive": 0.3655,
+        "p_two_sided": 0.741,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed42/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": -0.01065104407836848,
+        "bank_bootstrap_ci95": [
+          -0.04681840965645521,
+          0.027604902549201834
+        ],
+        "p_positive": 0.71,
+        "p_two_sided": 0.6005,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k4_seed42/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": -0.0003078817724623009,
+        "bank_bootstrap_ci95": [
+          -0.03553183050927327,
+          0.03652377375920441
+        ],
+        "p_positive": 0.507,
+        "p_two_sided": 0.9895,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k12_seed42/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.00588940661719695,
+        "bank_bootstrap_ci95": [
+          -0.03351218936995483,
+          0.04575203914364848
+        ],
+        "p_positive": 0.404,
+        "p_two_sided": 0.7955,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed43/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.0034871453765660952,
+        "bank_bootstrap_ci95": [
+          -0.034865848248511196,
+          0.04345363226382049
+        ],
+        "p_positive": 0.4445,
+        "p_two_sided": 0.8715,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_tfidf/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": -0.011549617527293428,
+        "bank_bootstrap_ci95": [
+          -0.046559476426638234,
+          0.02303335467965969
+        ],
+        "p_positive": 0.7365,
+        "p_two_sided": 0.5185,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_lda_k8_seed42/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.022047657881855594,
+        "bank_bootstrap_ci95": [
+          -0.01204907975772987,
+          0.05627802001328373
+        ],
+        "p_positive": 0.123,
+        "p_two_sided": 0.258,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      }
+    },
+    "query3": {
+      "article_tfidf/route/no_exact_duplicates": {
+        "mean_bank_spearman": 0.0919935873711777,
+        "bank_bootstrap_ci95": [
+          0.009106836025229593,
+          0.1724401693585629
+        ],
+        "p_positive": 0.0095,
+        "p_two_sided": 0.0175,
+        "null_indices_independently_replayed": true,
+        "null_max_abs_error": 1.5265566588595902e-16
+      },
+      "article_lda_k8_seed42/route/no_exact_duplicates": {
+        "mean_bank_spearman": 0.04499999999999999,
+        "bank_bootstrap_ci95": [
+          -0.03833333333333333,
+          0.12666666666666665
+        ],
+        "p_positive": 0.1425,
+        "p_two_sided": 0.264,
+        "null_indices_independently_replayed": true,
+        "null_max_abs_error": 1.6653345369377348e-16
+      },
+      "article_lda_k4_seed42/route/no_exact_duplicates": {
+        "mean_bank_spearman": 0.01333333333333333,
+        "bank_bootstrap_ci95": [
+          -0.07166666666666666,
+          0.09666666666666664
+        ],
+        "p_positive": 0.387,
+        "p_two_sided": 0.757,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k12_seed42/route/no_exact_duplicates": {
+        "mean_bank_spearman": 0.07666666666666666,
+        "bank_bootstrap_ci95": [
+          -0.006666666666666665,
+          0.15999999999999995
+        ],
+        "p_positive": 0.0355,
+        "p_two_sided": 0.0615,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed43/route/no_exact_duplicates": {
+        "mean_bank_spearman": 0.09499999999999997,
+        "bank_bootstrap_ci95": [
+          0.009999999999999997,
+          0.1766666666666666
+        ],
+        "p_positive": 0.0095,
+        "p_two_sided": 0.02,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_tfidf/route/no_exact_duplicates": {
+        "mean_bank_spearman": 0.0774401693585629,
+        "bank_bootstrap_ci95": [
+          -0.005893163974770405,
+          0.15910683602522957
+        ],
+        "p_positive": 0.0325,
+        "p_two_sided": 0.0595,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_lda_k8_seed42/route/no_exact_duplicates": {
+        "mean_bank_spearman": 0.09499999999999997,
+        "bank_bootstrap_ci95": [
+          0.014999999999999998,
+          0.1766666666666666
+        ],
+        "p_positive": 0.009,
+        "p_two_sided": 0.017,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_tfidf/route/all_pairs": {
+        "mean_bank_spearman": 0.09776709006307396,
+        "bank_bootstrap_ci95": [
+          0.015326920704511053,
+          0.17776709006307395
+        ],
+        "p_positive": 0.0075,
+        "p_two_sided": 0.0115,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed42/route/all_pairs": {
+        "mean_bank_spearman": 0.05077350269189625,
+        "bank_bootstrap_ci95": [
+          -0.031669658198738515,
+          0.1324401693585629
+        ],
+        "p_positive": 0.1095,
+        "p_two_sided": 0.197,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k4_seed42/route/all_pairs": {
+        "mean_bank_spearman": 0.019106836025229588,
+        "bank_bootstrap_ci95": [
+          -0.06711324865405185,
+          0.10322483660014364
+        ],
+        "p_positive": 0.3295,
+        "p_two_sided": 0.6455,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k12_seed42/route/all_pairs": {
+        "mean_bank_spearman": 0.08244016935856291,
+        "bank_bootstrap_ci95": [
+          -0.0033333333333333327,
+          0.1653380852541955
+        ],
+        "p_positive": 0.0265,
+        "p_two_sided": 0.0455,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed43/route/all_pairs": {
+        "mean_bank_spearman": 0.10077350269189624,
+        "bank_bootstrap_ci95": [
+          0.015318747686898284,
+          0.1828867513459481
+        ],
+        "p_positive": 0.006,
+        "p_two_sided": 0.012,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_tfidf/route/all_pairs": {
+        "mean_bank_spearman": 0.08366025403784437,
+        "bank_bootstrap_ci95": [
+          0.0007735026918962599,
+          0.16622008467928143
+        ],
+        "p_positive": 0.023,
+        "p_two_sided": 0.039,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_lda_k8_seed42/route/all_pairs": {
+        "mean_bank_spearman": 0.09955341801261477,
+        "bank_bootstrap_ci95": [
+          0.01833333333333333,
+          0.1812200846792814
+        ],
+        "p_positive": 0.008,
+        "p_two_sided": 0.014,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_tfidf/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.03866025403784438,
+        "bank_bootstrap_ci95": [
+          -0.02468125231310171,
+          0.09943375672974063
+        ],
+        "p_positive": 0.1085,
+        "p_two_sided": 0.212,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed42/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": -0.0033333333333333327,
+        "bank_bootstrap_ci95": [
+          -0.06666666666666665,
+          0.061666666666666654
+        ],
+        "p_positive": 0.568,
+        "p_two_sided": 0.9055,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k4_seed42/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": -0.03166666666666666,
+        "bank_bootstrap_ci95": [
+          -0.09666666666666664,
+          0.03166666666666666
+        ],
+        "p_positive": 0.8335,
+        "p_two_sided": 0.327,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k12_seed42/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.014999999999999998,
+        "bank_bootstrap_ci95": [
+          -0.04999999999999999,
+          0.07833333333333332
+        ],
+        "p_positive": 0.34,
+        "p_two_sided": 0.6385,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed43/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.04499999999999999,
+        "bank_bootstrap_ci95": [
+          -0.01833333333333333,
+          0.10666666666666665
+        ],
+        "p_positive": 0.0755,
+        "p_two_sided": 0.146,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_tfidf/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.025773502691896256,
+        "bank_bootstrap_ci95": [
+          -0.03833333333333333,
+          0.08910683602522958
+        ],
+        "p_positive": 0.2125,
+        "p_two_sided": 0.4065,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_lda_k8_seed42/route/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.04833333333333332,
+        "bank_bootstrap_ci95": [
+          -0.014999999999999998,
+          0.11166666666666664
+        ],
+        "p_positive": 0.062,
+        "p_two_sided": 0.121,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_tfidf/update/no_exact_duplicates": {
+        "mean_bank_spearman": 0.058660254037844375,
+        "bank_bootstrap_ci95": [
+          -0.02377991532071853,
+          0.13866025403784435
+        ],
+        "p_positive": 0.0815,
+        "p_two_sided": 0.1475,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed42/update/no_exact_duplicates": {
+        "mean_bank_spearman": 0.01833333333333333,
+        "bank_bootstrap_ci95": [
+          -0.06333333333333332,
+          0.10004166666666604
+        ],
+        "p_positive": 0.3455,
+        "p_two_sided": 0.674,
+        "null_indices_independently_replayed": true,
+        "null_max_abs_error": 1.942890293094024e-16
+      },
+      "article_lda_k4_seed42/update/no_exact_duplicates": {
+        "mean_bank_spearman": -0.006666666666666665,
+        "bank_bootstrap_ci95": [
+          -0.09166666666666665,
+          0.07833333333333332
+        ],
+        "p_positive": 0.5775,
+        "p_two_sided": 0.8535,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k12_seed42/update/no_exact_duplicates": {
+        "mean_bank_spearman": 0.04999999999999999,
+        "bank_bootstrap_ci95": [
+          -0.034999999999999996,
+          0.13166666666666665
+        ],
+        "p_positive": 0.1205,
+        "p_two_sided": 0.223,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed43/update/no_exact_duplicates": {
+        "mean_bank_spearman": 0.061666666666666654,
+        "bank_bootstrap_ci95": [
+          -0.02166666666666666,
+          0.14166666666666664
+        ],
+        "p_positive": 0.067,
+        "p_two_sided": 0.1305,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_tfidf/update/no_exact_duplicates": {
+        "mean_bank_spearman": 0.05244016935856292,
+        "bank_bootstrap_ci95": [
+          -0.02877991532071853,
+          0.13321367205045917
+        ],
+        "p_positive": 0.107,
+        "p_two_sided": 0.194,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_lda_k8_seed42/update/no_exact_duplicates": {
+        "mean_bank_spearman": 0.07999999999999997,
+        "bank_bootstrap_ci95": [
+          0.0016666666666666663,
+          0.15999999999999995
+        ],
+        "p_positive": 0.027,
+        "p_two_sided": 0.0495,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_tfidf/update/all_pairs": {
+        "mean_bank_spearman": 0.06443375672974064,
+        "bank_bootstrap_ci95": [
+          -0.01813424692930919,
+          0.14488033871712583
+        ],
+        "p_positive": 0.061,
+        "p_two_sided": 0.1045,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed42/update/all_pairs": {
+        "mean_bank_spearman": 0.02410683602522959,
+        "bank_bootstrap_ci95": [
+          -0.05757099519112168,
+          0.1065470053837925
+        ],
+        "p_positive": 0.293,
+        "p_two_sided": 0.5645,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k4_seed42/update/all_pairs": {
+        "mean_bank_spearman": -0.0008931639747704064,
+        "bank_bootstrap_ci95": [
+          -0.08711324865405184,
+          0.08288675134594811
+        ],
+        "p_positive": 0.51,
+        "p_two_sided": 0.9785,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k12_seed42/update/all_pairs": {
+        "mean_bank_spearman": 0.05577350269189625,
+        "bank_bootstrap_ci95": [
+          -0.030893163974770398,
+          0.13910683602522955
+        ],
+        "p_positive": 0.0905,
+        "p_two_sided": 0.167,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed43/update/all_pairs": {
+        "mean_bank_spearman": 0.06744016935856291,
+        "bank_bootstrap_ci95": [
+          -0.017113248654051866,
+          0.14866025403784436
+        ],
+        "p_positive": 0.05,
+        "p_two_sided": 0.102,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_tfidf/update/all_pairs": {
+        "mean_bank_spearman": 0.058660254037844375,
+        "bank_bootstrap_ci95": [
+          -0.022570995191121688,
+          0.14077350269189623
+        ],
+        "p_positive": 0.0875,
+        "p_two_sided": 0.1585,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_lda_k8_seed42/update/all_pairs": {
+        "mean_bank_spearman": 0.08455341801261478,
+        "bank_bootstrap_ci95": [
+          0.004999999999999998,
+          0.1657846672415807
+        ],
+        "p_positive": 0.0205,
+        "p_two_sided": 0.0375,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_tfidf/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.028660254037844387,
+        "bank_bootstrap_ci95": [
+          -0.034999999999999996,
+          0.09032692070451104
+        ],
+        "p_positive": 0.1765,
+        "p_two_sided": 0.347,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed42/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": -0.011666666666666664,
+        "bank_bootstrap_ci95": [
+          -0.07666666666666666,
+          0.05333333333333332
+        ],
+        "p_positive": 0.6735,
+        "p_two_sided": 0.6845,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k4_seed42/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": -0.034999999999999996,
+        "bank_bootstrap_ci95": [
+          -0.09999999999999998,
+          0.029999999999999995
+        ],
+        "p_positive": 0.8485,
+        "p_two_sided": 0.2925,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k12_seed42/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.009999999999999997,
+        "bank_bootstrap_ci95": [
+          -0.05333333333333332,
+          0.07333333333333332
+        ],
+        "p_positive": 0.3855,
+        "p_two_sided": 0.737,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "article_lda_k8_seed43/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.02666666666666666,
+        "bank_bootstrap_ci95": [
+          -0.03666666666666666,
+          0.0883333333333333
+        ],
+        "p_positive": 0.204,
+        "p_two_sided": 0.3845,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_tfidf/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.009106836025229593,
+        "bank_bootstrap_ci95": [
+          -0.05377991532071853,
+          0.07199358737117771
+        ],
+        "p_positive": 0.405,
+        "p_two_sided": 0.788,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      },
+      "training_text_lda_k8_seed42/update/no_exact_or_high_tfidf": {
+        "mean_bank_spearman": 0.05166666666666665,
+        "bank_bootstrap_ci95": [
+          -0.011666666666666664,
+          0.11499999999999998
+        ],
+        "p_positive": 0.0455,
+        "p_two_sided": 0.094,
+        "null_indices_independently_replayed": false,
+        "null_max_abs_error": null
+      }
+    }
+  },
+  "donor_assignment_optima_independently_verified": [
+    {
+      "bank_id": "bank_000",
+      "arm": "topic_near",
+      "cost": 4.4218910526631765,
+      "independent_optimum": 4.421891052663176,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_000",
+      "arm": "topic_far",
+      "cost": 9.052771647827463,
+      "independent_optimum": 9.052771647827463,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_001",
+      "arm": "topic_near",
+      "cost": 4.673599792919114,
+      "independent_optimum": 4.673599792919114,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_001",
+      "arm": "topic_far",
+      "cost": 9.273054540396622,
+      "independent_optimum": 9.273054540396622,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_002",
+      "arm": "topic_near",
+      "cost": 3.723412990605739,
+      "independent_optimum": 3.7234129906057385,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_002",
+      "arm": "topic_far",
+      "cost": 9.231586099655141,
+      "independent_optimum": 9.23158609965514,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_003",
+      "arm": "topic_near",
+      "cost": 4.1538017806339065,
+      "independent_optimum": 4.1538017806339065,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_003",
+      "arm": "topic_far",
+      "cost": 9.229945479687684,
+      "independent_optimum": 9.229945479687684,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_004",
+      "arm": "topic_near",
+      "cost": 3.872035393345773,
+      "independent_optimum": 3.872035393345773,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_004",
+      "arm": "topic_far",
+      "cost": 9.212105195420122,
+      "independent_optimum": 9.21210519542012,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_005",
+      "arm": "topic_near",
+      "cost": 2.294433635904482,
+      "independent_optimum": 2.2944336359044826,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_005",
+      "arm": "topic_far",
+      "cost": 9.139919173685323,
+      "independent_optimum": 9.139919173685323,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_006",
+      "arm": "topic_near",
+      "cost": 4.426470256582991,
+      "independent_optimum": 4.426470256582992,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_006",
+      "arm": "topic_far",
+      "cost": 9.18617827589984,
+      "independent_optimum": 9.18617827589984,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_007",
+      "arm": "topic_near",
+      "cost": 3.562082877185437,
+      "independent_optimum": 3.5620828771854365,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_007",
+      "arm": "topic_far",
+      "cost": 9.264635005363807,
+      "independent_optimum": 9.26463500536381,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_008",
+      "arm": "topic_near",
+      "cost": 3.877732313602613,
+      "independent_optimum": 3.877732313602613,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_008",
+      "arm": "topic_far",
+      "cost": 9.238469704993168,
+      "independent_optimum": 9.238469704993168,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_009",
+      "arm": "topic_near",
+      "cost": 5.173995465948418,
+      "independent_optimum": 5.173995465948419,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_009",
+      "arm": "topic_far",
+      "cost": 9.22158975041347,
+      "independent_optimum": 9.221589750413468,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_010",
+      "arm": "topic_near",
+      "cost": 3.7579465082050576,
+      "independent_optimum": 3.757946508205058,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_010",
+      "arm": "topic_far",
+      "cost": 9.228663754441985,
+      "independent_optimum": 9.228663754441985,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_011",
+      "arm": "topic_near",
+      "cost": 5.529934067297809,
+      "independent_optimum": 5.529934067297808,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_011",
+      "arm": "topic_far",
+      "cost": 9.021942463795899,
+      "independent_optimum": 9.021942463795899,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_012",
+      "arm": "topic_near",
+      "cost": 3.526473669897418,
+      "independent_optimum": 3.5264736698974177,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_012",
+      "arm": "topic_far",
+      "cost": 9.271912473171062,
+      "independent_optimum": 9.271912473171062,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_013",
+      "arm": "topic_near",
+      "cost": 2.992691609288366,
+      "independent_optimum": 2.992691609288366,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_013",
+      "arm": "topic_far",
+      "cost": 9.245465524472483,
+      "independent_optimum": 9.245465524472484,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_014",
+      "arm": "topic_near",
+      "cost": 2.8192885477735476,
+      "independent_optimum": 2.819288547773547,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_014",
+      "arm": "topic_far",
+      "cost": 9.303845958004928,
+      "independent_optimum": 9.303845958004928,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_015",
+      "arm": "topic_near",
+      "cost": 4.330119861341713,
+      "independent_optimum": 4.330119861341713,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_015",
+      "arm": "topic_far",
+      "cost": 9.19961805495351,
+      "independent_optimum": 9.19961805495351,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_016",
+      "arm": "topic_near",
+      "cost": 5.802963145927891,
+      "independent_optimum": 5.802963145927891,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_016",
+      "arm": "topic_far",
+      "cost": 9.175759986512919,
+      "independent_optimum": 9.175759986512919,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_017",
+      "arm": "topic_near",
+      "cost": 4.075544942443577,
+      "independent_optimum": 4.075544942443577,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_017",
+      "arm": "topic_far",
+      "cost": 9.22727489299946,
+      "independent_optimum": 9.22727489299946,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_018",
+      "arm": "topic_near",
+      "cost": 4.762730725097476,
+      "independent_optimum": 4.762730725097477,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_018",
+      "arm": "topic_far",
+      "cost": 9.249084940271588,
+      "independent_optimum": 9.249084940271588,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_019",
+      "arm": "topic_near",
+      "cost": 1.947620503029552,
+      "independent_optimum": 1.947620503029552,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_019",
+      "arm": "topic_far",
+      "cost": 9.252307691938142,
+      "independent_optimum": 9.252307691938144,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_020",
+      "arm": "topic_near",
+      "cost": 3.624026619944645,
+      "independent_optimum": 3.6240266199446447,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_020",
+      "arm": "topic_far",
+      "cost": 9.222729448367819,
+      "independent_optimum": 9.222729448367819,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_021",
+      "arm": "topic_near",
+      "cost": 2.7705399460506586,
+      "independent_optimum": 2.770539946050659,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_021",
+      "arm": "topic_far",
+      "cost": 9.30515886424161,
+      "independent_optimum": 9.305158864241609,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_022",
+      "arm": "topic_near",
+      "cost": 2.191514910995459,
+      "independent_optimum": 2.1915149109954584,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_022",
+      "arm": "topic_far",
+      "cost": 9.254366685721898,
+      "independent_optimum": 9.254366685721898,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_023",
+      "arm": "topic_near",
+      "cost": 2.7431192191101568,
+      "independent_optimum": 2.7431192191101568,
+      "exact_duplicate_donors": 1
+    },
+    {
+      "bank_id": "bank_023",
+      "arm": "topic_far",
+      "cost": 9.26312841396635,
+      "independent_optimum": 9.26312841396635,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_024",
+      "arm": "topic_near",
+      "cost": 4.469259890749537,
+      "independent_optimum": 4.469259890749537,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_024",
+      "arm": "topic_far",
+      "cost": 9.32293026197072,
+      "independent_optimum": 9.322930261970718,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_025",
+      "arm": "topic_near",
+      "cost": 5.521174602408313,
+      "independent_optimum": 5.521174602408313,
+      "exact_duplicate_donors": 1
+    },
+    {
+      "bank_id": "bank_025",
+      "arm": "topic_far",
+      "cost": 9.318373109132436,
+      "independent_optimum": 9.318373109132436,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_026",
+      "arm": "topic_near",
+      "cost": 5.419994074169207,
+      "independent_optimum": 5.419994074169207,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_026",
+      "arm": "topic_far",
+      "cost": 9.179952081111262,
+      "independent_optimum": 9.179952081111262,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_027",
+      "arm": "topic_near",
+      "cost": 2.461412566990344,
+      "independent_optimum": 2.4614125669903437,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_027",
+      "arm": "topic_far",
+      "cost": 9.29001400736949,
+      "independent_optimum": 9.29001400736949,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_028",
+      "arm": "topic_near",
+      "cost": 4.808851055738347,
+      "independent_optimum": 4.808851055738346,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_028",
+      "arm": "topic_far",
+      "cost": 9.218516000209082,
+      "independent_optimum": 9.218516000209082,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_029",
+      "arm": "topic_near",
+      "cost": 3.9893737943826353,
+      "independent_optimum": 3.9893737943826353,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_029",
+      "arm": "topic_far",
+      "cost": 9.280236797900669,
+      "independent_optimum": 9.28023679790067,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_030",
+      "arm": "topic_near",
+      "cost": 4.974890807453938,
+      "independent_optimum": 4.974890807453937,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_030",
+      "arm": "topic_far",
+      "cost": 9.21154855247393,
+      "independent_optimum": 9.21154855247393,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_031",
+      "arm": "topic_near",
+      "cost": 1.8067100349945031,
+      "independent_optimum": 1.806710034994503,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_031",
+      "arm": "topic_far",
+      "cost": 9.243274697106475,
+      "independent_optimum": 9.243274697106475,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_032",
+      "arm": "topic_near",
+      "cost": 5.004813442716836,
+      "independent_optimum": 5.004813442716836,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_032",
+      "arm": "topic_far",
+      "cost": 9.224385182552295,
+      "independent_optimum": 9.224385182552297,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_033",
+      "arm": "topic_near",
+      "cost": 3.5537081546027256,
+      "independent_optimum": 3.553708154602726,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_033",
+      "arm": "topic_far",
+      "cost": 9.037405605230534,
+      "independent_optimum": 9.037405605230532,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_034",
+      "arm": "topic_near",
+      "cost": 4.843345547593144,
+      "independent_optimum": 4.843345547593145,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_034",
+      "arm": "topic_far",
+      "cost": 9.3006851355808,
+      "independent_optimum": 9.3006851355808,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_035",
+      "arm": "topic_near",
+      "cost": 3.61947319189887,
+      "independent_optimum": 3.61947319189887,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_035",
+      "arm": "topic_far",
+      "cost": 9.226481435323832,
+      "independent_optimum": 9.226481435323832,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_036",
+      "arm": "topic_near",
+      "cost": 5.450076465623532,
+      "independent_optimum": 5.450076465623531,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_036",
+      "arm": "topic_far",
+      "cost": 9.195803796784386,
+      "independent_optimum": 9.195803796784384,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_037",
+      "arm": "topic_near",
+      "cost": 3.2715183514853208,
+      "independent_optimum": 3.271518351485321,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_037",
+      "arm": "topic_far",
+      "cost": 9.218384485929127,
+      "independent_optimum": 9.218384485929127,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_038",
+      "arm": "topic_near",
+      "cost": 4.754388236193744,
+      "independent_optimum": 4.754388236193743,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_038",
+      "arm": "topic_far",
+      "cost": 9.07685769646404,
+      "independent_optimum": 9.07685769646404,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_039",
+      "arm": "topic_near",
+      "cost": 3.108824604933832,
+      "independent_optimum": 3.1088246049338326,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_039",
+      "arm": "topic_far",
+      "cost": 9.254090841856666,
+      "independent_optimum": 9.254090841856666,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_040",
+      "arm": "topic_near",
+      "cost": 4.566901398512581,
+      "independent_optimum": 4.56690139851258,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_040",
+      "arm": "topic_far",
+      "cost": 9.27286377842877,
+      "independent_optimum": 9.27286377842877,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_041",
+      "arm": "topic_near",
+      "cost": 6.516531972757386,
+      "independent_optimum": 6.516531972757386,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_041",
+      "arm": "topic_far",
+      "cost": 8.973336701104229,
+      "independent_optimum": 8.97333670110423,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_042",
+      "arm": "topic_near",
+      "cost": 5.01856547458745,
+      "independent_optimum": 5.018565474587451,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_042",
+      "arm": "topic_far",
+      "cost": 9.15783634547877,
+      "independent_optimum": 9.15783634547877,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_043",
+      "arm": "topic_near",
+      "cost": 4.01017581532178,
+      "independent_optimum": 4.01017581532178,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_043",
+      "arm": "topic_far",
+      "cost": 9.118592826824651,
+      "independent_optimum": 9.11859282682465,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_044",
+      "arm": "topic_near",
+      "cost": 6.234079996841854,
+      "independent_optimum": 6.234079996841853,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_044",
+      "arm": "topic_far",
+      "cost": 9.273578284662095,
+      "independent_optimum": 9.273578284662095,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_045",
+      "arm": "topic_near",
+      "cost": 3.6150623272261297,
+      "independent_optimum": 3.6150623272261297,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_045",
+      "arm": "topic_far",
+      "cost": 9.178096030087318,
+      "independent_optimum": 9.178096030087318,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_046",
+      "arm": "topic_near",
+      "cost": 3.672940875467326,
+      "independent_optimum": 3.672940875467326,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_046",
+      "arm": "topic_far",
+      "cost": 9.22363547321618,
+      "independent_optimum": 9.22363547321618,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_047",
+      "arm": "topic_near",
+      "cost": 4.999914559236324,
+      "independent_optimum": 4.999914559236324,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_047",
+      "arm": "topic_far",
+      "cost": 8.949149308130744,
+      "independent_optimum": 8.949149308130742,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_048",
+      "arm": "topic_near",
+      "cost": 5.060157181949374,
+      "independent_optimum": 5.060157181949374,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_048",
+      "arm": "topic_far",
+      "cost": 9.252116100682201,
+      "independent_optimum": 9.252116100682201,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_049",
+      "arm": "topic_near",
+      "cost": 4.367939936669615,
+      "independent_optimum": 4.367939936669616,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_049",
+      "arm": "topic_far",
+      "cost": 8.885884235927543,
+      "independent_optimum": 8.885884235927543,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_050",
+      "arm": "topic_near",
+      "cost": 5.4960535244757525,
+      "independent_optimum": 5.4960535244757525,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_050",
+      "arm": "topic_far",
+      "cost": 9.205636651861218,
+      "independent_optimum": 9.205636651861218,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_051",
+      "arm": "topic_near",
+      "cost": 4.972654541525754,
+      "independent_optimum": 4.972654541525754,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_051",
+      "arm": "topic_far",
+      "cost": 9.18627033061257,
+      "independent_optimum": 9.186270330612572,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_052",
+      "arm": "topic_near",
+      "cost": 3.4457625829176193,
+      "independent_optimum": 3.4457625829176197,
+      "exact_duplicate_donors": 2
+    },
+    {
+      "bank_id": "bank_052",
+      "arm": "topic_far",
+      "cost": 9.1471857246392,
+      "independent_optimum": 9.147185724639202,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_053",
+      "arm": "topic_near",
+      "cost": 3.7743908830108746,
+      "independent_optimum": 3.774390883010875,
+      "exact_duplicate_donors": 2
+    },
+    {
+      "bank_id": "bank_053",
+      "arm": "topic_far",
+      "cost": 8.525681788069996,
+      "independent_optimum": 8.525681788069996,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_054",
+      "arm": "topic_near",
+      "cost": 1.9142346331994393,
+      "independent_optimum": 1.9142346331994393,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_054",
+      "arm": "topic_far",
+      "cost": 9.285678335627754,
+      "independent_optimum": 9.285678335627754,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_055",
+      "arm": "topic_near",
+      "cost": 2.780694161640824,
+      "independent_optimum": 2.780694161640824,
+      "exact_duplicate_donors": 2
+    },
+    {
+      "bank_id": "bank_055",
+      "arm": "topic_far",
+      "cost": 9.325133748934572,
+      "independent_optimum": 9.325133748934572,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_056",
+      "arm": "topic_near",
+      "cost": 3.591361951240461,
+      "independent_optimum": 3.591361951240461,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_056",
+      "arm": "topic_far",
+      "cost": 9.17943853102824,
+      "independent_optimum": 9.17943853102824,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_057",
+      "arm": "topic_near",
+      "cost": 3.771785617967816,
+      "independent_optimum": 3.7717856179678155,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_057",
+      "arm": "topic_far",
+      "cost": 9.232477856535418,
+      "independent_optimum": 9.232477856535418,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_058",
+      "arm": "topic_near",
+      "cost": 5.235573081795596,
+      "independent_optimum": 5.235573081795596,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_058",
+      "arm": "topic_far",
+      "cost": 9.233678869505027,
+      "independent_optimum": 9.233678869505027,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_059",
+      "arm": "topic_near",
+      "cost": 4.559317814604553,
+      "independent_optimum": 4.559317814604554,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_059",
+      "arm": "topic_far",
+      "cost": 9.182126721131766,
+      "independent_optimum": 9.182126721131766,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_060",
+      "arm": "topic_near",
+      "cost": 4.00085156100897,
+      "independent_optimum": 4.00085156100897,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_060",
+      "arm": "topic_far",
+      "cost": 9.22917620627695,
+      "independent_optimum": 9.22917620627695,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_061",
+      "arm": "topic_near",
+      "cost": 4.583990110655808,
+      "independent_optimum": 4.583990110655808,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_061",
+      "arm": "topic_far",
+      "cost": 9.241130892883493,
+      "independent_optimum": 9.241130892883493,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_062",
+      "arm": "topic_near",
+      "cost": 3.097915762021913,
+      "independent_optimum": 3.097915762021913,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_062",
+      "arm": "topic_far",
+      "cost": 9.24141325427118,
+      "independent_optimum": 9.24141325427118,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_063",
+      "arm": "topic_near",
+      "cost": 3.581200773576499,
+      "independent_optimum": 3.5812007735764984,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_063",
+      "arm": "topic_far",
+      "cost": 9.208353763645318,
+      "independent_optimum": 9.208353763645317,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_064",
+      "arm": "topic_near",
+      "cost": 4.935933849110562,
+      "independent_optimum": 4.935933849110561,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_064",
+      "arm": "topic_far",
+      "cost": 9.235341806952643,
+      "independent_optimum": 9.235341806952643,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_065",
+      "arm": "topic_near",
+      "cost": 4.398541661203243,
+      "independent_optimum": 4.398541661203242,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_065",
+      "arm": "topic_far",
+      "cost": 9.19697715422319,
+      "independent_optimum": 9.19697715422319,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_066",
+      "arm": "topic_near",
+      "cost": 3.308294022161878,
+      "independent_optimum": 3.3082940221618777,
+      "exact_duplicate_donors": 2
+    },
+    {
+      "bank_id": "bank_066",
+      "arm": "topic_far",
+      "cost": 9.243495798620074,
+      "independent_optimum": 9.243495798620073,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_067",
+      "arm": "topic_near",
+      "cost": 5.285853173595617,
+      "independent_optimum": 5.285853173595617,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_067",
+      "arm": "topic_far",
+      "cost": 9.182344797955006,
+      "independent_optimum": 9.182344797955006,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_068",
+      "arm": "topic_near",
+      "cost": 3.4879763932351247,
+      "independent_optimum": 3.487976393235124,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_068",
+      "arm": "topic_far",
+      "cost": 8.47521339814672,
+      "independent_optimum": 8.475213398146717,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_069",
+      "arm": "topic_near",
+      "cost": 5.414096363540075,
+      "independent_optimum": 5.414096363540074,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_069",
+      "arm": "topic_far",
+      "cost": 9.228508204471703,
+      "independent_optimum": 9.228508204471702,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_070",
+      "arm": "topic_near",
+      "cost": 3.7106670557892363,
+      "independent_optimum": 3.710667055789236,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_070",
+      "arm": "topic_far",
+      "cost": 9.17066325888219,
+      "independent_optimum": 9.17066325888219,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_071",
+      "arm": "topic_near",
+      "cost": 3.656459862657021,
+      "independent_optimum": 3.656459862657021,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_071",
+      "arm": "topic_far",
+      "cost": 8.010669228632826,
+      "independent_optimum": 8.010669228632826,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_072",
+      "arm": "topic_near",
+      "cost": 4.420988859620328,
+      "independent_optimum": 4.420988859620328,
+      "exact_duplicate_donors": 2
+    },
+    {
+      "bank_id": "bank_072",
+      "arm": "topic_far",
+      "cost": 8.796690171206258,
+      "independent_optimum": 8.796690171206258,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_073",
+      "arm": "topic_near",
+      "cost": 3.9991996294625225,
+      "independent_optimum": 3.999199629462523,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_073",
+      "arm": "topic_far",
+      "cost": 9.198225625465064,
+      "independent_optimum": 9.198225625465064,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_074",
+      "arm": "topic_near",
+      "cost": 5.23818088648202,
+      "independent_optimum": 5.23818088648202,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_074",
+      "arm": "topic_far",
+      "cost": 9.19464321234948,
+      "independent_optimum": 9.19464321234948,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_075",
+      "arm": "topic_near",
+      "cost": 5.653591009472538,
+      "independent_optimum": 5.653591009472537,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_075",
+      "arm": "topic_far",
+      "cost": 9.173390468384312,
+      "independent_optimum": 9.173390468384312,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_076",
+      "arm": "topic_near",
+      "cost": 4.837690483855216,
+      "independent_optimum": 4.837690483855215,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_076",
+      "arm": "topic_far",
+      "cost": 8.82053215123787,
+      "independent_optimum": 8.82053215123787,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_077",
+      "arm": "topic_near",
+      "cost": 4.019615318621684,
+      "independent_optimum": 4.019615318621683,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_077",
+      "arm": "topic_far",
+      "cost": 9.260944968835224,
+      "independent_optimum": 9.260944968835224,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_078",
+      "arm": "topic_near",
+      "cost": 4.4206944981904925,
+      "independent_optimum": 4.4206944981904925,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_078",
+      "arm": "topic_far",
+      "cost": 9.282132282645762,
+      "independent_optimum": 9.282132282645762,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_079",
+      "arm": "topic_near",
+      "cost": 4.457321622345315,
+      "independent_optimum": 4.457321622345316,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_079",
+      "arm": "topic_far",
+      "cost": 9.22340054291218,
+      "independent_optimum": 9.22340054291218,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_080",
+      "arm": "topic_near",
+      "cost": 4.365617115747701,
+      "independent_optimum": 4.365617115747701,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_080",
+      "arm": "topic_far",
+      "cost": 9.216900532243663,
+      "independent_optimum": 9.216900532243663,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_081",
+      "arm": "topic_near",
+      "cost": 3.3317804722111983,
+      "independent_optimum": 3.331780472211198,
+      "exact_duplicate_donors": 2
+    },
+    {
+      "bank_id": "bank_081",
+      "arm": "topic_far",
+      "cost": 9.264691749992743,
+      "independent_optimum": 9.264691749992743,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_082",
+      "arm": "topic_near",
+      "cost": 3.646827941045803,
+      "independent_optimum": 3.646827941045803,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_082",
+      "arm": "topic_far",
+      "cost": 9.18646239597488,
+      "independent_optimum": 9.18646239597488,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_083",
+      "arm": "topic_near",
+      "cost": 2.9284605415142178,
+      "independent_optimum": 2.9284605415142178,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_083",
+      "arm": "topic_far",
+      "cost": 9.23379315230836,
+      "independent_optimum": 9.233793152308362,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_084",
+      "arm": "topic_near",
+      "cost": 3.9500683816799937,
+      "independent_optimum": 3.9500683816799933,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_084",
+      "arm": "topic_far",
+      "cost": 9.28386085810638,
+      "independent_optimum": 9.28386085810638,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_085",
+      "arm": "topic_near",
+      "cost": 5.1111410341888615,
+      "independent_optimum": 5.1111410341888615,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_085",
+      "arm": "topic_far",
+      "cost": 8.936706004088359,
+      "independent_optimum": 8.936706004088359,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_086",
+      "arm": "topic_near",
+      "cost": 4.010867257578703,
+      "independent_optimum": 4.010867257578703,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_086",
+      "arm": "topic_far",
+      "cost": 9.248877602840842,
+      "independent_optimum": 9.248877602840842,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_087",
+      "arm": "topic_near",
+      "cost": 3.8458809138949386,
+      "independent_optimum": 3.8458809138949386,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_087",
+      "arm": "topic_far",
+      "cost": 9.284890119703322,
+      "independent_optimum": 9.284890119703324,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_088",
+      "arm": "topic_near",
+      "cost": 4.688473440986683,
+      "independent_optimum": 4.688473440986682,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_088",
+      "arm": "topic_far",
+      "cost": 9.188483049242667,
+      "independent_optimum": 9.188483049242667,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_089",
+      "arm": "topic_near",
+      "cost": 4.932518314260777,
+      "independent_optimum": 4.932518314260777,
+      "exact_duplicate_donors": 0
+    },
+    {
+      "bank_id": "bank_089",
+      "arm": "topic_far",
+      "cost": 9.28268016193522,
+      "independent_optimum": 9.282680161935222,
+      "exact_duplicate_donors": 0
+    }
+  ],
+  "boundaries": [
+    "Does not refit LDA; validates theta probability rows, top-word weights and numerical similarities.",
+    "Independently reconstructs exported count matrices from text and vocabulary, and TF-IDF similarities from counts.",
+    "Replays exact null permutations for article LDA8 route/update and article TF-IDF route, no-exact-duplicate mask, in both runs; secondary null summary arithmetic is checked without replaying every secondary null.",
+    "All observed bank correlations, nuisance correlations and all saved bank-bootstrap distributions are independently recomputed.",
+    "The exported CPU routes are used for semantic analysis; any native CUDA capture rounding is audited separately for causal interventions."
+  ]
+}

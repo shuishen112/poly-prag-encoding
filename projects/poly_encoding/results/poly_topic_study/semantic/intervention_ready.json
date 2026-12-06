@@ -1,0 +1,9 @@
+{
+  "ready": true,
+  "created_utc": "2026-12-04T22:26:29.389266+00:00",
+  "reference": "article_lda_k8_seed42",
+  "outcomes_used": false,
+  "maps_sha256": "129dc2d8d2816f7980fc0483bf5ba89feccb553be81c0eec7fd473b2f9f07d72",
+  "primary_text_model_sha256": "4c0e60b1d025c0c5f8c41f54b7400fbbde2e8f3269ce088c488c802ca87e633a",
+  "analysis_plan_sha256": "c5b734aa4e10ee6be850cf0fec1dbb11cb8ca2504e2b4c32e119efd2f97a3adc"
+}

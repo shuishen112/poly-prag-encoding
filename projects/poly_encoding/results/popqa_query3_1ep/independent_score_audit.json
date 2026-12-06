@@ -1,0 +1,187 @@
+{
+  "passed": true,
+  "scope": "Independent post-run review of primary parameter-only PopQA query-triplet comparison. No model execution or training changes.",
+  "input_sha256": {
+    "official_predictions": "d973765aaa12e5c66b818279a21013e3229efb2fd227b0e601f705d71c7f75cf",
+    "query_poly_predictions": "001fb25d5338fb58034eb0364a122d5eac6f54bca567e490b03045b302f952d8",
+    "comparison": "7941027e63569d8f30a2cd5ecfb279baadbe8329bca1a4ee7fdb06b43fbba1eb",
+    "query_config": "ff44ffbb55413dae5a07d7448075cc50337b6321d06e51f7e2f56bc75b6c8333",
+    "previous_hash_config": "16b49365be98ae8172687fdb272436b7769edecc107177d6b01d9858a5b9e71e",
+    "alignment_audit": "2da05bf3b3e79a398643e73be73b67b1cf9224fda19b74418359dd68c040fc38",
+    "manifest": "cbb0d4af15562a30905f0389df5ff22168fd1aa96be5b44c1748e482d80cd56d",
+    "prior_comparison": "17c148d3c665a8b3fec529af2172b51510cc6fb609dad1f4643cb77706d789e8"
+  },
+  "official_scorer": {
+    "source_url": "https://github.com/oneal2000/PRAG/blob/43d7e143383040cbe16f800cd2139575f154184b/src/utils.py",
+    "source_sha256": "93eb3ff0082ca42e5e61465ede326f41bf41b6957453ddcf7f759e96253421e9",
+    "execution": "Executed only actual author BaseDataset and evaluate AST nodes; standard-library np.max=max adapter for the nonempty numeric list used by exact-match scoring."
+  },
+  "rescore": {
+    "generations": 600,
+    "fields": [
+      "eval_predict",
+      "em",
+      "f1",
+      "prec",
+      "recall"
+    ],
+    "discrepancies": []
+  },
+  "pairing": {
+    "questions": 300,
+    "ordered_ids_questions_aliases_identical": true
+  },
+  "metrics": {
+    "official": {
+      "em": 0.05,
+      "f1": 0.09357323232323234,
+      "prec": 0.08126699226699227,
+      "recall": 0.16666666666666666
+    },
+    "query_poly": {
+      "em": 0.02,
+      "f1": 0.039490740740740736,
+      "prec": 0.034581630987977736,
+      "recall": 0.07833333333333334
+    }
+  },
+  "delta_query_poly_minus_official": {
+    "em": {
+      "mean": -0.03,
+      "percentage_points": -3.0,
+      "independent_paired_bootstrap_95_ci": [
+        -0.06,
+        -0.0033333333333333335
+      ]
+    },
+    "f1": {
+      "mean": -0.05408249158249158,
+      "percentage_points": -5.408249158249157,
+      "independent_paired_bootstrap_95_ci": [
+        -0.08730458152958152,
+        -0.02285583213083217
+      ]
+    }
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 42,
+    "unit": "question pair",
+    "matches_saved_comparison": true,
+    "scope": "One trained run; does not measure training-seed variability or correct shared-bank dependence."
+  },
+  "exact_match_disagreements": {
+    "both_correct": 1,
+    "query_poly_only_correct": 5,
+    "official_only_correct": 14,
+    "both_incorrect": 280,
+    "exact_mcnemar_two_sided_p": 0.063568115234375
+  },
+  "configuration": {
+    "all_non_grouping_fields_match_prior_hash_run": true,
+    "all_legacy_source_hashes_preserved": true,
+    "excluded_fields": [
+      "group_size",
+      "grouping",
+      "source_sha256"
+    ],
+    "group_size": 3,
+    "banks": 300,
+    "latent_experts_per_bank": 2,
+    "latent_experts_total": 600,
+    "each_bank_has_exact_pids_0_1_2_of_single_query": true,
+    "full_alignment_audit_passed": true
+  },
+  "storage": {
+    "official_adaptation_parameters": 1586995200,
+    "query_poly_adaptation_parameters": 1058198400,
+    "parameter_reduction_fraction": 0.33320630081300817,
+    "serialized_reduction_fraction": 0.3289003406022599
+  },
+  "prior_hash_run_descriptive_only": {
+    "prior_em": 0.02,
+    "prior_f1": 0.05104761904761905,
+    "new_em": 0.02,
+    "new_f1": 0.039490740740740736,
+    "f1_difference_percentage_points": -1.1556878306878313,
+    "scope": "Group size, membership, bank count, expert count and compression ratio changed together. This does not isolate a causal grouping effect."
+  },
+  "paper_boundary": {
+    "v1_paper_prag_f1": 0.1885,
+    "local_official_f1": 0.09357323232323234,
+    "paper_score_reproduced": false,
+    "cause_of_paper_gap_established": false
+  },
+  "additional_combine_audit": {
+    "passed": true,
+    "scope": "Same completed checkpoints evaluated with cached retrieved article text supplied to both methods.",
+    "input_sha256": {
+      "official_predictions": "2c42788e2111a9cf1ba6558afddac48dfef4a1b924b7e8d1818e939e6438a3a9",
+      "query_poly_predictions": "7d6eae3014d316bc471ccb0bcf4208dbcbc0b9bd9d6ae14be6909cdbade5f3df",
+      "comparison": "97a0f987134b2fef8a0eb4acad875b147e0f135755b55646ae34c6c6f8e7807c"
+    },
+    "pairing": {
+      "questions": 300,
+      "ordered_ids_questions_aliases_identical": true
+    },
+    "rescore": {
+      "generations": 600,
+      "fields": [
+        "eval_predict",
+        "em",
+        "f1",
+        "prec",
+        "recall"
+      ],
+      "discrepancies": [],
+      "scorer": "Same actual author AST nodes and source hash as primary audit"
+    },
+    "metrics": {
+      "official": {
+        "em": 0.07,
+        "f1": 0.20158035483035483,
+        "prec": 0.16126699226699226,
+        "recall": 0.38666666666666666
+      },
+      "query_poly": {
+        "em": 0.04,
+        "f1": 0.061000000000000006,
+        "prec": 0.05511111111111112,
+        "recall": 0.07833333333333334
+      }
+    },
+    "delta_query_poly_minus_official": {
+      "em": {
+        "mean": -0.03,
+        "percentage_points": -3.0,
+        "independent_paired_bootstrap_95_ci": [
+          -0.06333333333333334,
+          0.0033333333333333335
+        ]
+      },
+      "f1": {
+        "mean": -0.14058035483035483,
+        "percentage_points": -14.058035483035482,
+        "independent_paired_bootstrap_95_ci": [
+          -0.17742774378399379,
+          -0.1033059237059237
+        ]
+      }
+    },
+    "bootstrap": {
+      "replicates": 10000,
+      "seed": 42,
+      "unit": "question pair",
+      "matches_saved_comparison": true,
+      "scope": "One trained run; does not measure training-seed variability or correct shared-bank dependence."
+    },
+    "exact_match_disagreements": {
+      "both_correct": 3,
+      "query_poly_only_correct": 9,
+      "official_only_correct": 18,
+      "both_incorrect": 270,
+      "exact_mcnemar_two_sided_p": 0.12207812070846558
+    }
+  },
+  "total_independently_rescored_generations": 1200
+}

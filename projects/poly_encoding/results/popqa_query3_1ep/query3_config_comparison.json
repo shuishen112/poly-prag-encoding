@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "changed_config_fields": [
+    "group_size",
+    "grouping",
+    "source_sha256"
+  ],
+  "previous_group_size": 10,
+  "new_group_size": 3,
+  "all_previous_training_source_hashes_preserved": true,
+  "scope": "Actual saved configurations, checked before QA evaluation"
+}

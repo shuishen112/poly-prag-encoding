@@ -1,0 +1,423 @@
+{
+  "passed": true,
+  "scope": "Independent audit of the completed preregistered frozen-route parameter-only intervention runs listed here.",
+  "runs": {
+    "query3": {
+      "verification_passed": true,
+      "checkpoint_files": 300,
+      "metadata_files": 3,
+      "original_files_hash_unchanged": true,
+      "metadata_hashes_match_historical_local_run": true,
+      "native_exact_reference_replay": true,
+      "reference_predictions_sha256": "8b4d7dc54624df11de2b28b5f811b361de7a2d48c433053ff30c7d493d37e694",
+      "reference_rescore": {
+        "generations": 300,
+        "fields": [
+          "eval_predict",
+          "em",
+          "f1",
+          "prec",
+          "recall"
+        ],
+        "discrepancies": []
+      },
+      "maximum_cpu_export_vs_native_cuda_q_difference": 1.1920928955078125e-07,
+      "arms": {
+        "native": {
+          "metrics": {
+            "em": 0.10333333333333333,
+            "f1": 0.15651012223071048,
+            "prec": 0.13980668541697955,
+            "recall": 0.245
+          },
+          "rescore": {
+            "generations": 300,
+            "fields": [
+              "eval_predict",
+              "em",
+              "f1",
+              "prec",
+              "recall"
+            ],
+            "discrepancies": []
+          },
+          "prediction_sha256": "8b4d7dc54624df11de2b28b5f811b361de7a2d48c433053ff30c7d493d37e694",
+          "metrics_sha256": "3408ec7b792d412b9b52dfa636aed1c5ee299c3b12ccbc12fedddecee18f971c",
+          "raw_prediction_changes_from_native": 0,
+          "changed_test_ids": [],
+          "cpu_export_transformed_q_digest": "c7c95e5167a45b25104ee7ee6eb0b81a2b3de417687381e3ed19bd15756ff998",
+          "runner_cuda_q_digest": "5c5ce9ab81a31807398add2739b32c79d64e73ddf41ad9fba8df82b57a3455ed",
+          "digest_matches_cpu_export_exactly": false,
+          "donor_plan_validated": true,
+          "realized_swap_distances_from_cpu_exports": {
+            "mean_semantic_hellinger": null,
+            "mean_route_squared": 0.0,
+            "mean_route_rms": 0.0,
+            "mean_update_squared": 0.0,
+            "mean_update_frobenius": 0.0,
+            "exact_duplicate_donors": 0
+          }
+        },
+        "common_only": {
+          "metrics": {
+            "em": 0.09666666666666666,
+            "f1": 0.1586939846645729,
+            "prec": 0.1396768152871094,
+            "recall": 0.25333333333333335
+          },
+          "rescore": {
+            "generations": 300,
+            "fields": [
+              "eval_predict",
+              "em",
+              "f1",
+              "prec",
+              "recall"
+            ],
+            "discrepancies": []
+          },
+          "prediction_sha256": "2cc958022d0bb829aa1ee33f631b79916f4ba6e86a2504f889736cfc8f97556b",
+          "metrics_sha256": "cde0f73e06e1e57f4be2af375b3450f780f940b64708c1b2bfd25152617aa443",
+          "raw_prediction_changes_from_native": 154,
+          "changed_test_ids": [
+            0,
+            3,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            17,
+            24,
+            26,
+            27,
+            30,
+            31,
+            32,
+            33,
+            36,
+            39,
+            42,
+            45,
+            49,
+            50,
+            54,
+            55,
+            57,
+            58,
+            59,
+            61,
+            62,
+            63,
+            66,
+            67,
+            68,
+            70,
+            75,
+            76,
+            77,
+            78,
+            80,
+            82,
+            84,
+            85,
+            86,
+            91,
+            94,
+            97,
+            98,
+            102,
+            106,
+            107,
+            108,
+            111,
+            115,
+            116,
+            118,
+            120,
+            122,
+            124,
+            126,
+            128,
+            136,
+            137,
+            143,
+            145,
+            146,
+            147,
+            150,
+            152,
+            153,
+            154,
+            157,
+            160,
+            161,
+            162,
+            164,
+            165,
+            166,
+            167,
+            170,
+            173,
+            174,
+            175,
+            176,
+            177,
+            179,
+            180,
+            181,
+            183,
+            184,
+            185,
+            186,
+            189,
+            192,
+            193,
+            196,
+            200,
+            201,
+            202,
+            204,
+            205,
+            206,
+            208,
+            209,
+            211,
+            212,
+            216,
+            218,
+            219,
+            221,
+            223,
+            226,
+            227,
+            228,
+            229,
+            233,
+            234,
+            235,
+            239,
+            241,
+            242,
+            244,
+            245,
+            246,
+            251,
+            254,
+            256,
+            257,
+            258,
+            262,
+            263,
+            265,
+            266,
+            267,
+            269,
+            270,
+            271,
+            275,
+            277,
+            278,
+            279,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            289,
+            290,
+            291,
+            292,
+            294,
+            295,
+            296,
+            299
+          ],
+          "cpu_export_transformed_q_digest": "fea495106e83c4f7e89014bca3e60ab932c33f19c3ce1cd181c428c312436441",
+          "runner_cuda_q_digest": "fea495106e83c4f7e89014bca3e60ab932c33f19c3ce1cd181c428c312436441",
+          "digest_matches_cpu_export_exactly": true,
+          "donor_plan_validated": true,
+          "realized_swap_distances_from_cpu_exports": {
+            "mean_semantic_hellinger": null,
+            "mean_route_squared": 0.005245779272798973,
+            "mean_route_rms": 0.06805235437990229,
+            "mean_update_squared": 0.03140314801860433,
+            "mean_update_frobenius": 0.1663325278000688,
+            "exact_duplicate_donors": 0
+          }
+        },
+        "bank_mean": {
+          "metrics": {
+            "em": 0.10333333333333333,
+            "f1": 0.15517678889737715,
+            "prec": 0.13897335208364622,
+            "recall": 0.24166666666666667
+          },
+          "rescore": {
+            "generations": 300,
+            "fields": [
+              "eval_predict",
+              "em",
+              "f1",
+              "prec",
+              "recall"
+            ],
+            "discrepancies": []
+          },
+          "prediction_sha256": "cfc866bb369af06dbccef67772060c23ecc1331e5ecb89661062d27ed0a5b9fe",
+          "metrics_sha256": "add592ee29369676c18fade0c7bee5243c95aad658b46cf5051a781c8b15718c",
+          "raw_prediction_changes_from_native": 6,
+          "changed_test_ids": [
+            76,
+            80,
+            160,
+            200,
+            246,
+            294
+          ],
+          "cpu_export_transformed_q_digest": "f1234828449eac7917f49f957a115d170f15e764e9f917f02dc0fd084ab6c023",
+          "runner_cuda_q_digest": "f7d1bc9964c89442d0baa4f584f4fc41a116abb133622fefe343bb99f5acbe46",
+          "digest_matches_cpu_export_exactly": false,
+          "donor_plan_validated": true,
+          "realized_swap_distances_from_cpu_exports": {
+            "mean_semantic_hellinger": null,
+            "mean_route_squared": 0.002313450809113249,
+            "mean_route_rms": 0.04602634232521056,
+            "mean_update_squared": 0.0126021609826442,
+            "mean_update_frobenius": 0.1070740924349112,
+            "exact_duplicate_donors": 0
+          }
+        }
+      },
+      "comparisons": {
+        "common_only": {
+          "n": 300,
+          "left": {
+            "em": 0.10333333333333333,
+            "f1": 0.15651012223071048,
+            "prec": 0.13980668541697955,
+            "recall": 0.245
+          },
+          "right": {
+            "em": 0.09666666666666666,
+            "f1": 0.1586939846645729,
+            "prec": 0.1396768152871094,
+            "recall": 0.25333333333333335
+          },
+          "delta_right_minus_left": {
+            "em": {
+              "mean": -0.006666666666666667,
+              "percentage_points": -0.6666666666666667,
+              "paired_bootstrap_95_ci": [
+                -0.02666666666666667,
+                0.01
+              ]
+            },
+            "f1": {
+              "mean": 0.0021838624338624333,
+              "percentage_points": 0.21838624338624332,
+              "paired_bootstrap_95_ci": [
+                -0.017273918279432976,
+                0.02177306255835668
+              ]
+            }
+          },
+          "exact_match_disagreements": {
+            "both_incorrect": 266,
+            "both_correct": 26,
+            "right_only_correct": 3,
+            "left_only_correct": 5,
+            "exact_mcnemar_two_sided_p": 0.7265625
+          }
+        },
+        "bank_mean": {
+          "n": 300,
+          "left": {
+            "em": 0.10333333333333333,
+            "f1": 0.15651012223071048,
+            "prec": 0.13980668541697955,
+            "recall": 0.245
+          },
+          "right": {
+            "em": 0.10333333333333333,
+            "f1": 0.15517678889737715,
+            "prec": 0.13897335208364622,
+            "recall": 0.24166666666666667
+          },
+          "delta_right_minus_left": {
+            "em": {
+              "mean": 0.0,
+              "percentage_points": 0.0,
+              "paired_bootstrap_95_ci": [
+                -0.01,
+                0.01
+              ]
+            },
+            "f1": {
+              "mean": -0.0013333333333333335,
+              "percentage_points": -0.13333333333333336,
+              "paired_bootstrap_95_ci": [
+                -0.011333333333333332,
+                0.008666666666666666
+              ]
+            }
+          },
+          "exact_match_disagreements": {
+            "both_incorrect": 268,
+            "both_correct": 30,
+            "left_only_correct": 1,
+            "right_only_correct": 1,
+            "exact_mcnemar_two_sided_p": 1.0
+          }
+        }
+      },
+      "query3_structural_checks": {
+        "query3_route_permutation_is_structural_null": true,
+        "reason": "Each query retrieves all three members of its bank; a donor bijection preserves sum(q) and sum(q^2) in every module.",
+        "bank_mean_preserves_first_moment": true,
+        "bank_mean_removes_only_within_bank_q_variance_from_second_moment": true,
+        "max_first_moment_error": 0.0,
+        "max_second_moment_variance_identity_error": 3.469446951953614e-18,
+        "min_second_moment_reduction": 6.348835608349646e-07
+      },
+      "execution_amendment": {
+        "verified": true,
+        "native_reused_questions": 300,
+        "native_prediction_bytes_unchanged": true,
+        "only_runner_source_changed": true,
+        "initial_protocol_sha256": "ef0586e9dcde00ecd8562eeead0e58c951de3e4b9f1167d002c64de2b36a6dc1",
+        "amendment_sha256": "c9f23a57eb9f5ddb07ff62d3bc4f2f3967523351a3d0d7e8073049be82b7bcf1",
+        "archived_initial_runner_sha256": "0624fa84af367b71cd638a03a3c7f7fe592097f1a26f39db00b51db5a6c3551b",
+        "initial_and_continuation_inference_settings_identical": true,
+        "route_transform_helpers_ast_unchanged": true,
+        "model_loading_and_generation_calls_ast_unchanged": true
+      }
+    }
+  },
+  "new_generations_rescored": 900,
+  "reference_generations_rescored": 300,
+  "input_sha256": {
+    "query3": {
+      "protocol.json": "b3cb1c9664c015e556001811353a9149af811f147091c9678977d3b803b9f6ed",
+      "arm_plans.json": "61624990535911b764d1184fce14f2866aaa3c613c631fa8d09ef4db1433581a",
+      "verification.json": "9113df9b5b516d72bd08ca6425cab113db0fa9f55adb5748e2fa26508bd86095",
+      "checkpoint_inventory_before.json": "4a8642fe24da3a39d3f50d1cad9ebe7cb613d9c615bc3e99d5b3ce86d24ac0cf",
+      "checkpoint_inventory_after.json": "4a8642fe24da3a39d3f50d1cad9ebe7cb613d9c615bc3e99d5b3ce86d24ac0cf",
+      "route_export_rounding.json": "85653f18b6f15735f8d4e727907c0bfe86cf1ed99b370cb532af93c470e12f78",
+      "native_replay.json": "6a6c953cac081d95f11c787a9fa571d6d68b21cd00847f26d4e34c1a039f2a63",
+      "summary_metrics.json": "2b05a5749f57929e1c5b2c689ee66f5a2ba01441e40d10ae69d5ce950e69f955"
+    }
+  },
+  "auditor_source_sha256": "f23b96c0ad836113eb01d6cb868eccd46c465014fa6b01e8fa902e767d7b30a9",
+  "total_raw_generations_rescored": 1200,
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 42,
+    "unit": "question pair",
+    "interval": "95% percentile with linear interpolation",
+    "boundary": "Conditional on one fixed checkpoint set and donor plan; does not measure training-seed variability or correct shared-bank dependence. All arm intervals are descriptive and not multiplicity-adjusted."
+  },
+  "numeric_boundary": "Semantic and diagnostic distances use CPU-exported q values. Inference uses native captured CUDA q values with logged maximum absolute difference <=5e-7. Exact nonzero q digests are not independently reconstructed from the rounded CPU export; native predictions replay exactly, all-zero q digests match exactly, plans and frozen-file hashes are independently validated, and runtime code/tests check complete-vector copying and untouched original snapshots."
+}

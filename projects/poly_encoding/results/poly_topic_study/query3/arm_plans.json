@@ -1,0 +1,14 @@
+{
+  "native": {
+    "mode": "native",
+    "donor_maps": {}
+  },
+  "common_only": {
+    "mode": "common_only",
+    "donor_maps": {}
+  },
+  "bank_mean": {
+    "mode": "bank_mean",
+    "donor_maps": {}
+  }
+}

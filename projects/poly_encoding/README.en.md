@@ -6,6 +6,18 @@ This case study tests **encoding several documents into a small bank of LoRA ski
 
 During training, each document contributes one rewrite and three article-conditioned QA sequences. During parameter-only evaluation, the model receives a question and the correct document ID, and answers through its trained adapter bank. The article itself is absent from the prompt. The runner does not implement retrieval or automatic rewrite/QA generation.
 
+The separate [PopQA reproduction guide](POPQA.md) covers 300 real benchmark questions using the author's published retrievals and augmentation. That path calls the official training serialization and scoring, and implements exact sums of multiple retrieved Poly document updates. Its protocol differs from this synthetic fixture.
+
+The [completed one-epoch PopQA results](results/popqa_1ep/README.md) show parameter-only F1 of 9.36% for the local P-RAG run and 5.10% for Poly. The paper's 18.85% P-RAG reference remains unreproduced. These real-data results should be read alongside the small synthetic results below.
+
+The [query-triplet rerun](results/popqa_query3_1ep/README.md), with each query's three documents sharing two skills, scores 3.95% parameter-only F1 with 33.32% fewer adaptation parameters than independent P-RAG. It also underperforms the matched baseline. [Run this variant](POPQA.md#query-local-three-document-banks).
+
+The [common-once inference control](results/popqa_common_once/README.md) changes only the pure common-term coefficient in the retrieval merge from three to one. Using identical trained query-bank checkpoints and document routes, it reaches **15.65% parameter-only F1**, compared with **3.95%** for the original Poly sum and **9.36%** for local P-RAG. It uses no additional training or parameters. The paper's 18.85% reference remains unreproduced. [Control formula and command](POPQA.md#common-once-inference-control).
+
+The [same per-bank rule on the original hash10 checkpoints](results/popqa_hash10_common_once/README.md) raises parameter-only F1 from **5.10% to 5.39%**, retaining 90 banks and 180 experts. It can affect only 13 questions because the other 287 retrieve three distinct banks, each contributing its own common update once already. [Run this control](POPQA.md#hash-grouped-10-to-2-control).
+
+The [topic-model interpretation study](results/poly_topic_study/README.md) tests article-only LDA/TF-IDF similarity against bank-local routing geometry, then intervenes on frozen document routes during QA. The primary LDA/route correlation is **−0.003**, with no clear positive association. All ten QA arms are complete, with no clear native-routing advantage over the fixed controls. These tests distinguish the structural analogy with topic mixtures from evidence that experts encode semantic topics. [Protocol and code](POPQA.md#topic-model-interpretation-tests).
+
 ## Install and validate
 
 Run commands from the repository root. The training setup targets Linux with CUDA and a compatible PyTorch installation. Python 3.11 was used for the recorded runs.

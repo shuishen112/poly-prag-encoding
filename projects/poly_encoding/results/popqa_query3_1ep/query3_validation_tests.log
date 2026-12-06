@@ -1,0 +1,148 @@
+test_effective_initialization_and_first_step_gradients_match_shared (test_alignment.CenteredInitializationTests.test_effective_initialization_and_first_step_gradients_match_shared) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_nonzero_residual_allows_router_gradient_after_B_moves (test_alignment.CenteredInitializationTests.test_nonzero_residual_allows_router_gradient_after_B_moves) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_nonzero_shared_B_is_preserved_for_warm_start (test_alignment.CenteredInitializationTests.test_nonzero_shared_B_is_preserved_for_warm_start) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_zero_residual_and_invalid_input_validation (test_alignment.CenteredInitializationTests.test_zero_residual_and_invalid_input_validation) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_checkpoint_roundtrip_and_cleanup (test_common_residual.CommonResidualTests.test_checkpoint_roundtrip_and_cleanup) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_cold_common_gradient_is_unscaled_and_router_learns_after_B_moves (test_common_residual.CommonResidualTests.test_cold_common_gradient_is_unscaled_and_router_learns_after_B_moves) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_common_clipped_adam_is_isolated_from_huge_specialization_gradients (test_common_residual.CommonResidualTests.test_common_clipped_adam_is_isolated_from_huge_specialization_gradients) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_initialization_budget_freezing_and_known_document_routing (test_common_residual.CommonResidualTests.test_initialization_budget_freezing_and_known_document_routing) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_nonuniform_coordinate_forward_and_gradient_match_two_skill_poly (test_common_residual.CommonResidualTests.test_nonuniform_coordinate_forward_and_gradient_match_two_skill_poly) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_duplicate_document_ids_are_rejected (test_data.CaseDataTests.test_duplicate_document_ids_are_rejected) ... ok
+test_empty_answer_references_are_rejected (test_data.CaseDataTests.test_empty_answer_references_are_rejected) ... ok
+test_fixture_has_ten_documents_and_forty_held_out_questions (test_data.CaseDataTests.test_fixture_has_ten_documents_and_forty_held_out_questions) ... ok
+test_question_copied_from_another_documents_training_is_rejected (test_data.CaseDataTests.test_question_copied_from_another_documents_training_is_rejected) ... ok
+test_train_eval_question_overlap_is_rejected (test_data.CaseDataTests.test_train_eval_question_overlap_is_rejected) ... ok
+test_training_exposure_is_balanced_and_eval_questions_do_not_leak (test_data.CaseDataTests.test_training_exposure_is_balanced_and_eval_questions_do_not_leak) ... ok
+test_f1_uses_multiset_token_overlap_and_partial_credit (test_data.QAMetricTests.test_f1_uses_multiset_token_overlap_and_partial_credit) ... ok
+test_normalization_and_best_reference_alias (test_data.QAMetricTests.test_normalization_and_best_reference_alias) ... ok
+test_summary_weights_questions_and_separates_interference (test_data.QAMetricTests.test_summary_weights_questions_and_separates_interference) ... ok
+test_adapter_checkpoint_roundtrip_excludes_backbone (test_poly_backend.PolyBackendTests.test_adapter_checkpoint_roundtrip_excludes_backbone) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_independent_baseline_updates_only_selected_document (test_poly_backend.PolyBackendTests.test_independent_baseline_updates_only_selected_document) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_poly_factor_mixing_differs_from_sum_of_lora_updates (test_poly_backend.PolyBackendTests.test_poly_factor_mixing_differs_from_sum_of_lora_updates) ... ok
+test_two_and_three_module_banks_route_mixed_documents_and_backpropagate (test_poly_backend.PolyBackendTests.test_two_and_three_module_banks_route_mixed_documents_and_backpropagate) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_poly1_matches_shared_forward_gradients_and_clipped_adam_steps (test_poly_equivalence.PolyEquivalenceTests.test_poly1_matches_shared_forward_gradients_and_clipped_adam_steps) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_poly2_and_poly3_contain_shared_with_correct_gradient_and_sgd_scaling (test_poly_equivalence.PolyEquivalenceTests.test_poly2_and_poly3_contain_shared_with_correct_gradient_and_sgd_scaling) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_active_checkpoint_restore_and_retrieved_generation (test_popqa_alignment.PopQAAlignmentTests.test_active_checkpoint_restore_and_retrieved_generation) ... /workspace/poly-prag-case-20261130/.venv-popqa/lib/python3.11/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_builder_pins_highest_precision_after_mttl_imports (test_popqa_alignment.PopQAAlignmentTests.test_builder_pins_highest_precision_after_mttl_imports) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_cold_initial_factors_logits_and_loss_match_peft (test_popqa_alignment.PopQAAlignmentTests.test_cold_initial_factors_logits_and_loss_match_peft) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_frozen_specialization_matches_peft_adamw_steps_and_moments (test_popqa_alignment.PopQAAlignmentTests.test_frozen_specialization_matches_peft_adamw_steps_and_moments) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_cli_writes_all_cases_and_checks_poly_aggregate (test_popqa_compare.PopQAComparisonTests.test_cli_writes_all_cases_and_checks_poly_aggregate) ... ok
+test_exact_identical_predictions_have_zero_difference_and_interval (test_popqa_compare.PopQAComparisonTests.test_exact_identical_predictions_have_zero_difference_and_interval) ... ok
+test_invalid_scores_are_rejected (test_popqa_compare.PopQAComparisonTests.test_invalid_scores_are_rejected) ... ok
+test_negative_difference_is_reported_as_lower (test_popqa_compare.PopQAComparisonTests.test_negative_difference_is_reported_as_lower) ... ok
+test_positive_mean_with_uncertain_interval_does_not_claim_clear_improvement (test_popqa_compare.PopQAComparisonTests.test_positive_mean_with_uncertain_interval_does_not_claim_clear_improvement) ... ok
+test_question_alias_order_and_index_mismatch_are_rejected (test_popqa_compare.PopQAComparisonTests.test_question_alias_order_and_index_mismatch_are_rejected) ... ok
+test_uniform_positive_difference_and_exact_mcnemar (test_popqa_compare.PopQAComparisonTests.test_uniform_positive_difference_and_exact_mcnemar) ... ok
+test_failed_private_imports_are_cleaned_up (test_popqa_data.OfficialImportTests.test_failed_private_imports_are_cleaned_up) ... ok
+test_official_lazy_imports_use_private_siblings_and_preserve_globals (test_popqa_data.OfficialImportTests.test_official_lazy_imports_use_private_siblings_and_preserve_globals) ... ok
+test_duplicate_text_occurrences_and_distinct_augments_are_retained (test_popqa_data.PopQADataTests.test_duplicate_text_occurrences_and_distinct_augments_are_retained) ... ok
+test_grouping_ignores_held_out_qa_and_is_input_order_independent (test_popqa_data.PopQADataTests.test_grouping_ignores_held_out_qa_and_is_input_order_independent) ... ok
+test_load_preserves_empty_generated_answer_and_optional_sample (test_popqa_data.PopQADataTests.test_load_preserves_empty_generated_answer_and_optional_sample) ... ok
+test_manifest_separates_source_hash_from_training_group_hash (test_popqa_data.PopQADataTests.test_manifest_separates_source_hash_from_training_group_hash) ... ok
+test_mismatched_cached_passage_is_rejected (test_popqa_data.PopQADataTests.test_mismatched_cached_passage_is_rejected) ... ok
+test_exception_restores_exact_original_class_method (test_popqa_evaluate.PopQAEvaluateCompatibilityTests.test_exception_restores_exact_original_class_method) ... ok
+test_invalid_positional_arguments_are_rejected_before_model_execution (test_popqa_evaluate.PopQAEvaluateCompatibilityTests.test_invalid_positional_arguments_are_rejected_before_model_execution) ... ok
+test_positional_and_native_keyword_generate_identical_tokens (test_popqa_evaluate.PopQAEvaluateCompatibilityTests.test_positional_and_native_keyword_generate_identical_tokens) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_incomplete_duplicate_or_wrong_size_inputs_are_rejected (test_popqa_query_banks.QueryBankGroupingTests.test_incomplete_duplicate_or_wrong_size_inputs_are_rejected) ... ok
+test_manifest_tracks_triplet_membership_without_using_held_out_labels (test_popqa_query_banks.QueryBankGroupingTests.test_manifest_tracks_triplet_membership_without_using_held_out_labels) ... ok
+test_repeated_passages_remain_separate_occurrences (test_popqa_query_banks.QueryBankGroupingTests.test_repeated_passages_remain_separate_occurrences) ... ok
+test_triplets_preserve_previous_relative_hash_order_without_cross_query_docs (test_popqa_query_banks.QueryBankGroupingTests.test_triplets_preserve_previous_relative_hash_order_without_cross_query_docs) ... ok
+test_configuration_changes_only_grouping_and_records_new_source_hashes (test_popqa_query_banks.QueryBankProtocolTests.test_configuration_changes_only_grouping_and_records_new_source_hashes) ... ok
+test_context_patches_lazy_import_sources_and_restores_after_exception (test_popqa_query_banks.QueryBankProtocolTests.test_context_patches_lazy_import_sources_and_restores_after_exception) ... ok
+test_added_or_missing_training_settings_are_not_silently_ignored (test_popqa_query_validate.QueryBankConfigurationChecks.test_added_or_missing_training_settings_are_not_silently_ignored) ... ok
+test_changed_or_removed_legacy_sources_fail (test_popqa_query_validate.QueryBankConfigurationChecks.test_changed_or_removed_legacy_sources_fail) ... ok
+test_only_grouping_and_extra_recorded_sources_may_change (test_popqa_query_validate.QueryBankConfigurationChecks.test_only_grouping_and_extra_recorded_sources_may_change) ... ok
+test_cross_query_mix_fails_even_with_complete_coverage (test_popqa_query_validate.QueryTripletIdentityChecks.test_cross_query_mix_fails_even_with_complete_coverage) ... ok
+test_duplicate_occurrences_or_missing_passage_positions_fail (test_popqa_query_validate.QueryTripletIdentityChecks.test_duplicate_occurrences_or_missing_passage_positions_fail) ... ok
+test_retrieval_position_sort_is_detected_as_changed_training_order (test_popqa_query_validate.QueryTripletIdentityChecks.test_retrieval_position_sort_is_detected_as_changed_training_order) ... ok
+test_valid_triplets_preserve_previous_relative_hash_order (test_popqa_query_validate.QueryTripletIdentityChecks.test_valid_triplets_preserve_previous_relative_hash_order) ... ok
+test_fallback_row_does_not_inflate_routing_variation_or_saturation (test_popqa_validate.PopQARouterValidationTests.test_fallback_row_does_not_inflate_routing_variation_or_saturation) ... ok
+test_nonfinite_adaptation_is_a_clear_failure (test_popqa_validate.PopQARouterValidationTests.test_nonfinite_adaptation_is_a_clear_failure) ... ok
+test_incomplete_checkpoint_inventory_is_an_explicit_failure (test_popqa_validate.PopQAValidationTests.test_incomplete_checkpoint_inventory_is_an_explicit_failure) ... ok
+test_nonpadding_hash_keeps_real_zero_ids_and_applies_truncation (test_popqa_validate.PopQAValidationTests.test_nonpadding_hash_keeps_real_zero_ids_and_applies_truncation) ... ok
+test_safetensors_inventory_counts_header_shapes_and_payload_separately (test_popqa_validate.PopQAValidationTests.test_safetensors_inventory_counts_header_shapes_and_payload_separately) ... ok
+test_chat_generation_begins_assistant_turn_and_omits_article_without_context (test_prompt_format.PromptFormatTests.test_chat_generation_begins_assistant_turn_and_omits_article_without_context) ... ok
+test_chat_training_preserves_full_user_assistant_sequence_and_template_ending (test_prompt_format.PromptFormatTests.test_chat_training_preserves_full_user_assistant_sequence_and_template_ending) ... ok
+test_plain_mode_remains_available_and_missing_chat_template_fails (test_prompt_format.PromptFormatTests.test_plain_mode_remains_available_and_missing_chat_template_fails) ... ok
+test_cpu_checkpoint_restores_router_to_cuda_backbone (test_restore_device.RestoreDeviceTests.test_cpu_checkpoint_restores_router_to_cuda_backbone) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_real_poly_single_document_matches_native_forward (test_retrieved_poly.RetrievedPolyBackendTests.test_real_poly_single_document_matches_native_forward) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+test_cross_bank_sum_and_snapshot_independence (test_retrieved_poly.RetrievedPolyContextTests.test_cross_bank_sum_and_snapshot_independence) ... ok
+test_exception_restores_methods_and_prior_instance_override (test_retrieved_poly.RetrievedPolyContextTests.test_exception_restores_methods_and_prior_instance_override) ... ok
+test_validation_and_nesting_do_not_leave_a_partial_context (test_retrieved_poly.RetrievedPolyContextTests.test_validation_and_nesting_do_not_leave_a_partial_context) ... ok
+test_opposite_routes_retain_residual_squared_term (test_retrieved_poly.RetrievedPolyMathTests.test_opposite_routes_retain_residual_squared_term) ... ok
+test_reject_invalid_shapes_and_routes (test_retrieved_poly.RetrievedPolyMathTests.test_reject_invalid_shapes_and_routes) ... ok
+test_repeated_routes_preserve_count_and_original_lora_scale (test_retrieved_poly.RetrievedPolyMathTests.test_repeated_routes_preserve_count_and_original_lora_scale) ... ok
+test_sum_and_gradients_match_explicit_document_updates (test_retrieved_poly.RetrievedPolyMathTests.test_sum_and_gradients_match_explicit_document_updates) ... ok
+test_one_shared_lora_has_no_trainable_router_and_ignores_document_id (test_shared.SharedAdapterTests.test_one_shared_lora_has_no_trainable_router_and_ignores_document_id) ... You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+You are initializing a model directly from a model object. The same object module will need to be used for re-loading.
+ok
+
+----------------------------------------------------------------------
+Ran 76 tests in 7.840s
+
+OK
+{
+  "n": 2,
+  "official": {
+    "em": 0.5,
+    "f1": 0.5
+  },
+  "poly": {
+    "em": 1.0,
+    "f1": 1.0
+  },
+  "f1_difference_pp": 50.0,
+  "output_dir": "/tmp/tmp7xvra06e/report"
+}

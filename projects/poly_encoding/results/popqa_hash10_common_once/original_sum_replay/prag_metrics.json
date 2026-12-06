@@ -1,0 +1,13 @@
+{
+  "em": 0.02,
+  "f1": 0.05104761904761905,
+  "prec": 0.0417008547008547,
+  "recall": 0.08333333333333333,
+  "n": 300,
+  "method": "prag",
+  "bank_count": 90,
+  "trainable_parameters": 317565360,
+  "checkpoint_bytes": 1282555170,
+  "elapsed_seconds": 160.8258814299479,
+  "protocol_sha256": "5f30479abd3c0d47fcf72a4af50d16871b2b02815cb203f1d7a81054c2c2b828"
+}

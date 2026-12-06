@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "all_original_checkpoint_and_metadata_hashes_unchanged": true,
+  "original_sum_replay_exact": true,
+  "distinct_bank_predictions_unchanged": true,
+  "replayed_primary_questions": 300,
+  "training_steps_added": 0,
+  "elapsed_seconds": 514.8816309759859
+}

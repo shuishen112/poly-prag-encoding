@@ -1,0 +1,59 @@
+{
+  "scope": "Parameter-only PopQA, 300 queries per arm; all prespecified arms shown separately",
+  "panels": {
+    "hash10": [
+      {
+        "arm": "native",
+        "em_percent": 2.0,
+        "f1_percent": 5.39047619047619
+      },
+      {
+        "arm": "common_only",
+        "em_percent": 2.3333333333333335,
+        "f1_percent": 5.348274532485058
+      },
+      {
+        "arm": "shuffle_17",
+        "em_percent": 2.0,
+        "f1_percent": 5.693007577218104
+      },
+      {
+        "arm": "shuffle_29",
+        "em_percent": 2.0,
+        "f1_percent": 6.315103415103415
+      },
+      {
+        "arm": "shuffle_43",
+        "em_percent": 2.3333333333333335,
+        "f1_percent": 5.88911273911274
+      },
+      {
+        "arm": "topic_near",
+        "em_percent": 2.3333333333333335,
+        "f1_percent": 6.0624686716791985
+      },
+      {
+        "arm": "topic_far",
+        "em_percent": 2.0,
+        "f1_percent": 5.690394790394791
+      }
+    ],
+    "query3": [
+      {
+        "arm": "native",
+        "em_percent": 10.333333333333334,
+        "f1_percent": 15.651012223071048
+      },
+      {
+        "arm": "common_only",
+        "em_percent": 9.666666666666666,
+        "f1_percent": 15.869398466457286
+      },
+      {
+        "arm": "bank_mean",
+        "em_percent": 10.333333333333334,
+        "f1_percent": 15.517678889737715
+      }
+    ]
+  }
+}

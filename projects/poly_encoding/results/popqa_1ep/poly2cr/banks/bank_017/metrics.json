@@ -1,0 +1,26 @@
+{
+  "bank": "bank_017",
+  "documents": [
+    "q0247_p0",
+    "q0099_p0",
+    "q0178_p2",
+    "q0127_p1",
+    "q0221_p0",
+    "q0191_p1",
+    "q0208_p2",
+    "q0086_p1",
+    "q0067_p0",
+    "q0003_p0"
+  ],
+  "epochs": 1,
+  "rows_per_epoch": 50,
+  "nonpadding_tokens_per_epoch": 9670,
+  "padded_tokens_per_epoch": 150000,
+  "optimizer_steps": 50,
+  "mean_epoch_losses": [
+    1.508663821220398
+  ],
+  "trainable_parameters": 3528504,
+  "checkpoint_bytes": 14250613,
+  "elapsed_seconds": 53.850970179075375
+}

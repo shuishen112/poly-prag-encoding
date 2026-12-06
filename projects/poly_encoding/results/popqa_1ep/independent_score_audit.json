@@ -1,0 +1,136 @@
+{
+  "passed": true,
+  "scope": "Independent standard-library audit of saved primary prag outputs; no training, model loading, SSH, or inference replay.",
+  "pairing": {
+    "questions": 300,
+    "ordered_test_ids_0_to_299": true,
+    "identical_question_text": true,
+    "identical_ordered_answer_aliases": true,
+    "errors": []
+  },
+  "independent_rescoring": {
+    "source_file": "/Users/wzm289/Documents/Codex/2026-11-30/https-github-com-shuishen112-poly-prag/work/prag_popqa/official/src/utils.py",
+    "source_url": "https://github.com/oneal2000/PRAG/blob/43d7e143383040cbe16f800cd2139575f154184b/src/utils.py",
+    "source_sha256": "93eb3ff0082ca42e5e61465ede326f41bf41b6957453ddcf7f759e96253421e9",
+    "source_hash_matches_both_runs": true,
+    "executed_ast_nodes": [
+      "BaseDataset",
+      "evaluate"
+    ],
+    "dependency_note": "Only the author score class/function was extracted by AST; np.max was supplied as standard-library builtins.max. No alternate answer scorer was implemented.",
+    "with_cot": false,
+    "generations_rescored": 600,
+    "fields_checked": [
+      "eval_predict",
+      "em",
+      "f1",
+      "prec",
+      "recall"
+    ],
+    "discrepancies": [],
+    "discrepancy_count": 0
+  },
+  "metrics": {
+    "official": {
+      "em": 0.05,
+      "f1": 0.09357323232323234,
+      "prec": 0.08126699226699227,
+      "recall": 0.16666666666666666
+    },
+    "poly": {
+      "em": 0.02,
+      "f1": 0.05104761904761905,
+      "prec": 0.0417008547008547,
+      "recall": 0.08333333333333333
+    }
+  },
+  "paired_differences_poly_minus_official": {
+    "em": {
+      "mean": -0.03,
+      "percentage_points": -3.0,
+      "paired_bootstrap_95_ci": [
+        -0.056666666666666664,
+        -0.006666666666666667
+      ],
+      "paired_bootstrap_95_ci_percentage_points": [
+        -5.666666666666666,
+        -0.6666666666666667
+      ]
+    },
+    "f1": {
+      "mean": -0.04252561327561327,
+      "percentage_points": -4.252561327561327,
+      "paired_bootstrap_95_ci": [
+        -0.07373680555555556,
+        -0.012135732323232338
+      ],
+      "paired_bootstrap_95_ci_percentage_points": [
+        -7.3736805555555565,
+        -1.2135732323232338
+      ]
+    }
+  },
+  "bootstrap": {
+    "samples": 10000,
+    "seed": 42,
+    "unit": "question pair",
+    "method": "Independent index-list resampling implementation; 95% percentile interval with linear interpolation",
+    "matches_saved_comparison": true,
+    "absolute_numeric_tolerance": 1e-14,
+    "caveat": "Does not measure training-seed variability or correct for dependence from shared passages/banks."
+  },
+  "exact_match_disagreements": {
+    "both_correct": 3,
+    "poly_only_correct": 3,
+    "official_only_correct": 12,
+    "both_incorrect": 282,
+    "exact_mcnemar_two_sided_p": 0.03515625
+  },
+  "storage_arithmetic": {
+    "baseline_parameters": 1586995200,
+    "poly_parameters": 317565360,
+    "parameter_reduction_fraction": 0.7998951981707317,
+    "baseline_recorded_checkpoint_bytes": 6367955400,
+    "poly_recorded_checkpoint_bytes": 1282555170,
+    "checkpoint_byte_reduction_fraction": 0.7985923126911347,
+    "scope": "Parameter/count and recorded byte arithmetic independently recomputed; remote checkpoint files were not remeasured by this audit."
+  },
+  "paper_gap": {
+    "paper_v1_qwen_popqa_prag_f1": 0.1885,
+    "official_minus_paper_f1_percentage_points": -9.492676767676766,
+    "poly_minus_paper_f1_percentage_points": -13.745238095238093,
+    "conclusion": "The published 18.85% F1 has not been reproduced. Local Poly is lower than the local author-code baseline in this run.",
+    "cause_assessment": "No cause of the gap to the paper has been established. Runtime/hardware and the v1 one-epoch versus current upstream two-epoch distinction are recorded differences, not experimentally demonstrated explanations."
+  },
+  "alignment_audit_passed": true,
+  "input_files": {
+    "official_predictions": {
+      "path": "projects/poly_encoding/results/popqa_1ep/official/prag/predict.json",
+      "sha256": "d973765aaa12e5c66b818279a21013e3229efb2fd227b0e601f705d71c7f75cf"
+    },
+    "poly_predictions": {
+      "path": "projects/poly_encoding/results/popqa_1ep/poly2cr/prag_predictions.json",
+      "sha256": "9197f3920a01dd5570dbe18138721ab227257625ce91a9ac155223c5f9a9c919"
+    },
+    "comparison": {
+      "path": "projects/poly_encoding/results/popqa_1ep/comparison_prag/comparison.json",
+      "sha256": "17c148d3c665a8b3fec529af2172b51510cc6fb609dad1f4643cb77706d789e8"
+    },
+    "poly_metrics": {
+      "path": "projects/poly_encoding/results/popqa_1ep/poly2cr/prag_metrics.json",
+      "sha256": "4f6f99c8be6ce9e0bc556923151035fffe776a03475d405e67873fa116c506d5"
+    },
+    "poly_config": {
+      "path": "projects/poly_encoding/results/popqa_1ep/poly2cr/config.json",
+      "sha256": "16b49365be98ae8172687fdb272436b7769edecc107177d6b01d9858a5b9e71e"
+    },
+    "official_provenance": {
+      "path": "projects/poly_encoding/results/popqa_1ep/official/provenance/provenance.json",
+      "sha256": "3f5213ca54bdb67657cca6c437544ba6f0f9377c73d5fd29aa52f1b16923379b"
+    },
+    "alignment_audit": {
+      "path": "projects/poly_encoding/results/popqa_1ep/alignment_audit.json",
+      "sha256": "cf32ae353bd2b9d9f7f19102a42288100134e568a6de22956460ed5e70f6d7e5"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "created_utc": "2026-12-04T22:26:24.728354+00:00",
+  "primary": {
+    "run": "hash10",
+    "reference": "article_lda_k8_seed42",
+    "geometry": "route",
+    "mask": "no_exact_duplicates",
+    "alternative": "positive association"
+  },
+  "secondary": [
+    "query3",
+    "update geometry",
+    "TF-IDF",
+    "article LDA K4/K12 and K8 seed43",
+    "all pairs",
+    "TF-IDF cosine >0.8 removed",
+    "actual training text references",
+    "training-order/token nuisances"
+  ],
+  "statistic": "Equal-bank mean Spearman(text similarity, negative mean squared route/update distance); rank after applying each fixed text mask",
+  "constant_rule": "Fewer than3 pairs or a constant text/geometry vector contributes correlation0; all banks retained",
+  "null": "Independently permute complete document rows within each bank; same permutations across references/geometries/masks",
+  "permutations": 1999,
+  "bootstrap_replicates": 10000,
+  "seed": 42,
+  "rng": "NumPy default_rng seeded by first128 bits(big-endian) of SHA256(compact JSON [seed,stream labels]); labels [permutation,run,bank] or [bootstrap,run]",
+  "bootstrap": "Resample banks with replacement; equal bank weighting; percentile95% CI with NumPy linear quantiles",
+  "one_sided_p": "(1+count(null>=observed))/(1+permutations); primary unadjusted; all other comparisons sensitivity/descriptive",
+  "vectorizer": {
+    "stop_words": "english",
+    "min_df": 3,
+    "max_df": 0.9,
+    "max_features": 5000,
+    "token_pattern": "(?u)\\b[^\\W\\d_]{3,}\\b"
+  },
+  "lda": {
+    "learning_method": "batch",
+    "max_iter": 50
+  },
+  "semantic_similarity": "Cosine of sqrt(theta), i.e. Bhattacharyya coefficient; TF-IDF cosine as lexical reference",
+  "functional_geometry": "Original scale16 squared times mean across adapted modules of Frobenius squared update differences; pure common term cancels",
+  "donors": "Primary article LDA only; per-bank minimum/maximum total Hellinger distance bijective assignment with diagonal forbidden; fixed before QA outcomes",
+  "include_training_text": true,
+  "inputs": {
+    "routes_sha256": "abc659f072e174f55d691a08f26548a02f4afa9247a4d1f31047d2892c57d5a6",
+    "documents_sha256": "9c3395d2b8510e1b83a3b710d7719d54366151dc8d16a2ac8d83f0054d9dd8fe",
+    "analysis_source_sha256": "b950da94071e429b36854f5cabab90e7147789840c1a1ce6ce53513d87c641c7"
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  }
+}

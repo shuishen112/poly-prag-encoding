@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checkpoint_and_training_metadata_unchanged": true,
+  "original_route_snapshots_unchanged": true,
+  "native_replay_exact": true,
+  "native_reused_from_this_study": true,
+  "questions_per_arm": 300,
+  "arms_completed": [
+    "native",
+    "common_only",
+    "shuffle_17",
+    "shuffle_29",
+    "shuffle_43",
+    "topic_near",
+    "topic_far"
+  ],
+  "training_steps_added": 0,
+  "elapsed_seconds": 963.5147614511661
+}
