@@ -1,0 +1,244 @@
+{
+  "title": "Parametric Retrieval-Augmented Generation using Latent Routing of LoRA Adapters",
+  "main_slide_count": 13,
+  "backup_slide_count": 2,
+  "main_duration_seconds": 900,
+  "sources": {
+    "repo": "https://github.com/shuishen112/poly-prag-encoding",
+    "paper": "https://arxiv.org/abs/2501.15915v1",
+    "lda": "https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf",
+    "protocol": "https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/POPQA.md",
+    "old": "https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_1ep/README.md",
+    "query": "https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_query3_1ep/README.md",
+    "once": "https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_common_once/README.md",
+    "hash": "https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_hash10_common_once/README.md",
+    "topic": "https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/poly_topic_study/README.md",
+    "method": "https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/common_residual.py"
+  },
+  "ablation": {
+    "hash10": {
+      "native": {
+        "f1": 0.0539047619047619,
+        "em": 0.02
+      },
+      "common_only": {
+        "f1": 0.053482745324850596,
+        "em": 0.023333333333333334
+      },
+      "shuffle_17": {
+        "f1": 0.05693007577218103,
+        "em": 0.02
+      },
+      "shuffle_29": {
+        "f1": 0.06315103415103415,
+        "em": 0.02
+      },
+      "shuffle_43": {
+        "f1": 0.05889112739112739,
+        "em": 0.023333333333333334
+      },
+      "topic_near": {
+        "f1": 0.060624686716791984,
+        "em": 0.023333333333333334
+      },
+      "topic_far": {
+        "f1": 0.056903947903947906,
+        "em": 0.02
+      }
+    },
+    "query3": {
+      "native": {
+        "f1": 0.15651012223071048,
+        "em": 0.10333333333333333
+      },
+      "common_only": {
+        "f1": 0.1586939846645729,
+        "em": 0.09666666666666666
+      },
+      "bank_mean": {
+        "f1": 0.15517678889737715,
+        "em": 0.10333333333333333
+      }
+    }
+  },
+  "all_arms": [
+    [
+      "hash10",
+      "native",
+      "5.39%",
+      "Reference"
+    ],
+    [
+      "hash10",
+      "common_only",
+      "5.35%",
+      "-0.04 [-0.98, +0.91]"
+    ],
+    [
+      "hash10",
+      "shuffle_17",
+      "5.69%",
+      "+0.30 [-0.92, +1.58]"
+    ],
+    [
+      "hash10",
+      "shuffle_29",
+      "6.32%",
+      "+0.92 [-0.25, +2.25]"
+    ],
+    [
+      "hash10",
+      "shuffle_43",
+      "5.89%",
+      "+0.50 [-0.35, +1.40]"
+    ],
+    [
+      "hash10",
+      "topic_near",
+      "6.06%",
+      "+0.67 [-0.74, +2.15]"
+    ],
+    [
+      "hash10",
+      "topic_far",
+      "5.69%",
+      "+0.30 [-0.93, +1.50]"
+    ],
+    [
+      "query3",
+      "native",
+      "15.65%",
+      "Reference"
+    ],
+    [
+      "query3",
+      "common_only",
+      "15.87%",
+      "+0.22 [-1.73, +2.18]"
+    ],
+    [
+      "query3",
+      "bank_mean",
+      "15.52%",
+      "-0.13 [-1.13, +0.87]"
+    ]
+  ],
+  "full_results": [
+    [
+      "Independent P-RAG",
+      "900 LoRAs",
+      "9.36%"
+    ],
+    [
+      "Hash-grouped Poly-PRAG",
+      "180 experts",
+      "5.39%"
+    ],
+    [
+      "Poly-PRAG",
+      "600 experts",
+      "15.65%"
+    ]
+  ],
+  "final_comparison": {
+    "categories": [
+      "Local P-RAG",
+      "Poly-PRAG"
+    ],
+    "f1": [
+      0.09357323232323234,
+      0.15651012223071048
+    ]
+  },
+  "case_study": {
+    "evaluation": "parameter-only",
+    "checkpoint_layout": "Poly-PRAG: 300 retrieval-grouped banks, two latent experts per bank",
+    "cases": [
+      {
+        "test_id": 6,
+        "question": "What is Scooter Braun's occupation?",
+        "accepted_answers": [
+          "talent manager",
+          "artist manager",
+          "band manager",
+          "music manager",
+          "musician manager",
+          "manager",
+          "pop entrepreneur"
+        ],
+        "reference_answer": "talent manager",
+        "retrieval": [
+          [
+            "bank_006",
+            "q0006_p0"
+          ],
+          [
+            "bank_006",
+            "q0006_p1"
+          ],
+          [
+            "bank_006",
+            "q0006_p2"
+          ]
+        ],
+        "baseline": {
+          "text": "CEO of Roc Nation.",
+          "em": 0,
+          "f1": 0.0
+        },
+        "poly": {
+          "text": "talent manager.",
+          "em": 1,
+          "f1": 1.0
+        },
+        "encoding_evidence_summary": "Two cached passages explicitly describe Braun as a talent manager."
+      },
+      {
+        "test_id": 130,
+        "question": "What is Malcolm David Kelley's occupation?",
+        "accepted_answers": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "reference_answer": "actor",
+        "retrieval": [
+          [
+            "bank_130",
+            "q0130_p0"
+          ],
+          [
+            "bank_130",
+            "q0130_p1"
+          ],
+          [
+            "bank_130",
+            "q0130_p2"
+          ]
+        ],
+        "baseline": {
+          "text": "actor",
+          "em": 1,
+          "f1": 1.0
+        },
+        "poly": {
+          "text": "author.",
+          "em": 0,
+          "f1": 0.0
+        },
+        "encoding_evidence_summary": "Two passages support actor. A third concerns a different David Kelley."
+      }
+    ],
+    "matched_set_em_outcomes": {
+      "poly_only": 25,
+      "prag_only": 9,
+      "both": 6,
+      "neither": 260
+    },
+    "n_questions": 300,
+    "cache_sha256": "9c2960e46bafef08bb8f60ce38f297e935c2ed7fe137fb1f24097a07a7e04dd8",
+    "source": "https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_common_once/case_comparison.json",
+    "caveat": "Cached passages were used for encoding and were absent from the inference prompt. Selected examples do not establish a routing mechanism."
+  }
+}

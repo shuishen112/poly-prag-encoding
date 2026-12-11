@@ -1,0 +1,219 @@
+PARAMETRIC RETRIEVAL-AUGMENTED GENERATION USING LATENT ROUTING OF LORA ADAPTERS
+Poly-PRAG: English presentation draft
+13 main slides, 15 minutes excluding Q&A, plus 2 backup slides
+
+SLIDE 1: Parametric Retrieval-Augmented Generation using Latent Routing of LoRA Adapters
+0:00 to 0:30
+
+SPEAKER SCRIPT
+Today I will present our work, Parametric Retrieval-Augmented Generation using Latent Routing of LoRA Adapters, or Poly-PRAG. I will begin with why we move document knowledge from the context window into LoRA parameters, then introduce shared encoding and our local PopQA comparisons.
+
+SOURCES
+Paper title, author order, affiliation numbers, and dagger marks: title-page image supplied by the presenter.
+https://github.com/shuishen112/poly-prag-encoding
+https://www.hh.se/english.html
+https://www.rit.edu/brandportal/logos
+https://www.clemson.edu/brand/logo/level-one.html
+https://www.umontreal.ca/
+
+
+SLIDE 2: Why move retrieved knowledge into LoRA?
+0:30 to 1:50
+
+SPEAKER SCRIPT
+Traditional context RAG first retrieves passages and appends them to the question. The language model then processes those passages as part of its input whenever it answers a query. Longer or repeated retrieved context adds online document processing.
+
+The LoRA-based PRAG setting moves document encoding offline. It trains a representation ahead of time, then retrieves and activates the relevant adapter at query time. The parameter-only path uses a short question prompt rather than the retrieved article text.
+
+The aim is to reduce query-time context processing by reusing encoded knowledge. That trades additional offline training and adapter management for potentially lower online cost. We do not measure inference speed in this local case study.
+
+SOURCES
+Motivation and one-to-one encoding limitations: manuscript abstract image supplied by the presenter.
+https://arxiv.org/abs/2501.15915v1
+
+
+SLIDE 3: One LoRA per document has two bottlenecks
+1:50 to 3:20
+
+SPEAKER SCRIPT
+PRAG changes where external knowledge enters the model, but the one-to-one allocation creates another scaling issue. A dedicated adapter for every document means a growing adapter collection and more document-specific encoding work as the corpus grows. Storage persists even when only a few adapters are retrieved for one query.
+
+The second issue is potential redundancy. Related documents can contain shared knowledge, yet separate adapters may encode that information repeatedly. The repeated purple motif is a conceptual illustration, not evidence that their matrices are identical.
+
+These are the two limitations identified in our abstract. If documents share knowledge, can they also share the parameters that encode it?
+
+SOURCES
+Motivation and one-to-one encoding limitations: manuscript abstract image supplied by the presenter.
+https://arxiv.org/abs/2501.15915v1
+
+
+SLIDE 4: Poly-PRAG shares a small adapter bank
+3:20 to 4:25
+
+SPEAKER SCRIPT
+Poly-PRAG keeps document-specific selection while sharing the low-rank factors. Within a bank, we train a small number of latent skills. Each document learns a route over those skills, so different documents can form different combinations of the same factors.
+
+For example, ten documents can share two skills within a bank. The collection then contains fewer factor sets, together with document routes. The approach aims to reuse shared knowledge and reduce redundancy. It can also create interference, so sharing alone does not guarantee improved question answering.
+
+We now need to define how a document route combines the factors and how retrieved document updates compose at inference.
+
+SOURCES
+https://arxiv.org/abs/2501.15915v1
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/common_residual.py
+
+
+SLIDE 5: Poly mixes factors before multiplication
+4:25 to 5:45
+
+SPEAKER SCRIPT
+Here is the Poly operation. For a document, we first take a weighted combination of the A factors. We independently combine the B factors using the same weights. We then multiply those two combined factors to obtain the LoRA update.
+
+This order introduces cross terms between skills. A weighted sum of complete LoRA updates would give a different matrix. The distinction becomes important when we retrieve several documents and combine their updates.
+
+In this implementation, the router looks up a learned route using the document occurrence ID. Each adapted module has its own route, so a document has a vector of routing coordinates across the model. The router does not infer weights from the text of an unseen document. All following results concern document occurrences represented in the trained banks.
+
+Offline encoding jointly optimizes the shared factors and the document routes on document-derived training examples. All displayed update equations omit the same fixed LoRA scale, alpha divided by rank, which equals sixteen.
+
+SOURCES
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/common_residual.py
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/POPQA.md
+
+
+SLIDE 6: Separate common capacity from specialization
+5:45 to 6:55
+
+SPEAKER SCRIPT
+With two normalized skill weights, define q as w zero minus w one. We write each A factor as A common plus q times D A, with the corresponding form for B. Each adapted module has its own q.
+
+Multiplication gives three contributions. C is the common update. X contains the two products mixing common and residual factors. Y is the residual-factor product. The document update is therefore C plus q X plus q squared Y, omitting the fixed scale sixteen.
+
+At q equal to zero, the document uses the trained common update. Changing q affects both the cross term and the squared residual.
+
+SOURCES
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/common_residual.py
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_common_once/README.md
+
+
+SLIDE 7: Retrieval-time composition
+6:55 to 8:05
+
+SPEAKER SCRIPT
+We now compose the retrieved document routes into a bank update. In the Poly-PRAG layout, the three retrieved occurrences belong to one bank, so they share its common and residual factors.
+
+We include the bank's common update C once. The document-specific contributions enter through two moments: s one is the sum of q, and s two is the sum of q squared. These multiply the cross term X and the squared-residual term Y. The fixed LoRA scale remains sixteen.
+
+For retrieval spanning several banks, we apply this rule inside each participating bank, then add the bank updates. Each bank has its own factors and contributes its own common update. This defines the final inference-time composition used in the following evaluation.
+
+SOURCES
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_common_once/README.md
+
+
+SLIDE 8: A matched local PopQA case study
+8:05 to 9:05
+
+SPEAKER SCRIPT
+This local case study uses three hundred cached PopQA occupation questions with three retrieved passage occurrences each. That gives nine hundred occurrences and eight hundred ninety-one unique texts.
+
+We use Qwen2.5-1.5B-Instruct, rank two, alpha thirty-two, one epoch, and seed forty-two. The methods share retrievals, augmentation, prompts, scoring, precision, and forty-five hundred updates.
+
+Independent P-RAG has nine hundred adapters. Hash-grouped Poly-PRAG has ninety banks and one hundred eighty experts. Poly-PRAG has three hundred banks and six hundred experts, built from fixed retrieved triples. Bank membership and total adaptation capacity change together.
+
+SOURCES
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/POPQA.md
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_1ep/README.md
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_query3_1ep/README.md
+
+
+SLIDE 9: Poly-PRAG improves local parameter-only QA
+9:05 to 10:50
+
+SPEAKER SCRIPT
+The final Poly-PRAG system reaches fifteen point six five F1 in parameter-only evaluation, compared with nine point three six for the matched local P-RAG baseline. The observed difference is six point two nine percentage points. A paired question bootstrap gives a ninety-five percent interval from two point four nine to ten point one six points.
+
+The Poly adapter collection uses about one point zero five eight billion adaptation parameters, compared with one point five eight seven billion for independent P-RAG. That is thirty-three point three two percent fewer, including routers and excluding the frozen backbone.
+
+These results concern one training seed and three hundred cached occupation questions. The interval measures question resampling uncertainty. Poly-PRAG banks use fixed cached retrieval triples, so arbitrary future-query serving remains untested. The published P-RAG reference is eighteen point eight five F1, which our local baseline did not reproduce. The comparison therefore supports an improvement over the matched local baseline. We make no inference-speed claim.
+
+SOURCES
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_common_once/README.md
+
+
+SLIDE 10: Case study: improvements and remaining errors
+10:50 to 12:25
+
+SPEAKER SCRIPT
+These are recorded outputs from the same checkpoints and questions used in the aggregate comparison. For Scooter Braun's occupation, the dataset accepts talent manager. P-RAG generates CEO of Roc Nation, while Poly generates talent manager. The three cached passages belong to bank zero zero six, which contains two latent experts. Two of those passages explicitly support the reference occupation.
+
+The second example shows a remaining failure. For Malcolm David Kelley, the reference is actor. P-RAG answers actor, while Poly answers author. The cached set includes a passage about another David Kelley, but this example does not establish what caused the error.
+
+These passages were used for encoding and were not included in the inference prompt. Across all three hundred questions, twenty-five are exact matches for Poly only and nine for P-RAG only. The selected examples illustrate instance-level differences without proving that routing caused either outcome.
+
+SOURCES
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_common_once/case_comparison.json
+Cached encoding data SHA256: 9c2960e46bafef08bb8f60ce38f297e935c2ed7fe137fb1f24097a07a7e04dd8
+
+
+SLIDE 11: Testing the LDA analogy
+12:25 to 13:15
+
+SPEAKER SCRIPT
+The abstract motivates sharing more general knowledge across documents. That suggests a structural analogy with topic mixtures.
+
+LDA mixes word distributions. Poly mixes low-rank parameter factors through document routes, with independent coordinates in each bank. This resemblance is a hypothesis about the representation, rather than evidence of semantic experts.
+
+Here we ask whether similar document content corresponds to similar routes. The following slide reports that content-similarity probe. Broader tests of how routing contributes across datasets and training seeds are future validation.
+
+SOURCES
+https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/poly_topic_study/README.md
+
+
+SLIDE 12: We found no clear LDA alignment
+13:15 to 14:15
+
+SPEAKER SCRIPT
+For the semantic test, we fit an external eight-topic LDA model to the retrieved passages. Within each Hash-grouped Poly-PRAG bank, we compare LDA content similarity with similarity of the full route vectors.
+
+The mean bank Spearman correlation is minus zero point zero zero three five. Its bank-bootstrap interval spans zero, and the positive-association permutation p value is zero point five six eight. We find no clear positive LDA alignment.
+
+A separate diagnostic gives a much stronger negative association between route magnitude and training position. This is observational. A randomized-order experiment is needed before attributing it to a particular optimization mechanism.
+
+SOURCES
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/poly_topic_study/README.md
+
+
+SLIDE 13: Shared encoding and future validation
+14:15 to 15:00
+
+SPEAKER SCRIPT
+The final Poly-PRAG system shares document-encoding capacity and improves the matched local parameter-only comparison while reducing the adaptation parameter collection. The qualitative examples show both corrected answers and remaining errors.
+
+These findings come from three hundred occupation questions, one training seed, and fixed retrieval triples. The next step is to test larger and more diverse datasets, then study document routing across training seeds and retrieval settings. That broader evaluation can clarify how reliably the gains transfer and when learned routing helps.
+
+SOURCES
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_common_once/README.md
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/poly_topic_study/README.md
+
+
+SLIDE 14: Final PopQA comparisons
+Backup slide, outside the main 15-minute talk.
+
+SPEAKER SCRIPT
+This table compares the final Poly-PRAG configurations with independent P-RAG. Parameter-only evaluation omits retrieved passage text from the prompt. Hash-grouped Poly-PRAG and Poly-PRAG use different bank memberships and total adaptation capacity. The published P-RAG score is a separate reference that our local baseline has not reproduced.
+
+SOURCES
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_1ep/README.md
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_query3_1ep/README.md
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_common_once/README.md
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_hash10_common_once/README.md
+
+
+SLIDE 15: Backup: all routing interventions
+Backup slide, outside the main 15-minute talk.
+
+SPEAKER SCRIPT
+All three random donor seeds are part of the fixed plan. Their differences are descriptive and all native-comparison F1 intervals include zero. Poly-PRAG retrieves all three members of each bank, so permutation preserves both route moments. The mean intervention changes the residual-squared variance contribution. The q=0 arm uses factors trained jointly with the full Poly system. No fresh shared-LoRA training or checkpoint pruning is part of this study.
+
+SOURCES
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/poly_topic_study/README.md
+

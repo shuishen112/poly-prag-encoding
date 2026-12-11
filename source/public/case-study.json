@@ -1,0 +1,91 @@
+{
+  "evaluation": "parameter-only",
+  "checkpoint_layout": "Poly-PRAG: 300 retrieval-grouped banks, two latent experts per bank",
+  "cases": [
+    {
+      "test_id": 6,
+      "question": "What is Scooter Braun's occupation?",
+      "accepted_answers": [
+        "talent manager",
+        "artist manager",
+        "band manager",
+        "music manager",
+        "musician manager",
+        "manager",
+        "pop entrepreneur"
+      ],
+      "reference_answer": "talent manager",
+      "retrieval": [
+        [
+          "bank_006",
+          "q0006_p0"
+        ],
+        [
+          "bank_006",
+          "q0006_p1"
+        ],
+        [
+          "bank_006",
+          "q0006_p2"
+        ]
+      ],
+      "baseline": {
+        "text": "CEO of Roc Nation.",
+        "em": 0,
+        "f1": 0.0
+      },
+      "poly": {
+        "text": "talent manager.",
+        "em": 1,
+        "f1": 1.0
+      },
+      "encoding_evidence_summary": "Two cached passages explicitly describe Braun as a talent manager."
+    },
+    {
+      "test_id": 130,
+      "question": "What is Malcolm David Kelley's occupation?",
+      "accepted_answers": [
+        "actor",
+        "actress",
+        "actors",
+        "actresses"
+      ],
+      "reference_answer": "actor",
+      "retrieval": [
+        [
+          "bank_130",
+          "q0130_p0"
+        ],
+        [
+          "bank_130",
+          "q0130_p1"
+        ],
+        [
+          "bank_130",
+          "q0130_p2"
+        ]
+      ],
+      "baseline": {
+        "text": "actor",
+        "em": 1,
+        "f1": 1.0
+      },
+      "poly": {
+        "text": "author.",
+        "em": 0,
+        "f1": 0.0
+      },
+      "encoding_evidence_summary": "Two passages support actor. A third concerns a different David Kelley."
+    }
+  ],
+  "matched_set_em_outcomes": {
+    "poly_only": 25,
+    "prag_only": 9,
+    "both": 6,
+    "neither": 260
+  },
+  "n_questions": 300,
+  "cache_sha256": "9c2960e46bafef08bb8f60ce38f297e935c2ed7fe137fb1f24097a07a7e04dd8",
+  "source": "https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_common_once/case_comparison.json",
+  "caveat": "Cached passages were used for encoding and were absent from the inference prompt. Selected examples do not establish a routing mechanism."
+}

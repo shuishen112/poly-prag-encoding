@@ -1,0 +1,25 @@
+{
+  "halmstad-university.svg": {
+    "institution": "Halmstad University",
+    "source_page": "https://www.hh.se/english.html",
+    "asset": "https://www.hh.se/images/18.5a3f038a1683708262e1f81f/1550842088798/halmstad_normal.svg"
+  },
+  "rit.svg": {
+    "institution": "Rochester Institute of Technology",
+    "source_page": "https://www.rit.edu/brandportal/logos",
+    "asset": "https://www.rit.edu/brandportal/sites/rit.edu.brandportal/files/2020-04/collapsed-orange-black-08232019.zip",
+    "member": "orange_black/RIT_rgb_hor_k1.svg"
+  },
+  "clemson-university.png": {
+    "institution": "Clemson University",
+    "source_page": "https://www.clemson.edu/brand/logo/level-one.html",
+    "asset": "https://www.clemson.edu/brand/images/logo/level-one/wmk-paw-orange-purp.png"
+  },
+  "universite-de-montreal.svg": {
+    "institution": "Université de Montréal",
+    "source_page": "https://www.umontreal.ca/",
+    "asset": "https://www.umontreal.ca/typo3temp/udemlessc/lessphp_9477013ded911f281ce354ea476ce0ead34a363a.css?1769692499",
+    "selector": ".udem-logo-udem",
+    "extraction": "Original base64 SVG, decoded without modification"
+  }
+}
