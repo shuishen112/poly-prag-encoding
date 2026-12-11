@@ -1,8 +1,8 @@
 {
   "title": "Parametric Retrieval-Augmented Generation using Latent Routing of LoRA Adapters",
-  "main_slide_count": 13,
-  "backup_slide_count": 2,
-  "main_duration_seconds": 900,
+  "main_slide_count": 17,
+  "backup_slide_count": 3,
+  "main_duration_seconds": 1200,
   "sources": {
     "repo": "https://github.com/shuishen112/poly-prag-encoding",
     "paper": "https://arxiv.org/abs/2501.15915v1",

@@ -2,8 +2,8 @@
 import { computed } from 'vue'
 import { useNav } from '@slidev/client'
 const { currentPage }=useNav()
-const sections=[{name:'Motivation',start:2,end:4},{name:'Method',start:5,end:7},{name:'Results',start:8,end:10},{name:'Routing',start:11,end:12},{name:'Outlook',start:13,end:13},{name:'Backup',start:14,end:15}]
-const visible=computed(()=>currentPage.value>1 && currentPage.value<=15)
+const sections=[{name:'Motivation',start:2,end:4},{name:'Method',start:5,end:7},{name:'Results',start:8,end:10},{name:'LDA perspective',start:11,end:16},{name:'Outlook',start:17,end:17},{name:'Backup',start:18,end:20}]
+const visible=computed(()=>currentPage.value>1 && currentPage.value<=20)
 </script>
 <template>
   <div v-if="visible" class="academic-chrome">

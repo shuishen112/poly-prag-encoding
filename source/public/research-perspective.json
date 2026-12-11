@@ -1,0 +1,52 @@
+{
+  "status": "research hypotheses; no new empirical results",
+  "slides": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "illustrative_topic_mixtures": {
+    "fitted": false,
+    "topics": [
+      "People",
+      "Institutions"
+    ],
+    "documents": [
+      {
+        "label": "Researcher biography",
+        "weights": [
+          0.8,
+          0.2
+        ]
+      },
+      {
+        "label": "University history",
+        "weights": [
+          0.2,
+          0.8
+        ]
+      },
+      {
+        "label": "Faculty profile",
+        "weights": [
+          0.6,
+          0.4
+        ]
+      }
+    ]
+  },
+  "proposed_studies": [
+    "Freeze factor bank and fit routes for unseen documents; evaluate held-out factual QA",
+    "Compare semantic and random banks at matched capacity and exposure across seeds",
+    "Randomize training order and examine route relationship stability"
+  ],
+  "diagnostic_backup_slide": 20,
+  "sources": [
+    "https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf",
+    "https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/common_residual.py",
+    "https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/poly_topic_study/README.md"
+  ]
+}

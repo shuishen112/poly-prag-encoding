@@ -1,6 +1,6 @@
 # Poly-PRAG web presentation
 
-A 15-minute English research talk with 13 main slides and two backup slides. The presentation uses Slidev, Vue components, KaTeX equations, and editable SVG diagrams and charts. Its light academic layout takes visual direction from the [HuatuoGPT-Vision-2 oral presentation](https://latentvoyage.com/hv2-neurips26-oral/), with original Poly-PRAG content, diagrams, and project identity.
+A 20-minute English research talk with 17 main slides and three backup slides. The presentation uses Slidev, Vue components, KaTeX equations, and editable SVG diagrams and charts. Its light academic layout takes visual direction from the [HuatuoGPT-Vision-2 oral presentation](https://latentvoyage.com/hv2-neurips26-oral/), with original Poly-PRAG content, diagrams, and project identity.
 
 The layout uses locally bundled Crimson Pro headings and Source Sans 3 body text, a warm white canvas, purple emphasis, and persistent section navigation. Font licenses are included in `public/fonts/`.
 
@@ -9,6 +9,8 @@ The cover presents **Parametric Retrieval-Augmented Generation using Latent Rout
 The opening follows the manuscript abstract: context RAG processes retrieved text at query time, LoRA-based PRAG moves document encoding offline, and Poly-PRAG addresses the scaling and potential redundancy of one-adapter-per-document encoding. Reduced online cost is a design motivation, not a measured speedup in this local case study.
 
 The method section presents the final common-plus-residual formulation and bank-wise composition directly. Slide 10 adds two recorded PopQA examples: an improvement on Scooter Braun's occupation and a remaining failure on Malcolm David Kelley's occupation. Each compares the dataset reference with the actual P-RAG and Poly-PRAG outputs. The cached passage summaries describe offline encoding evidence, which was absent from the inference prompt. The examples do not establish what caused either outcome.
+
+Slides 11–16 develop the **LDA perspective**: overlapping document knowledge, mixed topic membership, the mapping from topics to shared parameter factors, and proposed transfer and grouping experiments. Chosen topic-mixture weights are explicitly illustrative. New-document route fitting and the proposed skill interpretations are research hypotheses, with no new empirical results. The existing numerical LDA and training-order probes remain available on backup slide 20.
 
 ## Present from a shared link
 
@@ -53,10 +55,12 @@ The production build is a static web application in `dist/`. Hash routing lets i
 - `components/AdapterDiagram.vue`: document allocation and shared-bank diagram.
 - `components/ScoreChart.vue`: percentage bar charts, backed by the supplied values.
 - `components/FactorMixDiagram.vue`: separate A/B factor mixing before multiplication.
+- `components/TopicMixtures.vue`: explicitly hypothetical LDA topic mixtures.
 - `components/MathBlock.vue`: LaTeX equation rendering.
 - `global-top.vue`: section navigation and project identity.
 - `public/experiment-data.json`: source metrics and report links.
 - `public/case-study.json`: qualitative examples, accepted answers, recorded outputs, scores, retrieval IDs, and provenance.
+- `public/research-perspective.json`: conceptual examples and proposed studies, separated from measured experiment data.
 - `public/speaker-notes.txt`: standalone English rehearsal script.
 
 All dependencies and fonts needed for presentation rendering are bundled in the production build, including the two open fonts and KaTeX fonts. Source-report links require internet access. A built site should be served by HTTP rather than opened using `file://`.

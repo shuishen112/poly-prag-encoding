@@ -208,3 +208,43 @@ html,body,#app{background:#E7E3D8}
 .case-answer.incorrect,.case-verdict.incorrect{color:#C45141}
 .slidev-layout .case-evidence{margin-top:14px;font-size:18px;line-height:1.35;color:var(--muted)}
 .case-evidence strong{font-weight:600;color:var(--text)}
+
+/* LDA perspective: conceptual examples are separated from empirical exhibits. */
+.knowledge-overlap{display:grid;grid-template-columns:1.05fr 1fr;gap:70px}
+.document-examples{display:flex;flex-direction:column;gap:23px}
+.document-examples>div{border-left:3px solid var(--line);padding:3px 0 3px 20px}
+.perspective .document-examples h2{font-size:27px;margin-bottom:9px}
+.document-examples p{font-size:23px;color:var(--text)}
+.sharing-question{padding-top:8px}
+.perspective .sharing-question h2{font-size:29px;margin-bottom:18px}
+.sharing-question p{font-size:26px;line-height:1.4}
+.perspective-takeaway{font-family:var(--serif);font-size:32px;line-height:1.22;color:var(--purple);margin-top:30px}
+.lda-mixtures-slide .topic-mixtures{height:280px}
+.lda-equation{display:flex;align-items:center;gap:34px;margin-top:9px}
+.lda-equation .formula{font-size:30px;padding:8px 0}
+.lda-equation>span{font-size:21px;color:var(--muted)}
+.perspective .analogy-table{font-size:22px;line-height:1.25}
+.perspective .analogy-table th,.perspective .analogy-table td{padding:12px}
+.perspective .analogy-caveat{font-size:23px;color:var(--purple);margin-top:25px}
+.route-transfer{display:grid;grid-template-columns:1fr 1fr 1fr;gap:35px}
+.route-transfer>div{border-top:2px solid var(--line);padding-top:14px}
+.transfer-stage{color:var(--purple);font-size:19px;font-weight:600}
+.perspective .route-transfer h2{font-size:28px;margin:14px 0 14px}
+.route-transfer p{font-size:23px;line-height:1.35;min-height:94px;color:var(--text)}
+.factor-pair{display:flex;gap:16px;margin-top:14px;font-size:27px;font-weight:600;color:var(--purple)}
+.factor-pair span{padding:10px 18px;border:1px solid var(--line);background:#fff}
+.route-symbol{font-family:var(--serif);font-size:53px;color:var(--purple);margin-top:2px}
+.transfer-readout{font-family:var(--serif);font-size:30px;line-height:1.17;color:var(--purple);margin-top:16px}
+.perspective .transfer-caption{font-size:23px;color:var(--muted);margin-top:34px}
+.candidate-patterns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:36px}
+.candidate-patterns>div{border-top:2px solid var(--line);padding-top:20px}
+.perspective .candidate-patterns h2{font-size:28px;margin-bottom:20px}
+.candidate-patterns p{font-size:26px;line-height:1.4;margin-bottom:26px}
+.candidate-patterns span{display:block;font-size:22px;line-height:1.35;color:var(--muted)}
+.basis-insight{font-family:var(--serif);font-size:31px;line-height:1.25;color:var(--purple);margin-top:42px}
+.perspective-experiments{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.perspective-experiments>div{border-top:2px solid var(--line);padding-top:17px}
+.perspective .perspective-experiments h2{font-size:29px;margin-bottom:20px}
+.perspective-experiments p{font-size:24px;line-height:1.35;margin-bottom:18px}
+.perspective-experiments strong{display:block;font-weight:600;font-size:23px;line-height:1.35;color:var(--purple);margin-top:24px}
+.perspective .experiment-diagnostic{font-size:22px;color:var(--muted);margin-top:30px}

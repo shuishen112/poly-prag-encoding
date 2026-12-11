@@ -1,6 +1,6 @@
 PARAMETRIC RETRIEVAL-AUGMENTED GENERATION USING LATENT ROUTING OF LORA ADAPTERS
 Poly-PRAG: English presentation draft
-13 main slides, 15 minutes excluding Q&A, plus 2 backup slides
+17 main slides, 20 minutes excluding Q&A, plus 3 backup slides
 
 SLIDE 1: Parametric Retrieval-Augmented Generation using Latent Routing of LoRA Adapters
 0:00 to 0:30
@@ -153,50 +153,114 @@ https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f3
 Cached encoding data SHA256: 9c2960e46bafef08bb8f60ce38f297e935c2ed7fe137fb1f24097a07a7e04dd8
 
 
-SLIDE 11: Testing the LDA analogy
-12:25 to 13:15
+SLIDE 11: Why expect shared knowledge components?
+12:25 to 13:25
 
 SPEAKER SCRIPT
-The abstract motivates sharing more general knowledge across documents. That suggests a structural analogy with topic mixtures.
+The motivation extends beyond storing fewer adapters. Documents are different, but their knowledge often has recurring structure. A researcher biography and a faculty profile can both describe a person's role and institutional affiliation. A university history overlaps with them through people and institutions, while contributing its own events and facts.
 
-LDA mixes word distributions. Poly mixes low-rank parameter factors through document routes, with independent coordinates in each bank. This resemblance is a hypothesis about the representation, rather than evidence of semantic experts.
+With one independent adapter per document, each document gets a separate parameter allocation. Poly gives us a way to ask whether part of that capacity could be shared and recombined. A document could then have its own profile over reusable components.
 
-Here we ask whether similar document content corresponds to similar routes. The following slide reports that content-similarity probe. Broader tests of how routing contributes across datasets and training seeds are future validation.
+The examples here are conceptual. We have not identified a people expert or an institution expert in our checkpoints. They motivate a representation we would like to investigate. LDA provides a familiar model in which this kind of mixed membership is explicit.
+
+SOURCES
+https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/common_residual.py
+
+
+SLIDE 12: LDA: one document, several latent topics
+13:25 to 14:30
+
+SPEAKER SCRIPT
+In LDA, each topic is a probability distribution over words. Each document has its own mixture over those topics. When describing a word in a document, the model combines the shared topic distributions using the document's topic proportions.
+
+The purple and blue bars illustrate this mixed membership. We chose all of these proportions for the explanation. They are not fitted LDA results. A researcher biography is mostly associated with the people topic in this illustration, while a university history emphasizes institutions. A faculty profile uses both.
+
+The point is that a document does not need a single exclusive category. It can combine shared components in its own proportions. The equation expresses that idea in word-probability space. This is the intuition we want to carry into document encoding with adapters.
+
+SOURCES
+https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf
+
+
+SLIDE 13: From word mixtures to parameter mixtures
+14:30 to 15:40
+
+SPEAKER SCRIPT
+The correspondence is useful if we are precise about what is being mixed. LDA shares word distributions across documents. Poly shares low-rank factor pairs. LDA gives a document topic proportions. Our Poly implementation gives each document occurrence learned skill weights in each adapted module.
+
+The learning signal also changes. LDA models observed word patterns. Poly jointly learns factors and routes using language-model training examples derived from the documents. Its components are optimized to change generation, so they need not resemble word-frequency topics.
+
+There is an important mathematical boundary to the analogy. Poly mixes A factors and B factors separately, then multiplies them. That creates cross terms. We are not taking a convex mixture of complete LoRA updates, and we are not implementing LDA's generative model or Dirichlet prior. The common principle is a shared basis with document-specific mixed membership.
+
+SOURCES
+https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/common_residual.py
+
+
+SLIDE 14: Could a shared bank encode a new document?
+15:40 to 16:55
+
+SPEAKER SCRIPT
+This analogy suggests a concrete transfer experiment. In a topic model, shared topics provide a basis for describing another document. For Poly, we could first train a bank on a collection of documents and then freeze its factor pairs.
+
+For a new document, we would select a bank and learn only its new route weights using document-derived encoding examples. We would then test held-out questions about facts in the encoded document. The document can contain the evaluated facts, while evaluation question-answer pairs remain excluded from route fitting. The question is whether the existing basis contains enough reusable capacity to represent the new document's knowledge.
+
+If this works, encoding an additional document might require fitting a much smaller representation. It is a possibility, not a measured benefit. Arbitrary new facts may require changing the factors. Our current router is a learned document-ID lookup, so this proposed adaptation is different from automatically routing unseen text. Bank selection and text-conditioned routing would need their own design and evaluation.
+
+SOURCES
+https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/common_residual.py
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/poly_topic_study/README.md
+
+
+SLIDE 15: Reusable skills may capture more than topics
+16:55 to 18:05
+
+SPEAKER SCRIPT
+LDA offers a useful starting point, but it should not determine every interpretation of a learned parameter basis. We can consider several possibilities. A component might organize semantic content, such as people or institutions. It might instead help represent a relation that occurs across subjects, such as a person having an occupation or an affiliation.
+
+A third possibility concerns model behavior. A parameter direction might support a recurring computation, such as recalling an entity or connecting facts, without corresponding to a recognizable word topic. These are candidate explanations to investigate, not descriptions we have established for our experts.
+
+This distinction helps us formulate better tests. Word-topic similarity examines one interpretation. Transfer on factual questions and controlled interventions examine others. We should also compare components within a bank, because expert indices have no common semantic identity across independently trained banks.
+
+SOURCES
+https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/common_residual.py
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/poly_topic_study/README.md
+
+
+SLIDE 16: Turn the analogy into testable predictions
+18:05 to 19:15
+
+SPEAKER SCRIPT
+The value of the analogy is that it leads to predictions we can test. First, freeze a learned bank and adapt routes for unseen documents. Compare held-out factual QA against appropriate baselines, with adaptation exposure and parameter budgets reported. Successful transfer would provide evidence that the factors contain reusable capacity.
+
+Second, study the structure of sharing. Form banks using document semantics and compare them with random grouping while keeping the number of experts, rank and training exposure fixed. Repeat across seeds so a favorable partition or document order does not dominate the interpretation.
+
+We can also randomize training order and examine whether relationships between content and routes remain stable within banks. Our existing exploratory diagnostics are retained in backup. They do not establish topic-specialized experts. The broader motivation remains interesting because it gives us specific experiments connecting compact representations, document transfer and factual knowledge retention.
 
 SOURCES
 https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf
 https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/poly_topic_study/README.md
 
 
-SLIDE 12: We found no clear LDA alignment
-13:15 to 14:15
-
-SPEAKER SCRIPT
-For the semantic test, we fit an external eight-topic LDA model to the retrieved passages. Within each Hash-grouped Poly-PRAG bank, we compare LDA content similarity with similarity of the full route vectors.
-
-The mean bank Spearman correlation is minus zero point zero zero three five. Its bank-bootstrap interval spans zero, and the positive-association permutation p value is zero point five six eight. We find no clear positive LDA alignment.
-
-A separate diagnostic gives a much stronger negative association between route magnitude and training position. This is observational. A randomized-order experiment is needed before attributing it to a particular optimization mechanism.
-
-SOURCES
-https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/poly_topic_study/README.md
-
-
-SLIDE 13: Shared encoding and future validation
-14:15 to 15:00
+SLIDE 17: Shared encoding and future validation
+19:15 to 20:00
 
 SPEAKER SCRIPT
 The final Poly-PRAG system shares document-encoding capacity and improves the matched local parameter-only comparison while reducing the adaptation parameter collection. The qualitative examples show both corrected answers and remaining errors.
 
 These findings come from three hundred occupation questions, one training seed, and fixed retrieval triples. The next step is to test larger and more diverse datasets, then study document routing across training seeds and retrieval settings. That broader evaluation can clarify how reliably the gains transfer and when learned routing helps.
 
+The LDA perspective adds a research direction: can a reusable factor bank represent new documents through small document-specific mixtures? Our next experiments should test that transfer directly, while checking factual retention.
+
 SOURCES
 https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_common_once/README.md
 https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/poly_topic_study/README.md
 
 
-SLIDE 14: Final PopQA comparisons
-Backup slide, outside the main 15-minute talk.
+SLIDE 18: Final PopQA comparisons
+Backup slide, outside the main 20-minute talk.
 
 SPEAKER SCRIPT
 This table compares the final Poly-PRAG configurations with independent P-RAG. Parameter-only evaluation omits retrieved passage text from the prompt. Hash-grouped Poly-PRAG and Poly-PRAG use different bank memberships and total adaptation capacity. The published P-RAG score is a separate reference that our local baseline has not reproduced.
@@ -208,11 +272,25 @@ https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f3
 https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/popqa_hash10_common_once/README.md
 
 
-SLIDE 15: Backup: all routing interventions
-Backup slide, outside the main 15-minute talk.
+SLIDE 19: Backup: all routing interventions
+Backup slide, outside the main 20-minute talk.
 
 SPEAKER SCRIPT
 All three random donor seeds are part of the fixed plan. Their differences are descriptive and all native-comparison F1 intervals include zero. Poly-PRAG retrieves all three members of each bank, so permutation preserves both route moments. The mean intervention changes the residual-squared variance contribution. The q=0 arm uses factors trained jointly with the full Poly system. No fresh shared-LoRA training or checkpoint pruning is part of this study.
+
+SOURCES
+https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/poly_topic_study/README.md
+
+
+SLIDE 20: Exploratory LDA and training-order probes
+Backup slide, outside the main 20-minute talk.
+
+SPEAKER SCRIPT
+For the semantic test, we fit an external eight-topic LDA model to the retrieved passages. Within each Hash-grouped Poly-PRAG bank, we compare LDA content similarity with similarity of the full route vectors.
+
+The mean bank Spearman correlation is minus zero point zero zero three five. Its bank-bootstrap interval spans zero, and the positive-association permutation p value is zero point five six eight. We find no clear positive LDA alignment.
+
+A separate diagnostic gives a much stronger negative association between route magnitude and training position. This is observational. A randomized-order experiment is needed before attributing it to a particular optimization mechanism.
 
 SOURCES
 https://github.com/shuishen112/poly-prag-encoding/blob/862db6a6728e57993ab20b7f351c4e7de7ebc531/projects/poly_encoding/results/poly_topic_study/README.md
